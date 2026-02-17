@@ -14,10 +14,8 @@
         
         .main-wrapper { width: 100%; max-width: 500px; display: flex; flex-direction: column; gap: 15px; }
         
-        /* Preview Canvas */
         canvas { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 5px 20px rgba(0,0,0,0.5); border: 1px solid #333; display: block; }
         
-        /* Ovládací prvky */
         .slider-panel { background: #252525; padding: 15px; border-radius: 12px; border: 1px solid #333; display: flex; flex-direction: column; gap: 15px; }
         .slider-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
         .slider-row label { min-width: 60px; font-size: 0.8rem; color: #ccc; font-weight: bold; margin: 0; }
@@ -32,15 +30,14 @@
         .file-upload:hover { background: #00b8e6; }
         input[type="file"] { display: none; }
         
-        /* Tlačítka */
         .download-buttons-group { display: flex; flex-direction: column; gap: 10px; }
         .download-btn { border: none; color: white; padding: 14px; border-radius: 8px; font-size: 0.95rem; font-weight: 800; cursor: pointer; text-transform: uppercase; transition: transform 0.1s; }
         .download-btn:active { transform: scale(0.98); }
 
         #btnPost { background: linear-gradient(90deg, #ff0055, #ffcc00); }
         #btnStory { background: linear-gradient(90deg, #9d00ff, #00d2ff); }
-        /* Nové tlačítko pro CTA kartu */
-        #btnCTA { background: linear-gradient(90deg, #11998e, #38ef7d); box-shadow: 0 4px 15px rgba(56, 239, 125, 0.3); } 
+        /* Tlačítko pro CTA - Zelené pro "Growth" */
+        #btnCTA { background: linear-gradient(90deg, #00C853, #64DD17); color: black; box-shadow: 0 4px 15px rgba(100, 221, 23, 0.3); } 
         #btnDark { background: #333; border: 1px solid #555; font-size: 0.8rem; padding: 10px; }
 
         #wordButtonsContainer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; padding: 10px 0; border-top: 1px solid #333; }
@@ -69,8 +66,7 @@
         <div class="download-buttons-group">
             <button onclick="downloadImage()" id="btnPost" class="download-btn">Stáhnout POST (4:5) 📸</button>
             <button onclick="downloadStoryImage()" id="btnStory" class="download-btn">Stáhnout STORY (9:16) ✨</button>
-            <button onclick="downloadCTACard()" id="btnCTA" class="download-btn">Stáhnout OUTRO KARTU (CTA) 💎</button>
-            
+            <button onclick="downloadCTACard()" id="btnCTA" class="download-btn">Stáhnout OUTRO (RŮST KANÁLU) 📈</button>
             <button onclick="downloadDarkGradientImage()" id="btnDark" class="download-btn">Jen fotka + 80% Dark 🌑</button>
         </div>
 
@@ -242,92 +238,124 @@
             link.click();
         }
 
-        // --- NOVÁ FUNKCE: OUTRO KARTA (CTA) ---
+        // --- NOVÁ AGRESIVNÍ "GROWTH" OUTRO KARTA ---
         function downloadCTACard() {
             if(!isImageLoaded) { alert("Nahraj fotku!"); return; }
 
             const w = 1080;
-            const h = 1350; // Použijeme 4:5 poměr, vypadá to na Insta nejlíp
+            const h = 1350; // 4:5 poměr
             const ctaCanvas = document.createElement('canvas');
             ctaCanvas.width = w;
             ctaCanvas.height = h;
             const ctx = ctaCanvas.getContext('2d');
 
-            // 1. POZADÍ - Rozmazaná fotka
+            // 1. POZADÍ - Tmavší a rozmazanější
             ctx.save();
-            ctx.filter = 'blur(20px)'; // Gaussian Blur
-            // Finta: nakreslíme fotku trochu větší, abychom neměli bílé okraje z bluru
+            ctx.filter = 'blur(25px)'; 
             drawImageProp(ctx, uploadedImage, -50, -50, w + 100, h + 100);
             ctx.restore();
 
-            // 2. ZTMAVENÍ POZADÍ (50%)
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.5)';
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.6)'; // Více ztmavené pro lepší kontrast textu
             ctx.fillRect(0, 0, w, h);
 
-            // 3. KARTA (Popředí)
-            const cardW = 800;
-            const cardH = 900;
+            // 2. KARTA (Větší padding)
+            const cardW = 850;
+            const cardH = 1000;
             const cardX = (w - cardW) / 2;
             const cardY = (h - cardH) / 2;
 
             ctx.save();
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.8)'; // Černá 80% opacity
-            ctx.shadowColor = 'rgba(0, 0, 0, 0.5)';
-            ctx.shadowBlur = 30;
-            roundRect(ctx, cardX, cardY, cardW, cardH, 40); // 40px radius rohů
+            ctx.fillStyle = 'rgba(20, 20, 20, 0.9)'; // Skoro černá karta
+            ctx.shadowColor = 'rgba(0, 0, 0, 0.7)';
+            ctx.shadowBlur = 40;
+            roundRect(ctx, cardX, cardY, cardW, cardH, 50);
             ctx.fill();
+            ctx.strokeStyle = 'rgba(255,255,255,0.1)'; // Jemný rámeček
+            ctx.lineWidth = 2;
+            ctx.stroke();
             ctx.restore();
 
-            // 4. LOGO (Uprostřed nahoře v kartě)
+            // 3. LOGO (Dominantní nahoře)
             if (logoImg.complete) {
-                const lSize = 150;
+                const lSize = 160;
                 const lX = (w - lSize) / 2;
-                const lY = cardY + 60;
+                const lY = cardY + 50;
                 ctx.save();
                 ctx.beginPath();
                 ctx.arc(lX + lSize/2, lY + lSize/2, lSize/2, 0, Math.PI*2);
                 ctx.clip();
                 ctx.imageSmoothingQuality = 'high';
                 ctx.drawImage(logoImg, lX, lY, lSize, lSize);
+                // Bílý kroužek kolem loga
+                ctx.strokeStyle = 'white';
+                ctx.lineWidth = 4;
+                ctx.stroke();
                 ctx.restore();
             }
 
-            // 5. TEXT: "LÍBIL SE TI POST?"
+            // 4. HLAVNÍ TEXT: "NEPŘIJĎ O DALŠÍ NOVINKY"
             ctx.fillStyle = 'white';
-            ctx.font = '800 50px Inter';
             ctx.textAlign = 'center';
-            ctx.fillText("LÍBIL SE TI POST?", w/2, cardY + 300);
-
-            // 6. IKONKY (Emoji)
-            ctx.font = '60px Inter'; // Větší font pro emoji
-            ctx.fillText("❤️   💬   ✈️", w/2, cardY + 420);
-
-            // 7. TLAČÍTKO "Sledovat @ifotbalove"
-            const btnW = 500;
-            const btnH = 100;
-            const btnX = (w - btnW) / 2;
-            const btnY = cardY + cardH - 180; // Dole v kartě
-
-            // Tvar tlačítka (Modrá Insta barva nebo gradient)
-            ctx.save();
-            // Gradient tlačítka
-            const btnGrad = ctx.createLinearGradient(btnX, btnY, btnX + btnW, btnY);
-            btnGrad.addColorStop(0, '#0095f6'); // Insta modrá start
-            btnGrad.addColorStop(1, '#006ace'); // Insta modrá konec
-            ctx.fillStyle = btnGrad;
             
-            roundRect(ctx, btnX, btnY, btnW, btnH, 50); // Plně kulaté rohy
+            // Nadpis
+            ctx.font = '800 48px Inter';
+            ctx.fillText("NEPŘIJĎ O DALŠÍ", w/2, cardY + 280);
+            ctx.font = '800 65px Inter';
+            ctx.fillStyle = '#00d2ff'; // Modrá pro důraz
+            ctx.fillText("NOVINKY!", w/2, cardY + 360);
+
+            // 5. IKONY S POPISEM (JASNÉ INSTRUKCE)
+            const iconY = cardY + 500;
+            ctx.fillStyle = 'white';
+            
+            // Lajk
+            ctx.font = '60px Inter';
+            ctx.fillText("❤️", w/2 - 250, iconY);
+            ctx.font = '600 24px Inter';
+            ctx.fillStyle = '#aaa';
+            ctx.fillText("LAJKUJ", w/2 - 250, iconY + 50);
+
+            // Koment
+            ctx.fillStyle = 'white';
+            ctx.font = '60px Inter';
+            ctx.fillText("💬", w/2, iconY);
+            ctx.fillStyle = '#aaa';
+            ctx.font = '600 24px Inter';
+            ctx.fillText("KOMENTUJ", w/2, iconY + 50);
+
+            // Sdílej
+            ctx.fillStyle = 'white';
+            ctx.font = '60px Inter';
+            ctx.fillText("✈️", w/2 + 250, iconY);
+            ctx.fillStyle = '#aaa';
+            ctx.font = '600 24px Inter';
+            ctx.fillText("SDÍLEJ", w/2 + 250, iconY + 50);
+
+            // 6. TLAČÍTKO "SLEDOVAT" (Masivní)
+            const btnW = 650;
+            const btnH = 130;
+            const btnX = (w - btnW) / 2;
+            const btnY = cardY + cardH - 220;
+
+            ctx.save();
+            const btnGrad = ctx.createLinearGradient(btnX, btnY, btnX + btnW, btnY);
+            btnGrad.addColorStop(0, '#0095f6'); 
+            btnGrad.addColorStop(1, '#006ace'); 
+            ctx.fillStyle = btnGrad;
+            ctx.shadowColor = 'rgba(0, 149, 246, 0.4)';
+            ctx.shadowBlur = 20;
+            roundRect(ctx, btnX, btnY, btnW, btnH, 65); // Plně kulaté
             ctx.fill();
             ctx.restore();
 
             // Text v tlačítku
             ctx.fillStyle = 'white';
-            ctx.font = '600 35px Inter';
-            ctx.fillText("Sledovat @ifotbalove", w/2, btnY + 62);
+            ctx.font = '800 40px Inter';
+            ctx.fillText("Sledovat @ifotbalove", w/2, btnY + 80);
 
             // STÁHNOUT
             const link = document.createElement('a');
-            link.download = 'insta-outro-card.jpg';
+            link.download = 'insta-outro-growth.jpg';
             link.href = ctaCanvas.toDataURL('image/jpeg', 1.0);
             link.click();
         }
