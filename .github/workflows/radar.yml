@@ -3,6 +3,9 @@ name: fotbaLOVE Radar
 on:
   schedule:
     - cron: "*/10 * * * *"   # každých ~10 min (GitHub občas zpozdí)
+  push:
+    branches: [main]
+    paths: ["radar/**", ".github/workflows/radar.yml"]
   workflow_dispatch:
     inputs:
       test_push:
