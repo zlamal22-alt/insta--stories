@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0b">
+<title>fotbaLOVE Radar</title>
+<link rel="icon" href="../logo.png">
+<link rel="apple-touch-icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0b0b; --card:#151515; --line:#262626; --text:#f2f2f2; --mute:#8a8a8a; --silver:#c9c9c4; --hot:#ff3b3b; --reel:#f2f2f2; --cz:#3b82f6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font:500 17px/1.3 'Barlow Condensed', system-ui, sans-serif; padding:env(safe-area-inset-top) 0 40px; }
+  header { position:sticky; top:0; z-index:5; background:rgba(11,11,11,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); padding:14px 16px 10px; }
+  .brand { display:flex; align-items:center; gap:10px; }
+  .brand img { width:34px; height:34px; }
+  h1 { font:400 26px/1 'Anton', sans-serif; letter-spacing:.5px; text-transform:uppercase; }
+  h1 span { color:var(--silver); }
+  #status { margin-left:auto; text-align:right; font-size:14px; color:var(--mute); line-height:1.15; }
+  #status b { color:var(--text); font-weight:600; }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:5px; vertical-align:1px; }
+  .dot.old { background:#f5a623; } .dot.dead { background:var(--hot); }
+  nav { display:flex; gap:8px; margin-top:12px; overflow-x:auto; scrollbar-width:none; }
+  nav button { flex:none; background:none; border:1px solid var(--line); color:var(--silver); font:600 15px 'Barlow Condensed', system-ui, sans-serif; text-transform:uppercase; letter-spacing:.6px; padding:6px 12px; border-radius:2px; }
+  nav button.on { background:var(--text); color:#000; border-color:var(--text); }
+  main { padding:12px 12px 0; display:grid; gap:10px; max-width:720px; margin:0 auto; }
+  .card { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--line); padding:12px 14px 12px; border-radius:2px; }
+  .card.hot { border-left-color:var(--hot); }
+  .card.mid { border-left-color:var(--silver); }
+  .top { display:flex; align-items:center; gap:8px; font-size:14px; color:var(--mute); text-transform:uppercase; letter-spacing:.5px; }
+  .score { font:400 30px/1 'Anton', Impact, sans-serif; color:var(--text); min-width:44px; }
+  .hot .score { color:var(--hot); }
+  .tag { font-weight:800; padding:2px 6px; border-radius:2px; background:#222; color:var(--silver); }
+  .tag.reel { background:var(--reel); color:#000; }
+  .tag.cz { background:var(--cz); color:#fff; }
+  .age { margin-left:auto; text-align:right; }
+  .title { display:block; margin-top:8px; color:var(--text); text-decoration:none; font-weight:600; font-size:20px; line-height:1.2; }
+  .hook { margin-top:6px; font:400 17px/1.15 'Anton', Impact, sans-serif; color:var(--silver); text-transform:uppercase; letter-spacing:.3px; }
+  .why { margin-top:6px; color:#bdbdbd; font-size:16px; }
+  .meta { margin-top:8px; display:flex; gap:10px; align-items:center; font-size:14px; color:var(--mute); }
+  .meta button { margin-left:auto; flex:none; background:none; border:1px solid var(--line); color:var(--text); font:600 14px 'Barlow Condensed', system-ui, sans-serif; text-transform:uppercase; padding:6px 10px; border-radius:2px; }
+  .empty { text-align:center; color:var(--mute); padding:60px 20px; }
+  footer { text-align:center; color:var(--mute); font-size:13px; padding:24px 16px 0; }
+  #toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%) translateY(80px); background:var(--text); color:#000; padding:10px 16px; font-weight:600; transition:transform .25s; border-radius:2px; }
+  #toast.show { transform:translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="../logo.png" alt="">
+    <h1>fotba<span>LOVE</span> radar</h1>
+    <div id="status">načítám…</div>
+  </div>
+  <nav id="filters">
+    <button data-f="all" class="on">Vše</button>
+    <button data-f="hot">🔥 75+</button>
+    <button data-f="reel">Reel</button>
+    <button data-f="karusel">Karusel</button>
+    <button data-f="cz">🇨🇿 Česko</button>
+    <button data-f="h1">Do 1 h</button>
+  </nav>
+</header>
+<main id="list"></main>
+<footer id="foot"></footer>
+<div id="toast"></div>
+
+<script>
+const FEED = "https://raw.githubusercontent.com/zlamal22-alt/insta--stories/radar-data/feed.json";
+let data = { items: [] }, filter = "all";
+try { filter = localStorage.getItem("radar-filter") || "all"; } catch (e) {}
+
+const ago = iso => {
+  if (!iso) return "?";
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "teď";
+  if (m < 60) return `před ${m} min`;
+  const h = Math.floor(m / 60);
+  return h < 24 ? `před ${h} h ${m % 60 ? (m % 60) + " min" : ""}` : `před ${Math.floor(h / 24)} d`;
+};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]));
+const pubOf = it => it.pub || it.found;
+
+function render() {
+  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("on", b.dataset.f === filter));
+  let items = data.items.slice();
+  const f = {
+    hot: i => i.score >= 75, reel: i => i.fmt === "reel", karusel: i => i.fmt === "karusel",
+    cz: i => i.cz, h1: i => Date.now() - new Date(pubOf(i)) < 3600e3
+  }[filter];
+  if (f) items = items.filter(f);
+  // freshest first within the last 2 hours, then by score
+  items.sort((a, b) => {
+    const fa = Date.now() - new Date(pubOf(a)) < 7200e3, fb = Date.now() - new Date(pubOf(b)) < 7200e3;
+    if (fa !== fb) return fb - fa;
+    return fa ? b.score - a.score || new Date(pubOf(b)) - new Date(pubOf(a)) : new Date(pubOf(b)) - new Date(pubOf(a));
+  });
+  const list = document.getElementById("list");
+  if (!items.length) { list.innerHTML = `<div class="empty">Zatím nic. Radar skenuje každých ~10 minut.</div>`; return; }
+  list.innerHTML = items.slice(0, 120).map((it, n) => `
+    <article class="card ${it.score >= 75 ? "hot" : it.score >= 55 ? "mid" : ""}">
+      <div class="top">
+        <span class="score">${it.score}</span>
+        <span class="tag ${it.fmt === "reel" ? "reel" : ""}">${it.fmt === "reel" ? "Reel" : "Karusel"}</span>
+        ${it.cz ? `<span class="tag cz">CZ</span>` : ""}
+        ${it.pushed ? `<span title="Poslaná notifikace">🔔</span>` : ""}
+        <span class="age">${ago(pubOf(it))}</span>
+      </div>
+      <a class="title" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      ${it.hook ? `<div class="hook">„${esc(it.hook)}“</div>` : ""}
+      ${it.why ? `<div class="why">${esc(it.why)}</div>` : ""}
+      <div class="meta">
+        <span>${esc(it.outlets)}${it.sources > 1 ? ` · ${it.sources} zdroje` : ""}</span>
+        <button data-copy="${n}">Zadání pro Clauda</button>
+      </div>
+    </article>`).join("");
+  list.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copy(items[+b.dataset.copy].brief));
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); toast("Zkopírováno – vlož to Claudovi"); }
+  catch (e) { prompt("Zkopíruj:", text); }
+}
+function toast(t) { const el = document.getElementById("toast"); el.textContent = t; el.classList.add("show"); setTimeout(() => el.classList.remove("show"), 1800); }
+
+function status() {
+  const st = document.getElementById("status");
+  if (!data.updated) { st.innerHTML = `<span class="dot dead"></span>čeká na 1. sken`; return; }
+  const m = (Date.now() - new Date(data.updated)) / 60000;
+  const cls = m < 25 ? "" : m < 60 ? "old" : "dead";
+  st.innerHTML = `<span class="dot ${cls}"></span>sken <b>${ago(data.updated)}</b><br>${data.items.length} zpráv / 48 h`;
+  const ls = data.last_scan || {};
+  document.getElementById("foot").textContent =
+    `Poslední sken: ${ls.items ?? 0} položek, ${ls.new ?? 0} nových · Gemini ${ls.gemini ? "zapnuté" : "vypnuté"}`
+    + (ls.failed && ls.failed.length ? ` · nedostupné: ${ls.failed.length}` : "");
+}
+
+async function load() {
+  try {
+    const r = await fetch(`${FEED}?t=${Date.now()}`, { cache: "no-store" });
+    if (r.ok) data = await r.json();
+  } catch (e) {}
+  status(); render();
+}
+
+document.getElementById("filters").onclick = e => {
+  const b = e.target.closest("button"); if (!b) return;
+  filter = b.dataset.f; try { localStorage.setItem("radar-filter", filter); } catch (e) {}
+  render();
+};
+load();
+setInterval(load, 60000);
+setInterval(status, 20000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>

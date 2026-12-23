@@ -1,0 +1,254 @@
+{
+  "ntfy_server": "https://ntfy.sh",
+  "ntfy_topic": "",
+  "max_age_min": 90,
+  "notify_score": 75,
+  "ai_min_score": 35,
+  "skip_below": 35,
+  "max_push_per_scan": 3,
+  "quiet_hours": [
+    1,
+    7
+  ],
+  "gemini_model": "gemini-flash-latest",
+  "gemini_prompt": "Jsi editor českého fotbalového Instagramu @ifotbalove. Nejlépe fungují témata s českým úhlem (repre, Češi v zahraničí, Chance Liga), pak velké přestupy, odvolání trenérů a šoky. U každé zprávy vrať: score 0-100 (jak velký banger pro české fanoušky TEĎ), fmt: \"reel\" (jeden silný moment, číslo, citace, šok) / \"karusel\" (víc faktů, kontext) / \"skip\", hook: český háček max 6 slov VERZÁLKAMI, otevřená smyčka, why: 1 krátká věta česky. Vrať POUZE JSON pole [{\"i\":index,\"score\":n,\"fmt\":\"...\",\"hook\":\"...\",\"why\":\"...\"}].",
+  "google_news_queries": [
+    {
+      "q": "\"Fabrizio Romano\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"here we go\" football",
+      "lang": "en"
+    },
+    {
+      "q": "\"David Ornstein\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"Florian Plettenberg\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"Matteo Moretto\" OR \"Gianluca Di Marzio\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\"",
+      "lang": "en"
+    },
+    {
+      "q": "\"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid",
+      "lang": "en"
+    },
+    {
+      "q": "football transfer official",
+      "lang": "en"
+    },
+    {
+      "q": "manager sacked football",
+      "lang": "en"
+    },
+    {
+      "q": "fotbal přestup",
+      "lang": "cs"
+    },
+    {
+      "q": "Chance liga",
+      "lang": "cs"
+    },
+    {
+      "q": "fotbalová reprezentace",
+      "lang": "cs"
+    },
+    {
+      "q": "Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský",
+      "lang": "cs"
+    },
+    {
+      "q": "Sparta OR Slavia OR Plzeň fotbal",
+      "lang": "cs"
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "BBC Sport",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/rss/12040"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/rss"
+    },
+    {
+      "name": "iSport",
+      "url": "https://isport.blesk.cz/rss"
+    },
+    {
+      "name": "Sport.cz",
+      "url": "https://www.sport.cz/rss2/fotbal/"
+    }
+  ],
+  "keywords": {
+    "here_we_go": [
+      "here we go",
+      "herewego"
+    ],
+    "official": [
+      "official",
+      "officially",
+      "confirmed",
+      "done deal",
+      "signs",
+      "completes",
+      "oficiálně",
+      "oficiální",
+      "potvrzeno",
+      "podepsal",
+      "posila"
+    ],
+    "drama": [
+      "sacked",
+      "fired",
+      "leaves",
+      "quits",
+      "banned",
+      "injury",
+      "ruptured",
+      "retires",
+      "odvolán",
+      "končí",
+      "zranění",
+      "konec",
+      "skandál",
+      "trest",
+      "vyloučen",
+      "red card"
+    ],
+    "deal": [
+      "agreement",
+      "agreed",
+      "bid",
+      "offer",
+      "medical",
+      "talks",
+      "dohoda",
+      "nabídka",
+      "jednání",
+      "zdravotní prohlídka"
+    ],
+    "czech": [
+      "Schick",
+      "Souček",
+      "Soucek",
+      "Coufal",
+      "Krejčí",
+      "Krejci",
+      "Hložek",
+      "Hlozek",
+      "Kinský",
+      "Kinsky",
+      "Chytil",
+      "Sadílek",
+      "Provod",
+      "Barák",
+      "Kovář",
+      "Staněk",
+      "Doudera",
+      "Hranáč",
+      "Šulc",
+      "Jurásek",
+      "Vitík",
+      "Lingr",
+      "Čvančara",
+      "Kuchta",
+      "Holeš",
+      "Sparta",
+      "Slavia",
+      "Plzeň",
+      "Plzen",
+      "Baník",
+      "Liberec",
+      "Olomouc",
+      "Chance liga",
+      "reprezentace",
+      "repre",
+      "Czech",
+      "Czechia",
+      "český",
+      "česká",
+      "Koubek"
+    ],
+    "big_names": [
+      "Real Madrid",
+      "Barcelona",
+      "Barça",
+      "Manchester United",
+      "Man Utd",
+      "Liverpool",
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Bayern",
+      "PSG",
+      "Juventus",
+      "Inter",
+      "Milan",
+      "Tottenham",
+      "Messi",
+      "Ronaldo",
+      "Mbappé",
+      "Mbappe",
+      "Haaland",
+      "Vinícius",
+      "Vinicius",
+      "Yamal",
+      "Bellingham",
+      "Salah",
+      "Kane",
+      "Guardiola",
+      "Klopp",
+      "Mourinho",
+      "Ancelotti"
+    ],
+    "journalists": [
+      "Fabrizio Romano",
+      "Romano",
+      "Ornstein",
+      "Plettenberg",
+      "Di Marzio",
+      "Moretto",
+      "Ben Jacobs",
+      "Mokbel",
+      "Simon Stone",
+      "Paco González",
+      "Cadena SER",
+      "COPE",
+      "The Athletic",
+      "Sky Sports"
+    ],
+    "negative": [
+      "prediction",
+      "predictions",
+      "odds",
+      "betting",
+      "tips",
+      "preview",
+      "how to watch",
+      "live stream",
+      "fantasy",
+      "tip na zápas",
+      "kurzy",
+      "kde sledovat",
+      "online přenos",
+      "ncaa",
+      "nfl",
+      "transfer portal"
+    ]
+  },
+  "dashboard_url": "https://zlamal22-alt.github.io/insta--stories/radar/",
+  "feed_keep_hours": 48
+}

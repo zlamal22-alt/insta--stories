@@ -1,0 +1,59 @@
+name: fotbaLOVE Radar
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # každých ~10 min (GitHub občas zpozdí)
+  workflow_dispatch:
+    inputs:
+      test_push:
+        description: "Jen poslat zkušební notifikaci"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TZ: Europe/Prague
+      GEMINI_API_KEY: ${{ secrets.GEMINI_KEY }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: radar
+
+      - name: Zkušební notifikace
+        if: ${{ inputs.test_push }}
+        run: python3 radar/fotbalove_radar.py --test-push
+
+      - name: Načíst stav (větev radar-data)
+        if: ${{ !inputs.test_push }}
+        run: |
+          git config user.name "fotbalove-radar"
+          git config user.email "radar@users.noreply.github.com"
+          if git fetch --depth 1 origin radar-data; then
+            git worktree add data origin/radar-data
+            cd data && git checkout -B radar-data
+          else
+            git worktree add --orphan -b radar-data data
+          fi
+
+      - name: Sken
+        if: ${{ !inputs.test_push }}
+        run: python3 radar/fotbalove_radar.py --data data
+
+      - name: Uložit stav
+        if: ${{ !inputs.test_push }}
+        run: |
+          cd data
+          git add -A
+          git commit -q -m "radar $(date +%H:%M)" || exit 0
+          git push -q origin radar-data || (git pull -q --rebase origin radar-data && git push -q origin radar-data)
