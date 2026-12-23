@@ -15,13 +15,29 @@
    "age_found": 48,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejlépe placený hráč ligy má ve Spartě skončit. Jurásek dostane ještě jednu šanci\nZdroj: https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnRUOFZQU0pkbHRueFRLQlZaV1pleERUdWxaUDhOSVFHMnRURWpIeXV1S1F2bUpuWDYzM2hFT0ZfU25qQllvWnBVTkV2RFVEMzdPa1V4VmxsU1Z0ZEhXYXQ3WDRhRnBSMjRTVTZteDVtVEMzcF81RWtIOWFMb1BjMm54d2NDOTVoR21QUmpSZTZOV3l6VFdjd2FUYmVzSXN5MlVzb1AyZXJ4dE5iN2xNaGh5LU4xVU9oQ1E?oc=5\nHáček: NEJDRAŽŠÍ HRÁČ SPARTY MÁ SKONČIT!"
+  },
+  {
+   "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+   "url": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+   "outlets": "Sky Sports",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "KOHO TEĎ LOVÍ MANCHESTER UNITED?",
+   "why": "Bizarní přestupová spekulace s přirovnáním k rockerovi má virální potenciál na pobavení fanoušků.",
+   "pub": "2026-12-23T22:15:00+00:00",
+   "found": "2026-12-23T22:22:29.931105+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Papers: Man Utd linked with 'Mick Jagger lookalike'\nZdroj: https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk\nHáček: KOHO TEĎ LOVÍ MANCHESTER UNITED?"
   }
  ],
- "updated": "2026-12-23T20:47:57.989422+00:00",
+ "updated": "2026-12-23T22:22:29.931105+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 25,
-  "new": 25,
+  "items": 257,
+  "stories": 29,
+  "new": 27,
   "pushed": 0,
   "failed": [],
   "gemini": true
