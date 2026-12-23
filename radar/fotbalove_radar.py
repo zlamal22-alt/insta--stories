@@ -11,7 +11,7 @@ Tajné údaje jen z proměnných prostředí (GitHub Secrets): GEMINI_API_KEY, N
   python fotbalove_radar.py --test-push         zkušební notifikace
   python fotbalove_radar.py --selftest          test bez internetu
 """
-import argparse, difflib, html, json, os, re, sys, time, urllib.parse, urllib.request
+import argparse, difflib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -225,8 +225,18 @@ def ntfy(cfg, title, message, url=None, priority="high", tags="soccer"):
         body["actions"] = actions
     req = urllib.request.Request(cfg["ntfy_server"].rstrip("/"), data=json.dumps(body).encode("utf-8"),
                                  headers={"Content-Type": "application/json"}, method="POST")
-    urllib.request.urlopen(req, timeout=15).read()
-    return True
+    for attempt in range(3):
+        try:
+            urllib.request.urlopen(req, timeout=15).read()
+            return True
+        except urllib.error.HTTPError as e:
+            log(f"ntfy odmítl ({e.code}):", e.read()[:200].decode("utf-8", "replace"))
+            if e.code not in (429, 500, 502, 503):
+                raise
+        except Exception as e:
+            log("ntfy nedostupné:", type(e).__name__, e)
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError("ntfy se nepodařilo zastihnout")
 
 
 def brief(s):
@@ -343,6 +353,8 @@ def main():
         return selftest()
     cfg = load_config()
     if a.test_push:
+        log(f"NTFY_TOPIC: {'nastavený (' + str(len(cfg['ntfy_topic'])) + ' znaků)' if cfg['ntfy_topic'] else 'CHYBÍ – zkontroluj Secrets'}; "
+            f"GEMINI_KEY: {'nastavený' if cfg['gemini_api_key'] else 'chybí (nevadí)'}")
         ok = ntfy(cfg, "fotbaLOVE Radar v cloudu ✅", "Zkušební notifikace z GitHubu. Radar teď běží bez PC.", priority="default")
         log("Zkušební notifikace odeslána." if ok else "Nic neodesláno – chybí NTFY_TOPIC.")
         return 0 if ok else 1
