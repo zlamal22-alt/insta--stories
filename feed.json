@@ -431,13 +431,45 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Crystal Palace Transfer Rumour: Eagles Reject Man Utd Contact Over £30m Jean-Philippe Mateta Switch\nZdroj: https://news.google.com/rss/articles/CBMib0FVX3lxTFBRT2t5WVR2LXZPWlcwbmYxMnFwOTk5OTJWd3ZoM2l1RWxyY0ZGMU5KZ0pydVdkc1ZlUTJaUlVMTEZPa1BRRmMzaVltREpTX3htcFlTU20xMTNTMkRDckF1SzF5c2tLRkIwRE5PcklmNA?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid megastar’s renewal talks in final stages, announcement in 2027 – Romano",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjZXd083RURJSEZibTZ2RTBxaGNZcVdVLWR0WEpSWFplQWZDcG9XT29HbEtTX1pZTFdKS29HTjhheUtmYXNpWmpEZmtiSnhIcFc5dGdyYTNQZlRzVTBZQ3RSYUFrajlrM3UtYXlpbU1VTTk4QTg5Z20xMS1RS3FrX0pydEVaTWlaQjJVWHAtZjl6SVllMndDeXl3TlRySkFKeVF6UFV0Qm9iYnJC?oc=5",
+   "outlets": "Madrid Universal",
+   "sources": 1,
+   "score": 54,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Romano",
+   "pub": "2026-12-24T14:45:10+00:00",
+   "found": "2026-12-24T14:50:24.562888+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid megastar’s renewal talks in final stages, announcement in 2027 – Romano\nZdroj: https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjZXd083RURJSEZibTZ2RTBxaGNZcVdVLWR0WEpSWFplQWZDcG9XT29HbEtTX1pZTFdKS29HTjhheUtmYXNpWmpEZmtiSnhIcFc5dGdyYTNQZlRzVTBZQ3RSYUFrajlrM3UtYXlpbU1VTTk4QTg5Z20xMS1RS3FrX0pydEVaTWlaQjJVWHAtZjl6SVllMndDeXl3TlRySkFKeVF6UFV0Qm9iYnJC?oc=5\nHáček: "
+  },
+  {
+   "title": "Rosenborg officially hire former Manchester United midfielder as new manager",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHJPZmtBQ2V1ZDNmZ1BkYTlMU1BnZUVtNDBic0Q5UENGNGRMQWxYQ3Zkc0s5QkJGQ2FuUU4zbWQ3MWhidmtsQlNMUmFtbzhSbW5vMVRLdGZ2UFVFaEEtRDhlbk1zME5KQjYyUDEwZXY2X3dGdWhHX2cxSzF3SHdZX2ZRbkpxZHlid0VlVXB6YmpXR2RldlJ2bTJleTJfWDlCWG92M2xvMEVWVTlIWnc?oc=5",
+   "outlets": "centredevils",
+   "sources": 1,
+   "score": 50,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně, Manchester United",
+   "pub": "2026-12-24T14:41:50+00:00",
+   "found": "2026-12-24T14:50:24.562888+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rosenborg officially hire former Manchester United midfielder as new manager\nZdroj: https://news.google.com/rss/articles/CBMirgFBVV95cUxNaHJPZmtBQ2V1ZDNmZ1BkYTlMU1BnZUVtNDBic0Q5UENGNGRMQWxYQ3Zkc0s5QkJGQ2FuUU4zbWQ3MWhidmtsQlNMUmFtbzhSbW5vMVRLdGZ2UFVFaEEtRDhlbk1zME5KQjYyUDEwZXY2X3dGdWhHX2cxSzF3SHdZX2ZRbkpxZHlid0VlVXB6YmpXR2RldlJ2bTJleTJfWDlCWG92M2xvMEVWVTlIWnc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T14:40:27.883622+00:00",
+ "updated": "2026-12-24T14:50:24.562888+00:00",
  "last_scan": {
-  "items": 268,
+  "items": 272,
   "stories": 43,
-  "new": 11,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
