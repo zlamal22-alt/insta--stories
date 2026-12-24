@@ -703,13 +703,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Next Ipswich manager: Two main targets confirmed after Anthony Barry deal collapses\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDNGQlpoSFpBLWRwYXZhc3ZIMDZnYS0zOEVpWkxyV2JkQjA5aU0wenllSG1PRFRma2ZPS1E5UkFhYUU3VjdVa0U3cndfQVNqYktDRF9HYW1wTTJqeU1IcVNYRWhrYUFLUjRKZjY4WUY2U0N3Rk9pcGEySlNtWjZsOUh4bExrWnRuQTJ4QmN4T1ByZ19KbHlPcDVLWVNyVl9YY0J2SmNCQTFzWGszY0VVSlZpbE5uYjQ4?oc=5\nHáček: "
+  },
+  {
+   "title": "Fabrizio Romano: 29-year-old very keen to join Man United after talks",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUotSWV5al94MTNHaVlnUHNqeFI5cnBvR3NoYW1UMERjOGtyeHltTHFYR28wUkVMOHA4dXZidzkzbDlzZ3JVRllvWnFUODEyUkV2RzBjSExtV1g5QnhUQ3ZsaWtFQ1pTamtUVUh1cWtMYVNYUGNyeHpMU1JING9pWUpiR1NCRXB2YlFKaThUVlBiekRodWpueWhXYks?oc=5",
+   "outlets": "Football FanCast",
+   "sources": 1,
+   "score": 54,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "PŘEKVAPIVÁ POSILA PRO MANCHESTER UNITED?",
+   "why": "Přestupové spekulace kolem Manchesteru United podložené Fabriziem Romanem mají solidní dosah.",
+   "pub": "2026-12-24T17:05:12+00:00",
+   "found": "2026-12-24T17:10:25.684134+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano: 29-year-old very keen to join Man United after talks\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUotSWV5al94MTNHaVlnUHNqeFI5cnBvR3NoYW1UMERjOGtyeHltTHFYR28wUkVMOHA4dXZidzkzbDlzZ3JVRllvWnFUODEyUkV2RzBjSExtV1g5QnhUQ3ZsaWtFQ1pTamtUVUh1cWtMYVNYUGNyeHpMU1JING9pWUpiR1NCRXB2YlFKaThUVlBiekRodWpueWhXYks?oc=5\nHáček: PŘEKVAPIVÁ POSILA PRO MANCHESTER UNITED?"
   }
  ],
- "updated": "2026-12-24T17:00:42.741831+00:00",
+ "updated": "2026-12-24T17:10:25.684134+00:00",
  "last_scan": {
-  "items": 262,
+  "items": 265,
   "stories": 38,
-  "new": 8,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
