@@ -31,13 +31,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Papers: Man Utd linked with 'Mick Jagger lookalike'\nZdroj: https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk\nHáček: KOHO TEĎ LOVÍ MANCHESTER UNITED?"
+  },
+  {
+   "title": "Barcelona eye Erling Haaland in €310m deal as Hansi Flick wants Man City striker",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWlFoeE9QNzc2d0VQbzFEUGdxeXdWemlYMG0zaGN5TkdmOHFCR2hfQS00MXFhVFJOei1xeENTSEhDaGRTdE1NMDFuWUtWTXc?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 41,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "HAALAND ZA ŠÍLENÝCH 310 MILIONŮ?",
+   "why": "Extrémní přestupová částka a slavná jména zaujmou, i když zdroj není důvěryhodný.",
+   "pub": "2026-12-24T00:02:00+00:00",
+   "found": "2026-12-24T00:57:45.605736+00:00",
+   "age_found": 56,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Barcelona eye Erling Haaland in €310m deal as Hansi Flick wants Man City striker\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWlFoeE9QNzc2d0VQbzFEUGdxeXdWemlYMG0zaGN5TkdmOHFCR2hfQS00MXFhVFJOei1xeENTSEhDaGRTdE1NMDFuWUtWTXc?oc=5\nHáček: HAALAND ZA ŠÍLENÝCH 310 MILIONŮ?"
   }
  ],
- "updated": "2026-12-23T22:22:29.931105+00:00",
+ "updated": "2026-12-24T00:57:45.605736+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 29,
-  "new": 27,
+  "items": 251,
+  "stories": 14,
+  "new": 11,
   "pushed": 0,
   "failed": [],
   "gemini": true
