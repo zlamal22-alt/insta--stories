@@ -815,13 +815,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mike Penders’ long Chelsea contract gets even longer, The Athletic reports\nZdroj: https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRUlpiQnlhUjJzalNjdXMzU2FkVzB6S19vLU05T2tvOE55QVFJTGN5OHJxWDNyU0FVR0F5ZWdrb3lZYTdaMWt3?oc=5\nHáček: "
+  },
+  {
+   "title": "Draper to miss Australian Open as comeback delayed",
+   "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+   "outlets": "Sky Sports",
+   "sources": 1,
+   "score": 56,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Sky Sports",
+   "pub": "2026-12-24T18:38:00+00:00",
+   "found": "2026-12-24T18:50:25.989778+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Draper to miss Australian Open as comeback delayed\nZdroj: https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed\nHáček: "
   }
  ],
- "updated": "2026-12-24T18:40:27.135595+00:00",
+ "updated": "2026-12-24T18:50:25.989778+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 31,
-  "new": 4,
+  "items": 265,
+  "stories": 33,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
