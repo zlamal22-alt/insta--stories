@@ -305,11 +305,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bournemouth injury news as Marco Rose confirms Alex Scott decision ahead of Tottenham\nZdroj: https://news.google.com/rss/articles/CBMieEFVX3lxTE8tMkZ4cGsyTzMxRzJrVEhIY0JtYjk2VzFDcTF4TWl6eHNlR3Voc0dSMFQ3OHZIdDd6TVViMFZ2M0VRUGU4OHdJY0dPbDhZOE5VVVhSX2NKM3BybjJob1hHby1keVEwclRFUHJfZC1hMXBlTXF3Z2lzbw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T13:40:32.509204+00:00",
+ "updated": "2026-12-24T13:50:28.496307+00:00",
  "last_scan": {
-  "items": 276,
-  "stories": 47,
-  "new": 8,
+  "items": 272,
+  "stories": 44,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
