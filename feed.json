@@ -383,13 +383,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea pushing for former Liverpool star as ‘concerns’ over Blues defender revealed\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxPZDB1MGxPeU02NGN3VkZqRzRUeXJ4d0FnVGVFeWJpZ1BCNEF3bVp2VElHTnFvYTExZTlacjI2aWRPb0IxbzMzMGtvYmZzbkk1c2VQaFJMSE9SRndRRDA0a2JLZjF0N2llUFpET3AxWjRBS2pBMERjUzNycXp2enY5QXF0VmlzdVotZGFPc0c3YjNBMV82VnR1dGlaT01vTWZ6MVVJdDAxM1JYVmFzcXBuVDhB?oc=5\nHáček: "
+  },
+  {
+   "title": "HERE WE GO imminent as Liverpool deal nears completion",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmNZQmZ1QzVSczZPT0NoTXliODJmRnMtbWl3YllwOEVDY1o4QVZtc3ZMbjlSSEd0UFdMSVZVVGpIcG10VzZrNEN1T0JIOW5CVGIxal9FZUcwY2lkNjZXM1J6b3ZCTmtxMHBwbmN1TTZXblZSOXFVanBYR21mcVdqYUVwVEU3cGZ3ZHNISXA1N0k1cmxoSE56Vg?oc=5",
+   "outlets": "DaveOCKOP",
+   "sources": 1,
+   "score": 65,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, here we go, Liverpool",
+   "pub": "2026-12-24T14:22:39+00:00",
+   "found": "2026-12-24T14:30:38.601929+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: HERE WE GO imminent as Liverpool deal nears completion\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmNZQmZ1QzVSczZPT0NoTXliODJmRnMtbWl3YllwOEVDY1o4QVZtc3ZMbjlSSEd0UFdMSVZVVGpIcG10VzZrNEN1T0JIOW5CVGIxal9FZUcwY2lkNjZXM1J6b3ZCTmtxMHBwbmN1TTZXblZSOXFVanBYR21mcVdqYUVwVEU3cGZ3ZHNISXA1N0k1cmxoSE56Vg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T14:20:41.515889+00:00",
+ "updated": "2026-12-24T14:30:38.601929+00:00",
  "last_scan": {
-  "items": 270,
-  "stories": 47,
-  "new": 8,
+  "items": 265,
+  "stories": 39,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
