@@ -911,12 +911,28 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: José Mourinho sends defiant message to Real Madrid fans ahead of 2027\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVpIemtTcmpwZFRZNDNoRGVXOS1MS0llT1VtUGMxY0pzYUVsenN1VEFsXy1ta0JMNF81MWtrX2FFMjFYWF9TUkJqcXlEYkV5WFRxcHI5bGNjU0hRc3V3TmhzSlN2eHVKMFBCSlNnbVptZlVnR29MV0V0V04yV0JGTXpRTXc1eDNIeURkLXEtZTIzUGZBajE2RFBLYTZoZFRrTjFDaWR3?oc=5\nHáček: "
+  },
+  {
+   "title": "Richarlison Lands At Trabzonspor Alongside Mohamed Salah And Fabinho After Bitter Tottenham Exit",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHYxeEUyQkduRWhVYUZ1bXVtRkhJX01NbG5qMVYtenNzNEl4QkFOOXFCQUFZM2traE0wVzZSQndUSkhRY0w2M0J3NmdNVW9UMFRSNHBac0tHdFVUZmlWWHEwcWV4RVBoV05xSW4zZEtTRHYyWXVKUU9KVHFhdEtKcU1oY0xDQ0o1UGowZ0xnM19kdXFQMmt1UWZBTTBXVGVqSk0zeVl3Z2drLVNzRjB1YS1sTzk2cVBJek5LVXlIYl8zN3hrOEppOXVhUXk?oc=5",
+   "outlets": "Gooner Daily",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Tottenham, Salah",
+   "pub": "2026-12-24T20:05:00+00:00",
+   "found": "2026-12-24T20:10:25.843575+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Richarlison Lands At Trabzonspor Alongside Mohamed Salah And Fabinho After Bitter Tottenham Exit\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxOSHYxeEUyQkduRWhVYUZ1bXVtRkhJX01NbG5qMVYtenNzNEl4QkFOOXFCQUFZM2traE0wVzZSQndUSkhRY0w2M0J3NmdNVW9UMFRSNHBac0tHdFVUZmlWWHEwcWV4RVBoV05xSW4zZEtTRHYyWXVKUU9KVHFhdEtKcU1oY0xDQ0o1UGowZ0xnM19kdXFQMmt1UWZBTTBXVGVqSk0zeVl3Z2drLVNzRjB1YS1sTzk2cVBJek5LVXlIYl8zN3hrOEppOXVhUXk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T20:00:46.789686+00:00",
+ "updated": "2026-12-24T20:10:25.843575+00:00",
  "last_scan": {
-  "items": 254,
-  "stories": 21,
+  "items": 256,
+  "stories": 24,
   "new": 6,
   "pushed": 0,
   "failed": [],
