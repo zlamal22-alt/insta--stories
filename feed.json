@@ -863,13 +863,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano: Liverpool alert to ‘more easy and realistic option in the market’ ahead of January\nZdroj: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbWcwR1Y5WVB3U05QYnpXOWNCUWMtdzdnV05fdEQ4eVVfWlBob04zbHh4aTJ6ZlZFZTI0ZlBQSUxwUjNrR1FfaG5mSlBtQy12U2ZIMnEtNGRWdFUxUEpRRU1zM3BqQlU3WjZRZURUUUVqVFZPTUhvZDVoLTFjc01CZ0k1blh1TE1XclZYM2ZYdmhaYkt6bC1DejRiSjJCS05KVDFWenV5UWJNeWNoNEN4LTY3eFV4WnNEMVVnaFZEamVOSFBFSkh3Q0dvS0hNZGVZMWp6cHV30gHbAUFVX3lxTE84X0xHRVNvbHVFLWlaZU1yZzRrZUQ0NDRSN1FxT3NzYnhwSjNubXhqbnpwdENoV1ZKTFhWNUN5OElqdktIZGZUczE4SFlLcmZYdE0tRFpGczQzUjR0S1JNS2pqNHFiQ00zMUplMlg5UTZsUkUwcEJteU11Z0pjVDh5SVNZck5rbWRWa3hJSXlRcnJUdUMtOU5zZTlYdTZhc05sa1RKS2VBRlh1cTFWeDlDdFFtb0E3cFZKWGV3ZlBqbzVZNm1SMFd6STF1UGx3LW9CaXNsNHFJWWZ4UQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Kinský, Souček, Krejčí, Horníček: Kdo z Čechů hraje o Boxing Day?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWZLRnFpQ09ud2JXV3pCTVJvUF80YkpMbWpzOWs5T2FRb0xWdWtYemdWaVZBNXIwWWNSNWw0REtPX2tSREV4UlBKd0FFN0puRFV3a3Q0MmdBUThFYy1qcGoxbjhCU2NoRGpMeGN1UGk2X2taNnl0bGJjSk0yaUFqWlcwQlBiZlhjbnl1cXZST0ZFcVhFcW91SDZ4YVBQYWNyWm5NY0ZmOWNvUGU1OThXa0hrZUcyZmVV?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 52,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "KDO Z ČECHŮ HRAJE BOXING DAY?",
+   "why": "Přehled svátečního programu českých legionářů v Anglii a Španělsku je ideální téma na karusel.",
+   "pub": "2026-12-24T19:02:00+00:00",
+   "found": "2026-12-24T19:20:25.410929+00:00",
+   "age_found": 18,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinský, Souček, Krejčí, Horníček: Kdo z Čechů hraje o Boxing Day?\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWZLRnFpQ09ud2JXV3pCTVJvUF80YkpMbWpzOWs5T2FRb0xWdWtYemdWaVZBNXIwWWNSNWw0REtPX2tSREV4UlBKd0FFN0puRFV3a3Q0MmdBUThFYy1qcGoxbjhCU2NoRGpMeGN1UGk2X2taNnl0bGJjSk0yaUFqWlcwQlBiZlhjbnl1cXZST0ZFcVhFcW91SDZ4YVBQYWNyWm5NY0ZmOWNvUGU1OThXa0hrZUcyZmVV?oc=5\nHáček: KDO Z ČECHŮ HRAJE BOXING DAY?"
   }
  ],
- "updated": "2026-12-24T19:10:24.605103+00:00",
+ "updated": "2026-12-24T19:20:25.410929+00:00",
  "last_scan": {
   "items": 261,
-  "stories": 30,
-  "new": 6,
+  "stories": 27,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
