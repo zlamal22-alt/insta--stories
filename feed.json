@@ -607,13 +607,45 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lecce in talks with Leonardo Bonucci: Juventus legend could take charge of Serie A club\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxPek5CQ2pTekZlMEVqMDZUNkIzWWwwMDB5Um1DRWxmZUZXd04tMU1qRUJ2SUlfVzJ6QTBWV21WdmhFWDRYUDAxX1FTZTI3TVhfTTYxN2t4bnRwZFJZSWZONWt4Ulh1R256YjVBWUpBcjZmdDVidnVqTm1seUo5OEZvekhyZmhjQWpmNlo2T2F2R1NTSnFDdDlXcnBpNG1fZzF1X2poMkRQTGVpbE1ieWZaRnNOVlJqUW8?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: Man Utd's winter budget over 50 million, Patrick Dorgu unlikely to join Roma on loan",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOazh0bUJPeGp3M2c3bzllN0hUMFgzbHJYSUh1QTdzT2NZamZfOHF5d2lQVzlwUFVteURuNS1FUGVmRkNXN1Vock9tanV6Q0JOQVA3R1pzV25TZDFnZDA4RnMzQlFQOHI1UG9uNTdaU2RUUXBNVWxSQ1FJMU1fSVpBdHlnVkRsVnp2eVE?oc=5",
+   "outlets": "AllFootball",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Romano",
+   "pub": "2026-12-24T16:14:00+00:00",
+   "found": "2026-12-24T16:20:28.624952+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Man Utd's winter budget over 50 million, Patrick Dorgu unlikely to join Roma on loan\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxOazh0bUJPeGp3M2c3bzllN0hUMFgzbHJYSUh1QTdzT2NZamZfOHF5d2lQVzlwUFVteURuNS1FUGVmRkNXN1Vock9tanV6Q0JOQVA3R1pzV25TZDFnZDA4RnMzQlFQOHI1UG9uNTdaU2RUUXBNVWxSQ1FJMU1fSVpBdHlnVkRsVnp2eVE?oc=5\nHáček: "
+  },
+  {
+   "title": "Roma Target Dorgu as Manchester United Plan January Changes",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TcjNBb283TGhNbkwyZFZURWNid3kxYjhXTDBWUGFnMXZrT19WaHlkYUxqcmxRbVlQNHh3cFVLNDFnOWtVRTR0OVIwWms0b0VYYnBZYUlfSE1Bdm5xVkZmejFnLU8zeFpBYU80am9WQQ?oc=5",
+   "outlets": "Demokratis.co.id, cwibc.co.id",
+   "sources": 2,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United",
+   "pub": "2026-12-24T16:08:46+00:00",
+   "found": "2026-12-24T16:20:28.624952+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Roma Target Dorgu as Manchester United Plan January Changes\nZdroj: https://news.google.com/rss/articles/CBMib0FVX3lxTE9TcjNBb283TGhNbkwyZFZURWNid3kxYjhXTDBWUGFnMXZrT19WaHlkYUxqcmxRbVlQNHh3cFVLNDFnOWtVRTR0OVIwWms0b0VYYnBZYUlfSE1Bdm5xVkZmejFnLU8zeFpBYU80am9WQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T16:10:28.325968+00:00",
+ "updated": "2026-12-24T16:20:28.624952+00:00",
  "last_scan": {
   "items": 257,
-  "stories": 26,
-  "new": 2,
+  "stories": 28,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
