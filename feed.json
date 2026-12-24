@@ -833,11 +833,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Draper to miss Australian Open as comeback delayed\nZdroj: https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed\nHáček: "
   }
  ],
- "updated": "2026-12-24T18:50:25.989778+00:00",
+ "updated": "2026-12-24T19:00:40.404143+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 33,
-  "new": 6,
+  "items": 263,
+  "stories": 30,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
