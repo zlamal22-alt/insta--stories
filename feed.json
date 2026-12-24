@@ -959,13 +959,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: TCU Makes Jason Eck's First Two Staff Hires Official With Ryan Grubb, Spence Nowinsky\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxQOFZvWE1MZFdaY1hyUnJHd25Lb0RKWldkUmtBeTZ3WXM2TEtPSDZRcjNnTWpienRUbm1YTFk2eHM2MERlZzdHLVlMYlhWbTFESWtMclhYMGp6aEVqR0RlTmFHem5hdl83SVN0YXgwOVdpTjlXUVNTaHRYcldnc0wxRENobDJqVzZzUXVnWF81Uk5EX0dJSEdkdVNvOVd1VzltSlQ3eXRDVmJNR1FqOFdFR0RR?oc=5\nHáček: "
+  },
+  {
+   "title": "‘Seriously considering it’: Matteo Moretto reveals Liverpool are weighing up €55m transfer",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEdJLTJnNmJ2TlljLXhvYmNyTHhGRXRKM28yY3gyTnV4VHZvdjNkRHIxN0VfWmtIcHJMNERkaWttN3h2THdCQTZFbEpqemtpTDJBLUJ5YnZid0lndlVGOTdKRE04em4wU2RXZXZWZldmRUtERnpjaWh1YlZKdDY2REVnWXlWeHhGZHl0WmVSSEt4SjZSNmpWTmRJR0VCdDFLYktJejZqbm5JUdIBrwFBVV95cUxPMjBUdjRBclN4VmVlaVhNc0t6MDZJMjB3UldZTXM3c1VZQUFUOEFpNjJ5UXllUEhXcG1UZjd4V05laUtPOE40SURORjMyZTBreXJRTnFQREZTempnMGlYZS04V1hIanh6NTBwUVNlc3hPdUlPU2FrNTVUWF9vSXptWG5ncUhYNmtMa09COFNGekkyWDJScjFpVzJkU3FlRE0xWG80LTlqajBYbEQyMDUw?oc=5",
+   "outlets": "CaughtOffside",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, Liverpool, Moretto",
+   "pub": "2026-12-24T22:21:01+00:00",
+   "found": "2026-12-24T22:40:27.240223+00:00",
+   "age_found": 19,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ‘Seriously considering it’: Matteo Moretto reveals Liverpool are weighing up €55m transfer\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEdJLTJnNmJ2TlljLXhvYmNyTHhGRXRKM28yY3gyTnV4VHZvdjNkRHIxN0VfWmtIcHJMNERkaWttN3h2THdCQTZFbEpqemtpTDJBLUJ5YnZid0lndlVGOTdKRE04em4wU2RXZXZWZldmRUtERnpjaWh1YlZKdDY2REVnWXlWeHhGZHl0WmVSSEt4SjZSNmpWTmRJR0VCdDFLYktJejZqbm5JUdIBrwFBVV95cUxPMjBUdjRBclN4VmVlaVhNc0t6MDZJMjB3UldZTXM3c1VZQUFUOEFpNjJ5UXllUEhXcG1UZjd4V05laUtPOE40SURORjMyZTBreXJRTnFQREZTempnMGlYZS04V1hIanh6NTBwUVNlc3hPdUlPU2FrNTVUWF9vSXptWG5ncUhYNmtMa09COFNGekkyWDJScjFpVzJkU3FlRE0xWG80LTlqajBYbEQyMDUw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T22:30:36.515691+00:00",
+ "updated": "2026-12-24T22:40:27.240223+00:00",
  "last_scan": {
-  "items": 249,
+  "items": 250,
   "stories": 17,
-  "new": 2,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
