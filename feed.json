@@ -799,13 +799,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool spy £78.5m double January deal for Newcastle, Brighton stars\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUk4bS1xb09Iajc2T0F5S2paNkxXa09iWTczRm54c0hvblFhM2xBMjg2OVp2aTZfNFhQLTZOeGhMdnQxanZyMmhmSS1pbjE3d3BWT3htSjJBSGZfeTFpQjVlYkVtalhoWlhublBpLVdQY2I4LUJhaEgxN0t5ejBrUmg0VGFaQ2dFaWdFMFFSV1Q0WTNvNnI2b3A0aXlQXy1pdkYwckszZmIydGFWWDlyaEVDZk5ET05FU3Fr?oc=5\nHáček: "
+  },
+  {
+   "title": "Mike Penders’ long Chelsea contract gets even longer, The Athletic reports",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRUlpiQnlhUjJzalNjdXMzU2FkVzB6S19vLU05T2tvOE55QVFJTGN5OHJxWDNyU0FVR0F5ZWdrb3lZYTdaMWt3?oc=5",
+   "outlets": "Digg",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Chelsea, The Athletic",
+   "pub": "2026-12-24T18:29:51+00:00",
+   "found": "2026-12-24T18:40:27.135595+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mike Penders’ long Chelsea contract gets even longer, The Athletic reports\nZdroj: https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRUlpiQnlhUjJzalNjdXMzU2FkVzB6S19vLU05T2tvOE55QVFJTGN5OHJxWDNyU0FVR0F5ZWdrb3lZYTdaMWt3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T18:30:34.072079+00:00",
+ "updated": "2026-12-24T18:40:27.135595+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 30,
-  "new": 10,
+  "items": 262,
+  "stories": 31,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
