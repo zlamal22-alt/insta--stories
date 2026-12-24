@@ -575,13 +575,29 @@
    "age_found": 39,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea push for former Liverpool defender with £75m man 'considering' future\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxPd1JxRjNVMW5tbl9zYWlGb05vUFB6a3p5RTBBRXR1V1UtbGQydHZXc0xUUXJxMXh3NmlmWk15WC1nUGhOQk16cEV3MmVTQ1RRSWpOSUhPZTJVNVJubTRvbnllZ2Y3cjRkckNiVjgydkZhVDhKaS1TazB3a3otelljT2MxYmVlTTFtVmxxd2o4c2dvbjVKeWRN?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: Real Madrid plan to finalize Bellingham's contract extension in 2027 to ward off PL interest",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDlGTHNrSDBpNmNkbFNSM0hLNlAtZHM5QkRZSE9KVm1nRUQ2QndsOVBzeUZ0dE9VcmJ2NU5IellWRmFFV3hheGJzaTVQdVJoNkhCZGYtNUtHb0lVTENSTFAxQnNDOGFtQXdnb0FqNWtCdjBlSkhUVVVqbHFKdmhaLS1zRzUtOXhMU09kajlyV3dhVmJsek93?oc=5",
+   "outlets": "AllFootball",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Bellingham, Romano",
+   "pub": "2026-12-24T15:23:26+00:00",
+   "found": "2026-12-24T15:30:35.311693+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Real Madrid plan to finalize Bellingham's contract extension in 2027 to ward off PL interest\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDlGTHNrSDBpNmNkbFNSM0hLNlAtZHM5QkRZSE9KVm1nRUQ2QndsOVBzeUZ0dE9VcmJ2NU5IellWRmFFV3hheGJzaTVQdVJoNkhCZGYtNUtHb0lVTENSTFAxQnNDOGFtQXdnb0FqNWtCdjBlSkhUVVVqbHFKdmhaLS1zRzUtOXhMU09kajlyV3dhVmJsek93?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T15:20:27.275477+00:00",
+ "updated": "2026-12-24T15:30:35.311693+00:00",
  "last_scan": {
-  "items": 280,
-  "stories": 47,
-  "new": 8,
+  "items": 277,
+  "stories": 42,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
