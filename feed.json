@@ -591,13 +591,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Real Madrid plan to finalize Bellingham's contract extension in 2027 to ward off PL interest\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDlGTHNrSDBpNmNkbFNSM0hLNlAtZHM5QkRZSE9KVm1nRUQ2QndsOVBzeUZ0dE9VcmJ2NU5IellWRmFFV3hheGJzaTVQdVJoNkhCZGYtNUtHb0lVTENSTFAxQnNDOGFtQXdnb0FqNWtCdjBlSkhUVVVqbHFKdmhaLS1zRzUtOXhMU09kajlyV3dhVmJsek93?oc=5\nHáček: "
+  },
+  {
+   "title": "Lecce in talks with Leonardo Bonucci: Juventus legend could take charge of Serie A club",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPek5CQ2pTekZlMEVqMDZUNkIzWWwwMDB5Um1DRWxmZUZXd04tMU1qRUJ2SUlfVzJ6QTBWV21WdmhFWDRYUDAxX1FTZTI3TVhfTTYxN2t4bnRwZFJZSWZONWt4Ulh1R256YjVBWUpBcjZmdDVidnVqTm1seUo5OEZvekhyZmhjQWpmNlo2T2F2R1NTSnFDdDlXcnBpNG1fZzF1X2poMkRQTGVpbE1ieWZaRnNOVlJqUW8?oc=5",
+   "outlets": "Dailysports",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Juventus",
+   "pub": "2026-12-24T15:25:29+00:00",
+   "found": "2026-12-24T15:40:26.401181+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lecce in talks with Leonardo Bonucci: Juventus legend could take charge of Serie A club\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxPek5CQ2pTekZlMEVqMDZUNkIzWWwwMDB5Um1DRWxmZUZXd04tMU1qRUJ2SUlfVzJ6QTBWV21WdmhFWDRYUDAxX1FTZTI3TVhfTTYxN2t4bnRwZFJZSWZONWt4Ulh1R256YjVBWUpBcjZmdDVidnVqTm1seUo5OEZvekhyZmhjQWpmNlo2T2F2R1NTSnFDdDlXcnBpNG1fZzF1X2poMkRQTGVpbE1ieWZaRnNOVlJqUW8?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T15:30:35.311693+00:00",
+ "updated": "2026-12-24T15:40:26.401181+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 42,
-  "new": 4,
+  "items": 276,
+  "stories": 41,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
