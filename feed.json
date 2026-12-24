@@ -879,13 +879,29 @@
    "age_found": 18,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinský, Souček, Krejčí, Horníček: Kdo z Čechů hraje o Boxing Day?\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWZLRnFpQ09ud2JXV3pCTVJvUF80YkpMbWpzOWs5T2FRb0xWdWtYemdWaVZBNXIwWWNSNWw0REtPX2tSREV4UlBKd0FFN0puRFV3a3Q0MmdBUThFYy1qcGoxbjhCU2NoRGpMeGN1UGk2X2taNnl0bGJjSk0yaUFqWlcwQlBiZlhjbnl1cXZST0ZFcVhFcW91SDZ4YVBQYWNyWm5NY0ZmOWNvUGU1OThXa0hrZUcyZmVV?oc=5\nHáček: KDO Z ČECHŮ HRAJE BOXING DAY?"
+  },
+  {
+   "title": "Nusa to Arsenal: Kicker Says Leipzig Now Open to Offers Near €100m",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmhKQ1U2OFE1c3RORG1obF9WM3B4NzZwSnJNbGxZeTRWbHVoVkJLZ0R6YWVkTFpDem1DZGJrM2VYTjd2eEtqUk9QeW1XWlItXzFUNWpvOFhqTDZuWkZza1lFQTdQdHpRQ2gwMldMeGE4YUVRVnNCQkVReFFnSDM1VEVMcnNvVW1JQVQ0clNtN3lPMk9WbUE?oc=5",
+   "outlets": "The False 9",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Arsenal",
+   "pub": "2026-12-24T19:20:37+00:00",
+   "found": "2026-12-24T19:30:31.498892+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nusa to Arsenal: Kicker Says Leipzig Now Open to Offers Near €100m\nZdroj: https://news.google.com/rss/articles/CBMilgFBVV95cUxPWmhKQ1U2OFE1c3RORG1obF9WM3B4NzZwSnJNbGxZeTRWbHVoVkJLZ0R6YWVkTFpDem1DZGJrM2VYTjd2eEtqUk9QeW1XWlItXzFUNWpvOFhqTDZuWkZza1lFQTdQdHpRQ2gwMldMeGE4YUVRVnNCQkVReFFnSDM1VEVMcnNvVW1JQVQ0clNtN3lPMk9WbUE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T19:20:25.410929+00:00",
+ "updated": "2026-12-24T19:30:31.498892+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 27,
-  "new": 2,
+  "items": 260,
+  "stories": 25,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
