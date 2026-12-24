@@ -639,15 +639,35 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Roma Target Dorgu as Manchester United Plan January Changes\nZdroj: https://news.google.com/rss/articles/CBMib0FVX3lxTE9TcjNBb283TGhNbkwyZFZURWNid3kxYjhXTDBWUGFnMXZrT19WaHlkYUxqcmxRbVlQNHh3cFVLNDFnOWtVRTR0OVIwWms0b0VYYnBZYUlfSE1Bdm5xVkZmejFnLU8zeFpBYU80am9WQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 62,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, leaves, velká částka, Tottenham",
+   "pub": "2026-12-24T16:25:39+00:00",
+   "found": "2026-12-24T16:30:47.975944+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal\nZdroj: https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-24T16:20:28.624952+00:00",
+ "updated": "2026-12-24T16:30:47.975944+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 28,
-  "new": 9,
+  "items": 247,
+  "stories": 21,
+  "new": 6,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: fotbalová reprezentace (HTTPError)"
+  ],
   "gemini": true
  }
 }
