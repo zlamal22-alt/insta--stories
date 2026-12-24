@@ -719,13 +719,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano: 29-year-old very keen to join Man United after talks\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUotSWV5al94MTNHaVlnUHNqeFI5cnBvR3NoYW1UMERjOGtyeHltTHFYR28wUkVMOHA4dXZidzkzbDlzZ3JVRllvWnFUODEyUkV2RzBjSExtV1g5QnhUQ3ZsaWtFQ1pTamtUVUh1cWtMYVNYUGNyeHpMU1JING9pWUpiR1NCRXB2YlFKaThUVlBiekRodWpueWhXYks?oc=5\nHáček: PŘEKVAPIVÁ POSILA PRO MANCHESTER UNITED?"
+  },
+  {
+   "title": "Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTlCQk11OU1VWW1FS3pRYndqcFRVRFNQU1NiaHNaQnluanUxa1JPUjhuSGQzOElIX21TOWhfZ1doNlJ5enBSVUViYjE5NlppaDRuSll6YWJXNHg2QWNoY19fMDFuUDNhd1hIMmQyRkdrZ3JhSXktMmp0MHkxRGhIUEwweVh2ejFnamdZeF9kOA?oc=5",
+   "outlets": "Football365",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Arsenal",
+   "pub": "2026-12-24T17:16:29+00:00",
+   "found": "2026-12-24T17:20:25.589178+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal rocked as insider reveals ‘more likely’ route for £100m attacker\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTlCQk11OU1VWW1FS3pRYndqcFRVRFNQU1NiaHNaQnluanUxa1JPUjhuSGQzOElIX21TOWhfZ1doNlJ5enBSVUViYjE5NlppaDRuSll6YWJXNHg2QWNoY19fMDFuUDNhd1hIMmQyRkdrZ3JhSXktMmp0MHkxRGhIUEwweVh2ejFnamdZeF9kOA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T17:10:25.684134+00:00",
+ "updated": "2026-12-24T17:20:25.589178+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 38,
-  "new": 7,
+  "items": 268,
+  "stories": 43,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
