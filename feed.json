@@ -783,12 +783,28 @@
    "age_found": 14,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vinícius reveals his future Real Madrid exit plans\nZdroj: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWhueFlMLVlwZXZWVURYcnBlenZ0YTBCQzVoN0JmcmtnMFNDQmlma25Ka0JVU2ViNVVEU2JPU014QkU0Y2xmZUswOWRTYVktYWhYNUxLbnhBWjFnSGNfbFRwQXVSeVhlVUZZZnhVYVRuTXY5Ym9FRy1QWDRuWEx6RGUwM1BJcm44dXo5Zw?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool spy £78.5m double January deal for Newcastle, Brighton stars",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUk4bS1xb09Iajc2T0F5S2paNkxXa09iWTczRm54c0hvblFhM2xBMjg2OVp2aTZfNFhQLTZOeGhMdnQxanZyMmhmSS1pbjE3d3BWT3htSjJBSGZfeTFpQjVlYkVtalhoWlhublBpLVdQY2I4LUJhaEgxN0t5ejBrUmg0VGFaQ2dFaWdFMFFSV1Q0WTNvNnI2b3A0aXlQXy1pdkYwckszZmIydGFWWDlyaEVDZk5ET05FU3Fr?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Liverpool",
+   "pub": "2026-12-24T18:12:05+00:00",
+   "found": "2026-12-24T18:20:40.125472+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool spy £78.5m double January deal for Newcastle, Brighton stars\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUk4bS1xb09Iajc2T0F5S2paNkxXa09iWTczRm54c0hvblFhM2xBMjg2OVp2aTZfNFhQLTZOeGhMdnQxanZyMmhmSS1pbjE3d3BWT3htSjJBSGZfeTFpQjVlYkVtalhoWlhublBpLVdQY2I4LUJhaEgxN0t5ejBrUmg0VGFaQ2dFaWdFMFFSV1Q0WTNvNnI2b3A0aXlQXy1pdkYwckszZmIydGFWWDlyaEVDZk5ET05FU3Fr?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T18:10:39.690481+00:00",
+ "updated": "2026-12-24T18:20:40.125472+00:00",
  "last_scan": {
-  "items": 263,
-  "stories": 34,
+  "items": 261,
+  "stories": 32,
   "new": 5,
   "pushed": 0,
   "failed": [],
