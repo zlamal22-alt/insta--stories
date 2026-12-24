@@ -481,15 +481,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: “Liverpool are closing in” – Fabrizio Romano drops exciting Liverpool update ahead of the January transfer window\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxNVWVvVXZ6N1BxblZBSktWUk13anR0MUhsQnI2WUIydFhkWlhfT2hGWlQ0dkFyUVZwNTMtR2QzRE1xbXRBS1MtQ01pUlIycmhOV3FnYVJKeHN0YW1LbS0tMnB3ZzhBM0l2YUdBdXVuZ2JRWW1pVEViLTU3OVBOeXZONjdWSDFnZ003Z1JlUjMzMWMzcTBqWjROSkExLW00NFlod3l2U3FyZFNlNWF1RHdjYtIBtgFBVV95cUxNblRMd25TZHM0bXl0aXdFcjEwVWREakg4M2tIMjE5OVBwT3o0MkIwN0hMSG1yel9QUDNfaDQyczh2TXNFV25BU0gtbmxuRzFsYU5kTU1LLXNmZV9RalZ1NS0tMWt0TUlTQUpVZDY5TUszNmlEX2dpbGY1c0l5d04tMUk5bm5BcExRSXVTVlpnUUhuNFJCeUR3Qk8zaWpNNzVKWG1jeDgxR0NjXy1PcDdzUm10d3ZyUQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-24T14:55:58.022898+00:00",
+ "updated": "2026-12-24T15:00:45.755443+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 41,
-  "new": 2,
+  "items": 269,
+  "stories": 38,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
