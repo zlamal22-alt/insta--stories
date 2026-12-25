@@ -1039,13 +1039,29 @@
    "age_found": 16,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Why Antonin Kinsky refuses to dwell on Hull City blunder before Bournemouth\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1nV3ZOX21kVXpwTzdEY1A3TWc2ajNsMnlGbWNOcVgzQV90OHM4NnNpX2t0VEhwTXNVZ1hIOGp2WGh3a3QyaGgyQTVMZVlZNzVuRFFZNlNpeGlrcENiV182aGlMZ053QUlYZzdHSEQwQS1pZTV5QklGeEplMjVJSmRQY285VVRSQWJCeTRhUFowU1RKWlR0MjRzWWE1eXV0eUE?oc=5\nHáček: "
+  },
+  {
+   "title": "Tomás Aranda becomes Argentina's most valuable player at €20m as Juventus and Arsenal circle",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UE5rRjV6MXp6QUMzd2d3WEk2N2xydDNSeE9GSmtfdG1wbExzNFNBVk5PLVhpR3lyanNCck5fLXZOQVFoUFBUbHVCRFF3STQ?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 48,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Arsenal, Juventus",
+   "pub": "2026-12-25T00:47:00+00:00",
+   "found": "2026-12-25T01:00:40.322000+00:00",
+   "age_found": 14,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tomás Aranda becomes Argentina's most valuable player at €20m as Juventus and Arsenal circle\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UE5rRjV6MXp6QUMzd2d3WEk2N2xydDNSeE9GSmtfdG1wbExzNFNBVk5PLVhpR3lyanNCck5fLXZOQVFoUFBUbHVCRFF3STQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:50:40.131721+00:00",
+ "updated": "2026-12-25T01:00:40.322000+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 13,
-  "new": 1,
+  "items": 249,
+  "stories": 17,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
