@@ -1087,19 +1087,31 @@
    "age_found": 29,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick tells allies 'anything is possible' as Milan's €80m bid with buy-back clause stalls\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE82a2k0OHNaZTVPTlRNNF9mcWxvYnItbTlmN1prbU4xbFVqX2Fvb04zOGx6WnNVYW1pdF81YU5ZMVN5U1plRVhmODRxaFVsWmc?oc=5\nHáček: "
+  },
+  {
+   "title": "BBC Predicts Manchester United Relegation and Manchester City Second Place",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXRETHYzM1pRaVZWUzR4N2prOXZ0SVBCVEo4LWFLelRicnpzNFF1WS11TzZhQmRVbHc4bjFrb1BuWUFGMzN3blBkX045UXJ2Q0Y0cDNSbmhoMGJ2T3JMbVRNZ1J4RDhrQ1djVVVYNkJhT1N4M3lSN0daakJ5Nk1HSnVnb0xfQQ?oc=5",
+   "outlets": "조선일보",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Manchester City",
+   "pub": "2026-12-25T03:05:23+00:00",
+   "found": "2026-12-25T03:10:25.617556+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: BBC Predicts Manchester United Relegation and Manchester City Second Place\nZdroj: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXRETHYzM1pRaVZWUzR4N2prOXZ0SVBCVEo4LWFLelRicnpzNFF1WS11TzZhQmRVbHc4bjFrb1BuWUFGMzN3blBkX045UXJ2Q0Y0cDNSbmhoMGJ2T3JMbVRNZ1J4RDhrQ1djVVVYNkJhT1N4M3lSN0daakJ5Nk1HSnVnb0xfQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T03:00:55.450786+00:00",
+ "updated": "2026-12-25T03:10:25.617556+00:00",
  "last_scan": {
   "items": 240,
   "stories": 7,
-  "new": 0,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
