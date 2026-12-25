@@ -1535,13 +1535,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United expected to release Luke Shaw in summer – Romano\nZdroj: https://news.google.com/rss/articles/CBMipwFBVV95cUxQVmdfajU3UThzM2UxRlp2WEt3ZmltZXlXV3ZtZTNNNnAwbzU1QzIweXdpUE5OQUpTWWc3OG1walZSOTA5bDdTUmhWa1l3dXp6Y1FwODBka2dyZHVqRWY1RVZwMG12WnJUeXVjbG4zMDg0Y2RvQTZWd0FGdl9DSzd2bm1RUmNZMzBuZURPNjRhVjgxSXZvclY4SVFDeVFfOEx0VTlVRm13VdIBrAFBVV95cUxQZEw5X3gyeFJ6dmZrcENhcTZDRGFqUGU2YzRhV0pVMEYtaDlua1JUMTN6aVBqZjNJWFptdURyemFvak10VWhWYUJYVTJhRXZqVmpNOUpZNnByNjNqOTU0enZ0eUFJTHBMei1MeXB0c2taeVpCeTluT2RJTy03TGxnV090cWVLTmJQRXdHdWw0YXA3YnUzNTVBOTM1d2VYZ2dYRlQtemJtNjRnVXBT?oc=5\nHáček: "
+  },
+  {
+   "title": "Barcelona rejected: Arsenal shut the door on a move for young defender",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnBYSkdEeVZZalF1a2FOOV9IUzZ3UDVhQVN0M2hjSGU3NDFnX3N3NnRoeWhmYThtNGQ2dkJOT3JUQXhtZ0YwbS13d2Uxby03N0pzdTZhVzZtcVU5eVNZSTV3RHhyelo0SF93Q0tIbmlpUGVQcDJFUF9TbEZMSGVlSEFUVkk0Zi1POFR2SDh5Yi1xdWQ3cGo1OC1JSGhjQnVI?oc=5",
+   "outlets": "Dailysports",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Barcelona, Arsenal",
+   "pub": "2026-12-25T09:22:01+00:00",
+   "found": "2026-12-25T09:30:33.705695+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Barcelona rejected: Arsenal shut the door on a move for young defender\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnBYSkdEeVZZalF1a2FOOV9IUzZ3UDVhQVN0M2hjSGU3NDFnX3N3NnRoeWhmYThtNGQ2dkJOT3JUQXhtZ0YwbS13d2Uxby03N0pzdTZhVzZtcVU5eVNZSTV3RHhyelo0SF93Q0tIbmlpUGVQcDJFUF9TbEZMSGVlSEFUVkk0Zi1POFR2SDh5Yi1xdWQ3cGo1OC1JSGhjQnVI?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T09:20:29.058495+00:00",
+ "updated": "2026-12-25T09:30:33.705695+00:00",
  "last_scan": {
   "items": 259,
-  "stories": 31,
-  "new": 6,
+  "stories": 30,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
