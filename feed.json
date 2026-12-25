@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
-   "url": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "KOHO TEĎ LOVÍ MANCHESTER UNITED?",
-   "why": "Bizarní přestupová spekulace s přirovnáním k rockerovi má virální potenciál na pobavení fanoušků.",
-   "pub": "2026-12-23T22:15:00+00:00",
-   "found": "2026-12-23T22:22:29.931105+00:00",
-   "age_found": 7,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Papers: Man Utd linked with 'Mick Jagger lookalike'\nZdroj: https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk\nHáček: KOHO TEĎ LOVÍ MANCHESTER UNITED?"
-  },
-  {
    "title": "Barcelona eye Erling Haaland in €310m deal as Hansi Flick wants Man City striker",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwWlFoeE9QNzc2d0VQbzFEUGdxeXdWemlYMG0zaGN5TkdmOHFCR2hfQS00MXFhVFJOei1xeENTSEhDaGRTdE1NMDFuWUtWTXc?oc=5",
    "outlets": "懂球帝",
@@ -2319,13 +2303,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €250 million for Arda Güler? Real Madrid reportedly reject a record-breaking offer from PSG\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0l4U2hSci1HUWNfaDNKbWN3QkhkU3hMMUZsMDd6dm94RWo4OWZHX0RIVUZwcExuUWtEa1JINXZCaWcwdV9ZRDc5ZG45bk94TnNoSW1CQkp3TUR6R2hicTFFcHlNelo3ckdtVEZYY3lBNDZ1NXdhUzNuN0VLVzRDN3lSUW95RHNtbjZ3ZTJRU0czU3RLelBNZTBWZ3BUUjdvYkNkSjBvZV9vME1DeWk5bmNDZGE5SXZJQUpJ?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool re-enter race for Endrick and prepare to rival Arsenal for Real Madrid forward",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVmdoNGhZY1o5YVhWeDRocU9kenJEWmJUNkdyVlNIc004M1FqYWo5ODhULWdZUUt3QjJXLUVENU1sYjhvN0tqYVRhclVCOHM?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Liverpool",
+   "pub": "2026-12-25T22:17:00+00:00",
+   "found": "2026-12-25T22:30:35.653568+00:00",
+   "age_found": 14,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool re-enter race for Endrick and prepare to rival Arsenal for Real Madrid forward\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVmdoNGhZY1o5YVhWeDRocU9kenJEWmJUNkdyVlNIc004M1FqYWo5ODhULWdZUUt3QjJXLUVENU1sYjhvN0tqYVRhclVCOHM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T22:20:41.889132+00:00",
+ "updated": "2026-12-25T22:30:35.653568+00:00",
  "last_scan": {
-  "items": 251,
-  "stories": 13,
-  "new": 1,
+  "items": 253,
+  "stories": 15,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
