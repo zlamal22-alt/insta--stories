@@ -2193,13 +2193,24 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Midfielder's Celtic Return Officially Confirmed\nZdroj: https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjMweWxibVp2SW84UVhFNzVzZjhrQkdVV0lZQk5CN3htQ2p1OUp1WGs1RXQzelo1ekJMVVN4U1dmUTRUdTE2a2VtckNDbmZwdWNreVZVZl9jS3N2bWYtbVpjS3pKU3ZPcnF6QUNac0VBZ203RzhOU0xnaW5kd2FIZjJMdE1hMGhhUWVXVU14Z2hxczNRazBTSmk2OEl1MnhwZ19iR3c5OEFoSGloODZFV0xERlVYZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T18:10:24.599181+00:00",
+ "updated": "2026-12-25T18:20:34.233644+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 29,
-  "new": 7,
+  "items": 236,
+  "stories": 6,
+  "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
