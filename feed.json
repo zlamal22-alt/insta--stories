@@ -1983,17 +1983,31 @@
    "age_found": 56,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník chce Javorčeka: levý bek, který ve Slavii nikdy nehrál, má vyřešit ostravskou díru\nZdroj: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa3lHa1FwbF9jVGR4ZUpIMmNXTE9GcnZmUGNBemtqZENWVkhHMF9Ka0ZqMFRnZGZ5UXA2R1A1MlpEZzFkd05ybkRtc0pGRjdGeW1uRHNBaWFfdmpSX1FGNWVoSnotX2RubUZ1eFd1MjJ2UTFZNnUwcE5SRUx4OU01ZVBCVS1QWTJaVm10VWN3THh2Skktd3l1UmkyOHBRZkt1Rjd5X1JQSXhDSjlybVpnNkUyMXFlcGJEWmpHdE4ybHVoN1ZYYXJseA?oc=5\nHáček: "
+  },
+  {
+   "title": "Otřes před duelem s Českem na MS dvacítek. Rodina ošklivě zraněného hráče vyrazila do Kanady",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-otres-pred-duelem-s-ceskem-na-ms-dvacitek-rodina-osklive-zraneneho-hrace-vyrazila-do-kanady-5601036",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, zranění",
+   "pub": "2026-12-25T15:36:34+01:00",
+   "found": "2026-12-25T14:40:01.977356+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Otřes před duelem s Českem na MS dvacítek. Rodina ošklivě zraněného hráče vyrazila do Kanady\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-otres-pred-duelem-s-ceskem-na-ms-dvacitek-rodina-osklive-zraneneho-hrace-vyrazila-do-kanady-5601036\nHáček: "
   }
  ],
- "updated": "2026-12-25T14:30:47.567826+00:00",
+ "updated": "2026-12-25T14:40:01.977356+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 19,
-  "new": 3,
+  "items": 255,
+  "stories": 18,
+  "new": 2,
   "pushed": 0,
-  "failed": [
-   "GN: \"Florian Plettenberg\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
