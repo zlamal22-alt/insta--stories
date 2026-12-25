@@ -1089,13 +1089,24 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick tells allies 'anything is possible' as Milan's €80m bid with buy-back clause stalls\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE82a2k0OHNaZTVPTlRNNF9mcWxvYnItbTlmN1prbU4xbFVqX2Fvb04zOGx6WnNVYW1pdF81YU5ZMVN5U1plRVhmODRxaFVsWmc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T02:10:36.007302+00:00",
+ "updated": "2026-12-25T02:20:32.850141+00:00",
  "last_scan": {
-  "items": 239,
-  "stories": 7,
-  "new": 1,
+  "items": 232,
+  "stories": 0,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
