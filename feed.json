@@ -1023,13 +1023,29 @@
    "age_found": 34,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool transfer news: Loan dilemma leaves Reds with costly decision\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUVFSW0zb01kOHpCLWZEbUpFdUVKdi11MHZYZ1ZQZFVabGM0OS1KQ21Jejl5TFhtNkRDUTI3YjFZZXNMQXVTUkQ4UzBiSE43SkJLY0NUSmNjaHhsd3o1YU1hSWJNaEpFZl9ONUNJd0s4WkQ1bFFhOWdYN1JwNHhXRnFlVGtWWnVXZGdMYU9jYlhuMU91ek9r?oc=5\nHáček: "
+  },
+  {
+   "title": "Why Antonin Kinsky refuses to dwell on Hull City blunder before Bournemouth",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1nV3ZOX21kVXpwTzdEY1A3TWc2ajNsMnlGbWNOcVgzQV90OHM4NnNpX2t0VEhwTXNVZ1hIOGp2WGh3a3QyaGgyQTVMZVlZNzVuRFFZNlNpeGlrcENiV182aGlMZ053QUlYZzdHSEQwQS1pZTV5QklGeEplMjVJSmRQY285VVRSQWJCeTRhUFowU1RKWlR0MjRzWWE1eXV0eUE?oc=5",
+   "outlets": "To The Lane And Back",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Kinsky",
+   "pub": "2026-12-25T00:35:00+00:00",
+   "found": "2026-12-25T00:50:40.131721+00:00",
+   "age_found": 16,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Why Antonin Kinsky refuses to dwell on Hull City blunder before Bournemouth\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1nV3ZOX21kVXpwTzdEY1A3TWc2ajNsMnlGbWNOcVgzQV90OHM4NnNpX2t0VEhwTXNVZ1hIOGp2WGh3a3QyaGgyQTVMZVlZNzVuRFFZNlNpeGlrcENiV182aGlMZ053QUlYZzdHSEQwQS1pZTV5QklGeEplMjVJSmRQY285VVRSQWJCeTRhUFowU1RKWlR0MjRzWWE1eXV0eUE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:40:25.457606+00:00",
+ "updated": "2026-12-25T00:50:40.131721+00:00",
  "last_scan": {
-  "items": 244,
-  "stories": 12,
-  "new": 0,
+  "items": 245,
+  "stories": 13,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
