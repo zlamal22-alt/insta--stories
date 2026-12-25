@@ -1887,13 +1887,29 @@
    "age_found": 26,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia očima Ondreje Krištofíka: co z roku 1996 platí i dnes?\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxPQUF5Y1VTRXlXNU1IalhLNzRJaDZwVWRNdTJ2TXdySGRaVmlWaXhxQk85RGZ6U3UtRWIxV2ZldFFtM0I4aHcxLVFRQVNwSWZ5T3N3cU4zeHBjU09BLVJvWlFiVFBKeG9tTjBlYUtKVnFwSFlIcU9LTEpuLWR3QThpSWN6ZXo0SjNtWEl0ck9GQWp4dzhLckVrSjdTQ2FPZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Sejk a Radosta dovnitř, Kabongo ven? Plzeň chystá velké změny",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMl94bjk1NERNYjFJRmxWWjU5TmwxbVgzeDR5ZWxyaDV6QU1mUG9nZFdhaGFycGhqa2dIT2p1ZFdxMC1qR2pEcWhoUDlkTGtlTU00cHhhX2dqMGhoYU9IU3pYanY1VE9kMHpYQksyQkI4MDF1WXFiN3U1ZlgzcmxhdjlqVXRQMTJsdmVhUHZmZGlEaHlmSjhXXzBjSWxHd2tXcXNtRmVqTQ?oc=5",
+   "outlets": "Médium.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-25T13:22:57+00:00",
+   "found": "2026-12-25T13:30:36.031882+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sejk a Radosta dovnitř, Kabongo ven? Plzeň chystá velké změny\nZdroj: https://news.google.com/rss/articles/CBMipwFBVV95cUxNMl94bjk1NERNYjFJRmxWWjU5TmwxbVgzeDR5ZWxyaDV6QU1mUG9nZFdhaGFycGhqa2dIT2p1ZFdxMC1qR2pEcWhoUDlkTGtlTU00cHhhX2dqMGhoYU9IU3pYanY1VE9kMHpYQksyQkI4MDF1WXFiN3U1ZlgzcmxhdjlqVXRQMTJsdmVhUHZmZGlEaHlmSjhXXzBjSWxHd2tXcXNtRmVqTQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T13:20:26.997703+00:00",
+ "updated": "2026-12-25T13:30:36.031882+00:00",
  "last_scan": {
-  "items": 258,
+  "items": 261,
   "stories": 26,
-  "new": 8,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
