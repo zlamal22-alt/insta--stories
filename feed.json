@@ -2335,13 +2335,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: De Zerbi says Tottenham must spend in January to keep up with competition\nZdroj: https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition\nHáček: "
+  },
+  {
+   "title": "Romano denies Manchester United interest in Darwin Nunez",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFlvelpEOUt3di15TVFpZ0dEVTlsSnJoSE9nS2prcU5MWEY2TXhoN3Bib0Z0c0JTeDhWRTQzM08tNU9ES2xiWmhNcVNXemVrcHkwbHZfRDhVMGNucUIxcHRQX2FYTFZsZGNqaUNjWWtWR2luZVd3a3pST2R1RkZSSGk2dGY2MFdJWUEzQ0prdFhVZzhUQm1v?oc=5",
+   "outlets": "Operativ Məlumat Mərkəzi",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Romano",
+   "pub": "2026-12-25T23:43:14+00:00",
+   "found": "2026-12-25T23:50:28.493379+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano denies Manchester United interest in Darwin Nunez\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFlvelpEOUt3di15TVFpZ0dEVTlsSnJoSE9nS2prcU5MWEY2TXhoN3Bib0Z0c0JTeDhWRTQzM08tNU9ES2xiWmhNcVNXemVrcHkwbHZfRDhVMGNucUIxcHRQX2FYTFZsZGNqaUNjWWtWR2luZVd3a3pST2R1RkZSSGk2dGY2MFdJWUEzQ0prdFhVZzhUQm1v?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T23:40:24.824977+00:00",
+ "updated": "2026-12-25T23:50:28.493379+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 12,
-  "new": 0,
+  "items": 246,
+  "stories": 13,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
