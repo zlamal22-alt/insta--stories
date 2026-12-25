@@ -1807,13 +1807,29 @@
    "age_found": 44,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poslední zápas odehrál s páskou. Od té doby český obránce nehraje\nZdroj: https://news.google.com/rss/articles/CBMikgJBVV95cUxPeHpxN2hvcngxbV9VVHBDejdNUnhUVTdoaUUwY3BTZXZWRmNkZjFXeTVtNWNsYjFGOVlyOHhrNEwzaUVaR2RoZmxKR201MW1STGRmUWhrR0YzSXVrMmVGSHF1aTJsaUF5S0labW1jNm1sS1B1T3pYWkdhYWQ4LUtWa3ZxWWplbFVBOXZHSkNPZl93Y3Z2MnF0dHdHY2dWa0doR20tcEM0Mlo2akE4RDVBYlZDeFhYYmUweVlST2kwZFVaa0M3OGNnNEh0WU96YkJ3SW03eFpYQkxkTXVlUkl6NjY2M0ZKbVQ0a0phaHFrSFVBXzJzdjBrcVROSVdrTjBINUpWdkQwd0lLYWg4RHp2X19B?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid close on mind-blowing, multi-year Jude Bellingham contract with Ballon d'Or clause attached - Exclusive",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZC1zd2gyMmxHTzVyaTFRVE1jdmlRS3dmN0dYRE9SNjN0c3pTYmJMV0hHMVVnaWRwTnJPSGN0aGxvanR2UlBZNmR5aEJwMzRGVzFOaVdNV0hMcVlRWk1HcGR3eWt5Ym9IdFl3R3VQWFhxZmE0RVBERmpOVGJPXzlCNkJNOHJEeEdSLUhFcUlXXzVlUk51MzZubVRjTGJkRjFUYnVVc1lHWkRrRnNSZ3ExVnNMZElKUDBx?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Bellingham",
+   "pub": "2026-12-25T12:33:46+00:00",
+   "found": "2026-12-25T12:40:31.264082+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid close on mind-blowing, multi-year Jude Bellingham contract with Ballon d'Or clause attached - Exclusive\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZC1zd2gyMmxHTzVyaTFRVE1jdmlRS3dmN0dYRE9SNjN0c3pTYmJMV0hHMVVnaWRwTnJPSGN0aGxvanR2UlBZNmR5aEJwMzRGVzFOaVdNV0hMcVlRWk1HcGR3eWt5Ym9IdFl3R3VQWFhxZmE0RVBERmpOVGJPXzlCNkJNOHJEeEdSLUhFcUlXXzVlUk51MzZubVRjTGJkRjFUYnVVc1lHWkRrRnNSZ3ExVnNMZElKUDBx?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T12:30:33.003737+00:00",
+ "updated": "2026-12-25T12:40:31.264082+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 27,
-  "new": 3,
+  "items": 269,
+  "stories": 32,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
