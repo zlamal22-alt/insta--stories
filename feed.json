@@ -1135,13 +1135,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dynamo Moscow makes €18m offer for Vasilije Kostov\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUNNREh1OGJXcWxaSEpjdUU1ejZCNENrNFlOZXZYUWs3T1JJYkdpTnd6N3NOZHk5V21DbmgwbWtWYURCdlVXOUdoWGRWNWZZS1lHMUFOM2drajVhM3RQMTQyaGY5OUxyNmQzZjJ0bDc3ZTJJejlBS3hyUHlmbEV2ZlMwT3lkR1dnSFhOZFc1aU9uRDNkZGtLZVhheXpRWnpjNUV1a2xqclpQcnNCMUFFeHhKTXBWMFhN?oc=5\nHáček: "
+  },
+  {
+   "title": "Aleš Majer wins Chance Liga autumn coach vote with 7 votes as Mladá Boleslav sit third",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlM2pBNWZZRC1nd29aYUhTSGlaZVp5RHBCYTdKT0FiOVJwTmdKd3pKN1hQNF8xWGk0T1o1cEdtSE90TEstQlprS3VpcmFNbGs?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Chance liga",
+   "pub": "2026-12-25T04:33:00+00:00",
+   "found": "2026-12-25T04:50:29.574041+00:00",
+   "age_found": 17,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Aleš Majer wins Chance Liga autumn coach vote with 7 votes as Mladá Boleslav sit third\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlM2pBNWZZRC1nd29aYUhTSGlaZVp5RHBCYTdKT0FiOVJwTmdKd3pKN1hQNF8xWGk0T1o1cEdtSE90TEstQlprS3VpcmFNbGs?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T04:40:28.065791+00:00",
+ "updated": "2026-12-25T04:50:29.574041+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 12,
-  "new": 0,
+  "items": 245,
+  "stories": 15,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
