@@ -1777,11 +1777,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Noussair Mazraoui reportedly offered to Galatasaray, with Fenerbahce and Milan also watching\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1R3STF2ZDdWSDczNTNtX2lweTF2Wk1ZdHVfWExlVy1JZ0FHS19jYXBfUmw0dmxUQ3JyUUNnb0h3SWF3MS1DSkJjOWNsTlYzTTFSZUlvVm96S1lhWnQ0UW8tTEJjYjFDZTc0d3pZbkltLS0tVXhsMjlBbUJtNVZBY29kV0ZaOXdEOGhqSDMwNEZsWXhyYk53V3dOSjNoeGQ2bGk4SjlRRkdTdUxoRE1hcDYxbw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T12:10:28.755916+00:00",
+ "updated": "2026-12-25T12:20:28.115088+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 29,
-  "new": 8,
+  "items": 264,
+  "stories": 28,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
