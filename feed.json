@@ -1455,17 +1455,47 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zac Taylor delivers crucial Joe Burrow injury update after Bengals quarterback leaves practice early\nZdroj: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEJiY2luT292NGJQSnExOFNnd283UWVuM183VG8zZ2lzLVN5T3FTTVFZWG1oUFZTc0h2djJHSUowYTNteG5DRG1TTExVcjFTMlNJRUpydmtuNENvN3U2WU9wa1NJd3puOTBENXYyWUxVeEhOLUR4YlBYc2ZsTFpabGk1TkpTbndOS0h6Ul9fc29EckdIREVGSExLV1k5YVFnMUNZbVNFMUdSa2VKYzdxQ1d5eU83cTZnRnpzYU9MdV9ERzFyQ21CQg?oc=5\nHáček: "
+  },
+  {
+   "title": "Richarlison Leaves Tottenham With Pointed Farewell Message",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZoWnNxd3dEdWhjYnpMQjhLYXY3aW5sSEpjSzUxR3Y3d0oycmYzeEJOS0t5OEtSQlhyNGZaN1BEVElMZVpBbmFmRm52ZVlWM3JCMlFpRnVzUlVGVjllNU13bFNldTFKM2VqMHVDbjAxOFdlQWJ5ZzZiV1RGb2c0U3ZaeHlfQQ?oc=5",
+   "outlets": "조선일보",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, leaves, Tottenham",
+   "pub": "2026-12-25T09:04:18+00:00",
+   "found": "2026-12-25T09:10:26.103786+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Richarlison Leaves Tottenham With Pointed Farewell Message\nZdroj: https://news.google.com/rss/articles/CBMihgFBVV95cUxOLUZoWnNxd3dEdWhjYnpMQjhLYXY3aW5sSEpjSzUxR3Y3d0oycmYzeEJOS0t5OEtSQlhyNGZaN1BEVElMZVpBbmFmRm52ZVlWM3JCMlFpRnVzUlVGVjllNU13bFNldTFKM2VqMHVDbjAxOFdlQWJ5ZzZiV1RGb2c0U3ZaeHlfQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Fabrizio Romano provides update on Barcelona interest in Arsenal star",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbDVUWDRBNFpoeWJmZ1c4emtMZ2FvcFRCeWpHRWlPQ0xRSXhheG9GS1ZaMm5HUUJRVU5kSnI4TE1vRW1oNGdkOHY1NGtTckduN2NMa21mSWpoempxSURUbnBiMFJjRDVUdnpsb2h3TERCQzd4ekZUSy1xOERlZG9JRzZCZHBiM0tIOXBZYzJ2TGRlejBKQ1ozVWdUY3Q0d085akUwRjA5ZkxGd1pmejBrZw?oc=5",
+   "outlets": "now.arsenal",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Barcelona, Arsenal, Fabrizio Romano",
+   "pub": "2026-12-25T09:07:59+00:00",
+   "found": "2026-12-25T09:10:26.103786+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano provides update on Barcelona interest in Arsenal star\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxPbDVUWDRBNFpoeWJmZ1c4emtMZ2FvcFRCeWpHRWlPQ0xRSXhheG9GS1ZaMm5HUUJRVU5kSnI4TE1vRW1oNGdkOHY1NGtTckduN2NMa21mSWpoempxSURUbnBiMFJjRDVUdnpsb2h3TERCQzd4ekZUSy1xOERlZG9JRzZCZHBiM0tIOXBZYzJ2TGRlejBKQ1ozVWdUY3Q0d085akUwRjA5ZkxGd1pmejBrZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T09:00:50.611036+00:00",
+ "updated": "2026-12-25T09:10:26.103786+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 27,
-  "new": 3,
+  "items": 257,
+  "stories": 28,
+  "new": 4,
   "pushed": 0,
-  "failed": [
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
