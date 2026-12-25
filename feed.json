@@ -1137,11 +1137,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dynamo Moscow makes €18m offer for Vasilije Kostov\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUNNREh1OGJXcWxaSEpjdUU1ejZCNENrNFlOZXZYUWs3T1JJYkdpTnd6N3NOZHk5V21DbmgwbWtWYURCdlVXOUdoWGRWNWZZS1lHMUFOM2drajVhM3RQMTQyaGY5OUxyNmQzZjJ0bDc3ZTJJejlBS3hyUHlmbEV2ZlMwT3lkR1dnSFhOZFc1aU9uRDNkZGtLZVhheXpRWnpjNUV1a2xqclpQcnNCMUFFeHhKTXBWMFhN?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T04:30:35.245324+00:00",
+ "updated": "2026-12-25T04:40:28.065791+00:00",
  "last_scan": {
-  "items": 243,
-  "stories": 13,
-  "new": 3,
+  "items": 242,
+  "stories": 12,
+  "new": 0,
   "pushed": 0,
   "failed": [],
   "gemini": true
