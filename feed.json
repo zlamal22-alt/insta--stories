@@ -1279,17 +1279,31 @@
    "age_found": 13,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Čihař vyloučen po 24 sekundách, dvacítka prohrála s USA 1:7\nZdroj: https://news.google.com/rss/articles/CBMigwFBVV95cUxNd1o0WWVLdEdORFBVaFRwcGR1TTdBRGJDZURpbkNTYkI0RmtPc1U2MFVSeWhTRHZ1U29WUmxQd0pNSzk1TjMtY1lZb1NXM1pnSUVsOHZMSXVEQWlncEQzN0ozTVV0Qzc2NnFpRFVWLUdEUW5pb2l3TGh1RTV4Wk1pLTRzQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Nevídaný posun! Česká tenistka deklasovala konkurenci, grandslamovou šampionku předčila o více než 800 příček",
+   "url": "https://www.sport.cz/clanek/tenis-nevidany-posun-ceska-tenistka-deklasovala-konkurenci-grandslamovou-sampionku-predcila-o-vice-nez-800-pricek-5601015",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: česká",
+   "pub": "2026-12-25T08:36:17+01:00",
+   "found": "2026-12-25T07:40:29.008634+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nevídaný posun! Česká tenistka deklasovala konkurenci, grandslamovou šampionku předčila o více než 800 příček\nZdroj: https://www.sport.cz/clanek/tenis-nevidany-posun-ceska-tenistka-deklasovala-konkurenci-grandslamovou-sampionku-predcila-o-vice-nez-800-pricek-5601015\nHáček: "
   }
  ],
- "updated": "2026-12-25T07:30:40.969167+00:00",
+ "updated": "2026-12-25T07:40:29.008634+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 26,
-  "new": 7,
+  "items": 255,
+  "stories": 25,
+  "new": 3,
   "pushed": 0,
-  "failed": [
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
