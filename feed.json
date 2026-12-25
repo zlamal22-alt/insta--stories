@@ -1007,15 +1007,34 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: AC Milan consider Galatasaray defender Wilfried Singo after Mario Gila injury\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxONGc5Qk11M2ZlMFA5N2UzSG10dUhoNmNTTVNjVU1xMHlWa2xUWWItTnAzck9NWWFEOGIwVlZrVzJlbnhzVnhOMkhWa1E3Q2FfbzBXQ1dSS2Jac2dOZ3kwTXNueHBZREJQX2tPelc2TWVHTDEwWEp1R2RKOWJJMktyYlptQm51SlFfTnhNalhBNTdGaVhxWG9WdDk2dktiaEp3VW1JdGRn?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool transfer news: Loan dilemma leaves Reds with costly decision",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUVFSW0zb01kOHpCLWZEbUpFdUVKdi11MHZYZ1ZQZFVabGM0OS1KQ21Jejl5TFhtNkRDUTI3YjFZZXNMQXVTUkQ4UzBiSE43SkJLY0NUSmNjaHhsd3o1YU1hSWJNaEpFZl9ONUNJd0s4WkQ1bFFhOWdYN1JwNHhXRnFlVGtWWnVXZGdMYU9jYlhuMU91ek9r?oc=5",
+   "outlets": "Football Whispers",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "leaves, Liverpool",
+   "pub": "2026-12-25T00:05:00+00:00",
+   "found": "2026-12-25T00:39:06.815716+00:00",
+   "age_found": 34,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool transfer news: Loan dilemma leaves Reds with costly decision\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUVFSW0zb01kOHpCLWZEbUpFdUVKdi11MHZYZ1ZQZFVabGM0OS1KQ21Jejl5TFhtNkRDUTI3YjFZZXNMQXVTUkQ4UzBiSE43SkJLY0NUSmNjaHhsd3o1YU1hSWJNaEpFZl9ONUNJd0s4WkQ1bFFhOWdYN1JwNHhXRnFlVGtWWnVXZGdMYU9jYlhuMU91ek9r?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:30:31.931957+00:00",
+ "updated": "2026-12-25T00:39:06.815716+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 11,
-  "new": 4,
+  "items": 244,
+  "stories": 12,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: Chance liga (HTTPError)"
+  ],
   "gemini": true
  }
 }
