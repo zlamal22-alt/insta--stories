@@ -1183,13 +1183,29 @@
    "age_found": 3,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal dealt major transfer blow over £100m Premier League attacker\nZdroj: https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2g5bVNFRThCTkViNWo3UXJKa1p4QjdacS1NYzltMUlwT0N0bVZ3Sk10OEN6U3IxZUtucjlCN1Y5cmFtd09wcW53d1lLSEhQU3FUYklHcUhKd3lyU3VZUEdHYnZWVWU4OVp3VDN3Qi1FcjVVRzJ4TXhhU1Z0MUZ0TDZoWk0tenB0MkR1bU5LaDJ4elJFRktCLU45bWgwX0lCSmdSTFB0aG5ZdzF6b1E?oc=5\nHáček: "
+  },
+  {
+   "title": "Șumudică quits CFR Cluj after 11-point deduction as Simao Rocha nears free exit",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGo5LW03TDBIMmloX3lWc05YdlFSdUk1ZkFZX0ZKeEdsSlV1Sm05bFVFbjlNaDNwTF9RVi1rTERXTmJJNS1MaGViMU5GNlU?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, quits",
+   "pub": "2026-12-25T06:33:00+00:00",
+   "found": "2026-12-25T06:40:30.957255+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Șumudică quits CFR Cluj after 11-point deduction as Simao Rocha nears free exit\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGo5LW03TDBIMmloX3lWc05YdlFSdUk1ZkFZX0ZKeEdsSlV1Sm05bFVFbjlNaDNwTF9RVi1rTERXTmJJNS1MaGViMU5GNlU?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T06:30:38.839305+00:00",
+ "updated": "2026-12-25T06:40:30.957255+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 9,
-  "new": 0,
+  "items": 245,
+  "stories": 11,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
