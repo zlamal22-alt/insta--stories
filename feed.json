@@ -2303,13 +2303,29 @@
    "age_found": 52,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia má nejlepší obranu Chance Ligy. Vyhrává obrana tituly?\nZdroj: https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2FsWXdFSGN4dU05b2ROelpyb09WVVg0QzR1OE5ZT1dBY2MtUmZGME1OVGh5akpNdnlGYTJuXzZKc1FHbUE1bmJjMWhJOFBNcG5ieXNsbTQ5V2IzaGpJSUlDTFNHa0RRM2JfaHVDZVdMZGVvcF96azk1LVhkbTFlVFNBZXdaRVE0UWZOZk9WTFoyNGd0TndlYnVnbEpzNzlzVFZDQ0NqZWJEZmRU?oc=5\nHáček: "
+  },
+  {
+   "title": "€250 million for Arda Güler? Real Madrid reportedly reject a record-breaking offer from PSG",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0l4U2hSci1HUWNfaDNKbWN3QkhkU3hMMUZsMDd6dm94RWo4OWZHX0RIVUZwcExuUWtEa1JINXZCaWcwdV9ZRDc5ZG45bk94TnNoSW1CQkp3TUR6R2hicTFFcHlNelo3ckdtVEZYY3lBNDZ1NXdhUzNuN0VLVzRDN3lSUW95RHNtbjZ3ZTJRU0czU3RLelBNZTBWZ3BUUjdvYkNkSjBvZV9vME1DeWk5bmNDZGE5SXZJQUpJ?oc=5",
+   "outlets": "Dailysports",
+   "sources": 1,
+   "score": 60,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Real Madrid, PSG",
+   "pub": "2026-12-25T21:51:00+00:00",
+   "found": "2026-12-25T22:00:43.531091+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €250 million for Arda Güler? Real Madrid reportedly reject a record-breaking offer from PSG\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0l4U2hSci1HUWNfaDNKbWN3QkhkU3hMMUZsMDd6dm94RWo4OWZHX0RIVUZwcExuUWtEa1JINXZCaWcwdV9ZRDc5ZG45bk94TnNoSW1CQkp3TUR6R2hicTFFcHlNelo3ckdtVEZYY3lBNDZ1NXdhUzNuN0VLVzRDN3lSUW95RHNtbjZ3ZTJRU0czU3RLelBNZTBWZ3BUUjdvYkNkSjBvZV9vME1DeWk5bmNDZGE5SXZJQUpJ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T21:50:42.755570+00:00",
+ "updated": "2026-12-25T22:00:43.531091+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 18,
-  "new": 2,
+  "items": 259,
+  "stories": 19,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
