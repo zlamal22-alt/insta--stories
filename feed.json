@@ -2337,11 +2337,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: De Zerbi says Tottenham must spend in January to keep up with competition\nZdroj: https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition\nHáček: "
   }
  ],
- "updated": "2026-12-25T23:20:39.201623+00:00",
+ "updated": "2026-12-25T23:30:36.185251+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 12,
-  "new": 3,
+  "items": 247,
+  "stories": 14,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
