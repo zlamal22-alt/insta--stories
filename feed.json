@@ -1457,13 +1457,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zac Taylor delivers crucial Joe Burrow injury update after Bengals quarterback leaves practice early\nZdroj: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEJiY2luT292NGJQSnExOFNnd283UWVuM183VG8zZ2lzLVN5T3FTTVFZWG1oUFZTc0h2djJHSUowYTNteG5DRG1TTExVcjFTMlNJRUpydmtuNENvN3U2WU9wa1NJd3puOTBENXYyWUxVeEhOLUR4YlBYc2ZsTFpabGk1TkpTbndOS0h6Ul9fc29EckdIREVGSExLV1k5YVFnMUNZbVNFMUdSa2VKYzdxQ1d5eU83cTZnRnpzYU9MdV9ERzFyQ21CQg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T08:50:28.715714+00:00",
+ "updated": "2026-12-25T09:00:50.611036+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 30,
+  "items": 253,
+  "stories": 27,
   "new": 3,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
