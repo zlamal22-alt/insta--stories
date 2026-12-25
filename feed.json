@@ -2305,11 +2305,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia má nejlepší obranu Chance Ligy. Vyhrává obrana tituly?\nZdroj: https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2FsWXdFSGN4dU05b2ROelpyb09WVVg0QzR1OE5ZT1dBY2MtUmZGME1OVGh5akpNdnlGYTJuXzZKc1FHbUE1bmJjMWhJOFBNcG5ieXNsbTQ5V2IzaGpJSUlDTFNHa0RRM2JfaHVDZVdMZGVvcF96azk1LVhkbTFlVFNBZXdaRVE0UWZOZk9WTFoyNGd0TndlYnVnbEpzNzlzVFZDQ0NqZWJEZmRU?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T21:30:43.232304+00:00",
+ "updated": "2026-12-25T21:40:27.817026+00:00",
  "last_scan": {
-  "items": 258,
-  "stories": 19,
-  "new": 1,
+  "items": 256,
+  "stories": 18,
+  "new": 0,
   "pushed": 0,
   "failed": [],
   "gemini": true
