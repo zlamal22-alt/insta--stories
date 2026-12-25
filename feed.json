@@ -1199,17 +1199,31 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Șumudică quits CFR Cluj after 11-point deduction as Simao Rocha nears free exit\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGo5LW03TDBIMmloX3lWc05YdlFSdUk1ZkFZX0ZKeEdsSlV1Sm05bFVFbjlNaDNwTF9RVi1rTERXTmJJNS1MaGViMU5GNlU?oc=5\nHáček: "
+  },
+  {
+   "title": "Barcelona move for Liverpool legend not on the table in January; decision pending in summer - Romano",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmY0WWF0bldxV1RSbUVGX1ptcFEwcDlBbTlzM3doVjY5engwLW5EdFFhZ1I4cHJYdTU4cWVNNXJfWV9XNVR1aEhYVGF0UV9oZWFoVWpoVVVSb2lnQm0tS05aNEgyU244X2l2STBDMW1wdjFSdVFfMDdnV3VhV2RFclRBLVFHYUZkZ2RRbXBaa1NKT3hmYnVVZE5rNjJ0YmZHZW1iNnlDRHdMTlhzZkxMbHhhZm1Qcm9SM2tVaFdkUUZFSWc?oc=5",
+   "outlets": "Barca Universal",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Barcelona, Liverpool, Romano",
+   "pub": "2026-12-25T07:01:22+00:00",
+   "found": "2026-12-25T07:10:25.879693+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Barcelona move for Liverpool legend not on the table in January; decision pending in summer - Romano\nZdroj: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmY0WWF0bldxV1RSbUVGX1ptcFEwcDlBbTlzM3doVjY5engwLW5EdFFhZ1I4cHJYdTU4cWVNNXJfWV9XNVR1aEhYVGF0UV9oZWFoVWpoVVVSb2lnQm0tS05aNEgyU244X2l2STBDMW1wdjFSdVFfMDdnV3VhV2RFclRBLVFHYUZkZ2RRbXBaa1NKT3hmYnVVZE5rNjJ0YmZHZW1iNnlDRHdMTlhzZkxMbHhhZm1Qcm9SM2tVaFdkUUZFSWc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T07:00:59.862448+00:00",
+ "updated": "2026-12-25T07:10:25.879693+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 12,
-  "new": 2,
+  "items": 247,
+  "stories": 14,
+  "new": 3,
   "pushed": 0,
-  "failed": [
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
