@@ -2271,17 +2271,31 @@
    "age_found": 51,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano confirms Liverpool now in talks to sign phenomenal player\nZdroj: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3NXOXZpWE01V000VlBvTENEdldENVZ6OC1BUTctS1ZOTzEtVjZfQWZsVEpJZ3R0ZVFfRzR5R3BxS3RsVHVJeDBzdDdHYjVlaFIxVENVanVGam9veGpQU1hMTVdndnRIX28zN2VEeDkwVExERVVoQUdfcjhtYmc5czE5SXdmdGFnVkdhVTR0ZVhockdWWVdqYkpyb1p6VHVUeDRVMlF5dTRqVUxKSWhqbnctMXhFYzNwTjI3aGJTdm0?oc=5\nHáček: "
+  },
+  {
+   "title": "€100 million fuels battle between Real Madrid and the Premier League for Nico Paz",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3ZZektEMlN5VkJKeGNtSk5ESm5reEZILUtSTERsQVVETUFGbVNzX19YMExDbjdCRDREczJYaVZoQmwybWVSZ2V4bUxmYXNnejFBZ1drY1NXRlE3T1RpYmdDdDZZWFJYOFdnN25xSFBNTmQ2dGx6eDExMS1oMDgxb1BPdkplYjI1ODBmeERnS2c4TXEyWVBQOHY3azF3WG91alJLN095dkN2c01YejQxc0dIUFhqaEtIUnBQZHNxS1Fibk81akNFOTZZTHBkSjN1?oc=5",
+   "outlets": "Goal.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Real Madrid",
+   "pub": "2026-12-25T21:03:31+00:00",
+   "found": "2026-12-25T21:10:25.776118+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €100 million fuels battle between Real Madrid and the Premier League for Nico Paz\nZdroj: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc3ZZektEMlN5VkJKeGNtSk5ESm5reEZILUtSTERsQVVETUFGbVNzX19YMExDbjdCRDREczJYaVZoQmwybWVSZ2V4bUxmYXNnejFBZ1drY1NXRlE3T1RpYmdDdDZZWFJYOFdnN25xSFBNTmQ2dGx6eDExMS1oMDgxb1BPdkplYjI1ODBmeERnS2c4TXEyWVBQOHY3azF3WG91alJLN095dkN2c01YejQxc0dIUFhqaEtIUnBQZHNxS1Fibk81akNFOTZZTHBkSjN1?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T21:00:50.789927+00:00",
+ "updated": "2026-12-25T21:10:25.776118+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 14,
-  "new": 0,
+  "items": 257,
+  "stories": 19,
+  "new": 5,
   "pushed": 0,
-  "failed": [
-   "GN: football transfer official (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
