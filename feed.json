@@ -975,13 +975,29 @@
    "age_found": 19,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ‘Seriously considering it’: Matteo Moretto reveals Liverpool are weighing up €55m transfer\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEdJLTJnNmJ2TlljLXhvYmNyTHhGRXRKM28yY3gyTnV4VHZvdjNkRHIxN0VfWmtIcHJMNERkaWttN3h2THdCQTZFbEpqemtpTDJBLUJ5YnZid0lndlVGOTdKRE04em4wU2RXZXZWZldmRUtERnpjaWh1YlZKdDY2REVnWXlWeHhGZHl0WmVSSEt4SjZSNmpWTmRJR0VCdDFLYktJejZqbm5JUdIBrwFBVV95cUxPMjBUdjRBclN4VmVlaVhNc0t6MDZJMjB3UldZTXM3c1VZQUFUOEFpNjJ5UXllUEhXcG1UZjd4V05laUtPOE40SURORjMyZTBreXJRTnFQREZTempnMGlYZS04V1hIanh6NTBwUVNlc3hPdUlPU2FrNTVUWF9vSXptWG5ncUhYNmtMa09COFNGekkyWDJScjFpVzJkU3FlRE0xWG80LTlqajBYbEQyMDUw?oc=5\nHáček: "
+  },
+  {
+   "title": "Xavi Simons Suggests he Could Make Tottenham Return Sooner Than Expected With Latest Injury Update",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXdJYVJtTmIySVU0blIyNE9ETEhoQnI4LUlMVnY5UHptYjhPZ1RVTzZNWEVWeU5lcmQyZkUzaWlHSVNrMjVvMHNlVlB5Rmpkc2R5X2VCNmJjdkVLeDZqQ3dkb19UcWlfcENFY1c2dWVDcmVyUV85VUk1cU9TV09qc3BiRml0bzVJZ1FpNmVHbEljVEZDNFdn?oc=5",
+   "outlets": "Yahoo Sports",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Tottenham",
+   "pub": "2026-12-24T23:23:44+00:00",
+   "found": "2026-12-25T00:10:26.743816+00:00",
+   "age_found": 47,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Xavi Simons Suggests he Could Make Tottenham Return Sooner Than Expected With Latest Injury Update\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXdJYVJtTmIySVU0blIyNE9ETEhoQnI4LUlMVnY5UHptYjhPZ1RVTzZNWEVWeU5lcmQyZkUzaWlHSVNrMjVvMHNlVlB5Rmpkc2R5X2VCNmJjdkVLeDZqQ3dkb19UcWlfcENFY1c2dWVDcmVyUV85VUk1cU9TV09qc3BiRml0bzVJZ1FpNmVHbEljVEZDNFdn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:00:43.362820+00:00",
+ "updated": "2026-12-25T00:10:26.743816+00:00",
  "last_scan": {
-  "items": 244,
+  "items": 242,
   "stories": 11,
-  "new": 3,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
