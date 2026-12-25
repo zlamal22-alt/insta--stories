@@ -1089,16 +1089,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick tells allies 'anything is possible' as Milan's €80m bid with buy-back clause stalls\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE82a2k0OHNaZTVPTlRNNF9mcWxvYnItbTlmN1prbU4xbFVqX2Fvb04zOGx6WnNVYW1pdF81YU5ZMVN5U1plRVhmODRxaFVsWmc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T02:30:46.142337+00:00",
+ "updated": "2026-12-25T02:40:28.804329+00:00",
  "last_scan": {
-  "items": 240,
-  "stories": 8,
+  "items": 239,
+  "stories": 7,
   "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
