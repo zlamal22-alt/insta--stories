@@ -1759,13 +1759,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Di Marzio doubts Jashari will leave AC Milan in January\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE03MG1Lc004WDlNeXduLXJHYmdSMXc5aFlLcHpKaWJZU2R6cEtBOEhSUGMxaTVidTNPVVREZ1hSR0ZYQ2ktZjJuTDU3RGh0V2lfUGsteWE5ZHB4WXZhYzktNlEzUUo0SUVUZjFjXzgyTjBqRnM1U09sclpsaldpZ1NoVjluQm4xODdKeVQxSTZpTVRLOTgzc1BzdlZZbTg?oc=5\nHáček: "
+  },
+  {
+   "title": "Noussair Mazraoui reportedly offered to Galatasaray, with Fenerbahce and Milan also watching",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1R3STF2ZDdWSDczNTNtX2lweTF2Wk1ZdHVfWExlVy1JZ0FHS19jYXBfUmw0dmxUQ3JyUUNnb0h3SWF3MS1DSkJjOWNsTlYzTTFSZUlvVm96S1lhWnQ0UW8tTEJjYjFDZTc0d3pZbkltLS0tVXhsMjlBbUJtNVZBY29kV0ZaOXdEOGhqSDMwNEZsWXhyYk53V3dOSjNoeGQ2bGk4SjlRRkdTdUxoRE1hcDYxbw?oc=5",
+   "outlets": "Read Man Utd",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Milan",
+   "pub": "2026-12-25T12:00:00+00:00",
+   "found": "2026-12-25T12:10:28.755916+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Noussair Mazraoui reportedly offered to Galatasaray, with Fenerbahce and Milan also watching\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1R3STF2ZDdWSDczNTNtX2lweTF2Wk1ZdHVfWExlVy1JZ0FHS19jYXBfUmw0dmxUQ3JyUUNnb0h3SWF3MS1DSkJjOWNsTlYzTTFSZUlvVm96S1lhWnQ0UW8tTEJjYjFDZTc0d3pZbkltLS0tVXhsMjlBbUJtNVZBY29kV0ZaOXdEOGhqSDMwNEZsWXhyYk53V3dOSjNoeGQ2bGk4SjlRRkdTdUxoRE1hcDYxbw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T12:00:39.820273+00:00",
+ "updated": "2026-12-25T12:10:28.755916+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 26,
-  "new": 6,
+  "items": 265,
+  "stories": 29,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
