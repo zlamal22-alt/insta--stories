@@ -1935,13 +1935,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: José Mourinho sends blunt message to Vinícius Júnior amid Arsenal's reported €130m transfer plans\nZdroj: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFFCYi00NDFOTmtwS0ZveHBGNDhKRmRjYXlVc2xjMERrRV9iTkVpM0lLMW4wOTVfMHlGSHpkdUF2ZW5yNUdtQUF1YzA3VDVKQUtRTlRRRDlVRWNpM0ZBV0g3SDZfQ0EyakUtMlhUUnVMRWRiY2NjbElYOFNMTHY0NGI4SG5aR3hMYUdHSUxCQUtpUGh3SXlHU1FUZTlaWVVfcF85VWxIQlJnbDVFQnNXQ2NzQTFHaFgwUjBRZmJnU3ktYUk?oc=5\nHáček: "
+  },
+  {
+   "title": "Di Marzio suggests Udinese youngster for Milan but price tag may be ‘significant’",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EVnBNTnpXNlhCN0FzQXhUWFBMQzZOcE4xMVJqcGtPeWsyRE4tMVRpZk55X29aTzNnZktiNEp1MmZmNUNXajI0cU90VWFNQW9OTlF0VlVwdTMtaW8ycDhwbVRIM043cHhBWTEtR3NEanZQYTFSRkk0ctIBfkFVX3lxTE9oa09qVWt5OWtmU25RQUVtNWJIbWJySzhGX2FISlVwZm5DbGMzalZrMEVONzU4bHJkNUZlUV9VY3YtUGxvNFNfMFRaZ1lfNWQyU0lnSzB1WDNIOFdIb0ZCMzduOXNUZ2w3MXFkMHRzNFVPRkJpOGhkTzVKdU5KZw?oc=5",
+   "outlets": "SempreMilan",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Milan, Di Marzio",
+   "pub": "2026-12-25T14:13:53+00:00",
+   "found": "2026-12-25T14:20:25.130967+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Di Marzio suggests Udinese youngster for Milan but price tag may be ‘significant’\nZdroj: https://news.google.com/rss/articles/CBMieEFVX3lxTE9EVnBNTnpXNlhCN0FzQXhUWFBMQzZOcE4xMVJqcGtPeWsyRE4tMVRpZk55X29aTzNnZktiNEp1MmZmNUNXajI0cU90VWFNQW9OTlF0VlVwdTMtaW8ycDhwbVRIM043cHhBWTEtR3NEanZQYTFSRkk0ctIBfkFVX3lxTE9oa09qVWt5OWtmU25RQUVtNWJIbWJySzhGX2FISlVwZm5DbGMzalZrMEVONzU4bHJkNUZlUV9VY3YtUGxvNFNfMFRaZ1lfNWQyU0lnSzB1WDNIOFdIb0ZCMzduOXNUZ2w3MXFkMHRzNFVPRkJpOGhkTzVKdU5KZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T14:10:33.034965+00:00",
+ "updated": "2026-12-25T14:20:25.130967+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 22,
-  "new": 5,
+  "items": 268,
+  "stories": 27,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
