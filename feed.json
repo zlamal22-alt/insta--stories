@@ -1439,17 +1439,31 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0o3c2psaFFNSVZnUlljZzJkZEJZd084Vzl0M2lkdkJLOTJ2VXFEVGNUUkc2RTUyMUkyTERnWk9FVU1kMzFZQ0xOT1NtZnV0dnZkTURVU29INWhRR3V4SW9KN3dTazhfN1hUbC1NQzBGMFNZV2I4MkswU1FqSkFmRmY5WWNSTlY4czhmZzVMNFdXMUlCQUpNS1hCWHFrNm9rVkJn?oc=5\nHáček: "
+  },
+  {
+   "title": "Zac Taylor delivers crucial Joe Burrow injury update after Bengals quarterback leaves practice early",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEJiY2luT292NGJQSnExOFNnd283UWVuM183VG8zZ2lzLVN5T3FTTVFZWG1oUFZTc0h2djJHSUowYTNteG5DRG1TTExVcjFTMlNJRUpydmtuNENvN3U2WU9wa1NJd3puOTBENXYyWUxVeEhOLUR4YlBYc2ZsTFpabGk1TkpTbndOS0h6Ul9fc29EckdIREVGSExLV1k5YVFnMUNZbVNFMUdSa2VKYzdxQ1d5eU83cTZnRnpzYU9MdV9ERzFyQ21CQg?oc=5",
+   "outlets": "Lente Desportiva",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, leaves",
+   "pub": "2026-12-25T08:30:00+00:00",
+   "found": "2026-12-25T08:40:26.344104+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zac Taylor delivers crucial Joe Burrow injury update after Bengals quarterback leaves practice early\nZdroj: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdEJiY2luT292NGJQSnExOFNnd283UWVuM183VG8zZ2lzLVN5T3FTTVFZWG1oUFZTc0h2djJHSUowYTNteG5DRG1TTExVcjFTMlNJRUpydmtuNENvN3U2WU9wa1NJd3puOTBENXYyWUxVeEhOLUR4YlBYc2ZsTFpabGk1TkpTbndOS0h6Ul9fc29EckdIREVGSExLV1k5YVFnMUNZbVNFMUdSa2VKYzdxQ1d5eU83cTZnRnpzYU9MdV9ERzFyQ21CQg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T08:30:47.830825+00:00",
+ "updated": "2026-12-25T08:40:26.344104+00:00",
  "last_scan": {
-  "items": 249,
-  "stories": 21,
+  "items": 255,
+  "stories": 28,
   "new": 7,
   "pushed": 0,
-  "failed": [
-   "GN: manager sacked football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
