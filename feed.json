@@ -991,13 +991,29 @@
    "age_found": 47,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Xavi Simons Suggests he Could Make Tottenham Return Sooner Than Expected With Latest Injury Update\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXdJYVJtTmIySVU0blIyNE9ETEhoQnI4LUlMVnY5UHptYjhPZ1RVTzZNWEVWeU5lcmQyZkUzaWlHSVNrMjVvMHNlVlB5Rmpkc2R5X2VCNmJjdkVLeDZqQ3dkb19UcWlfcENFY1c2dWVDcmVyUV85VUk1cU9TV09qc3BiRml0bzVJZ1FpNmVHbEljVEZDNFdn?oc=5\nHáček: "
+  },
+  {
+   "title": "AC Milan consider Galatasaray defender Wilfried Singo after Mario Gila injury",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONGc5Qk11M2ZlMFA5N2UzSG10dUhoNmNTTVNjVU1xMHlWa2xUWWItTnAzck9NWWFEOGIwVlZrVzJlbnhzVnhOMkhWa1E3Q2FfbzBXQ1dSS2Jac2dOZ3kwTXNueHBZREJQX2tPelc2TWVHTDEwWEp1R2RKOWJJMktyYlptQm51SlFfTnhNalhBNTdGaVhxWG9WdDk2dktiaEp3VW1JdGRn?oc=5",
+   "outlets": "AfricaSoccer.com",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Milan",
+   "pub": "2026-12-25T00:19:58+00:00",
+   "found": "2026-12-25T00:30:31.931957+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: AC Milan consider Galatasaray defender Wilfried Singo after Mario Gila injury\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxONGc5Qk11M2ZlMFA5N2UzSG10dUhoNmNTTVNjVU1xMHlWa2xUWWItTnAzck9NWWFEOGIwVlZrVzJlbnhzVnhOMkhWa1E3Q2FfbzBXQ1dSS2Jac2dOZ3kwTXNueHBZREJQX2tPelc2TWVHTDEwWEp1R2RKOWJJMktyYlptQm51SlFfTnhNalhBNTdGaVhxWG9WdDk2dktiaEp3VW1JdGRn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:20:25.004307+00:00",
+ "updated": "2026-12-25T00:30:31.931957+00:00",
  "last_scan": {
-  "items": 239,
-  "stories": 8,
-  "new": 1,
+  "items": 242,
+  "stories": 11,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
