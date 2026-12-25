@@ -2079,13 +2079,29 @@
    "age_found": 60,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pavel Čapek s... Jiřím Novotným\nZdroj: https://news.google.com/rss/articles/CBMic0FVX3lxTE42X3BsMlRoc2pEYUlTQnZYWWFjN3dTTGNESGlQZGRVWUVPcHc2cnVtdnpwRHpHMGdfR0JKcG5kTnhjOVZuMmJFZHEtTHdzdzh4eDFBS0Y4MUxhNXVOb2pOOUF1UU9QcF9uaVNHUXNkaVl1Yms?oc=5\nHáček: "
+  },
+  {
+   "title": "Baník stahuje Grygara z Boleslavi. Kde pro něj najde místo v záloze?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWxrQU4xdl9TYy0zVTNhMGxKeDVTM1F1Z0J5bkRYVEJrUHA2RE1PUzREeUFFLURHQ3plUFZ2cEhDWWlQVEg5czRxbmU0alRJWV9QUHI5dXJtRU9NbERKYmxsbHdqMFNsWkl3bGo2aF85ZGFrTWdQTkV5bk43T2I3UFE1cUJoUGM1WWF5Y01sSE44VG1fQ0dIUFM4alJDTVV3RFE?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Baník",
+   "pub": "2026-12-25T16:09:00+00:00",
+   "found": "2026-12-25T16:50:24.394635+00:00",
+   "age_found": 41,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník stahuje Grygara z Boleslavi. Kde pro něj najde místo v záloze?\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQUWxrQU4xdl9TYy0zVTNhMGxKeDVTM1F1Z0J5bkRYVEJrUHA2RE1PUzREeUFFLURHQ3plUFZ2cEhDWWlQVEg5czRxbmU0alRJWV9QUHI5dXJtRU9NbERKYmxsbHdqMFNsWkl3bGo2aF85ZGFrTWdQTkV5bk43T2I3UFE1cUJoUGM1WWF5Y01sSE44VG1fQ0dIUFM4alJDTVV3RFE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T16:40:44.548971+00:00",
+ "updated": "2026-12-25T16:50:24.394635+00:00",
  "last_scan": {
-  "items": 249,
-  "stories": 16,
-  "new": 4,
+  "items": 248,
+  "stories": 14,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
