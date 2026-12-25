@@ -1057,11 +1057,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tomás Aranda becomes Argentina's most valuable player at €20m as Juventus and Arsenal circle\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UE5rRjV6MXp6QUMzd2d3WEk2N2xydDNSeE9GSmtfdG1wbExzNFNBVk5PLVhpR3lyanNCck5fLXZOQVFoUFBUbHVCRFF3STQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T01:10:40.625048+00:00",
+ "updated": "2026-12-25T01:20:26.818307+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 13,
-  "new": 0,
+  "items": 243,
+  "stories": 11,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
