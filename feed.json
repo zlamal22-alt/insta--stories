@@ -1743,13 +1743,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ben White, Arsenal centre-back, of interest to Barça\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxQbnp5bkdBbmw0VHJFNjJCYUVadHVIMGVUNURsY29ZWGU1U2dNd0NkYWEzSGJoeFJ5RG9feFYyRlNaem0tTkpJUEljVDN1QnhReXFHSEZ0RjVaY01tZzJNRVo3ZTJjb0hsQm1nWVZHS2NCVTJXazNURVVuV3dfU3luR0U0dWl1SzRlMlBqZ0hnVFJJbTNoMmRXbg?oc=5\nHáček: "
+  },
+  {
+   "title": "Di Marzio doubts Jashari will leave AC Milan in January",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE03MG1Lc004WDlNeXduLXJHYmdSMXc5aFlLcHpKaWJZU2R6cEtBOEhSUGMxaTVidTNPVVREZ1hSR0ZYQ2ktZjJuTDU3RGh0V2lfUGsteWE5ZHB4WXZhYzktNlEzUUo0SUVUZjFjXzgyTjBqRnM1U09sclpsaldpZ1NoVjluQm4xODdKeVQxSTZpTVRLOTgzc1BzdlZZbTg?oc=5",
+   "outlets": "Tu Futbolero",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Milan, Di Marzio",
+   "pub": "2026-12-25T11:56:12+00:00",
+   "found": "2026-12-25T12:00:39.820273+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Di Marzio doubts Jashari will leave AC Milan in January\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE03MG1Lc004WDlNeXduLXJHYmdSMXc5aFlLcHpKaWJZU2R6cEtBOEhSUGMxaTVidTNPVVREZ1hSR0ZYQ2ktZjJuTDU3RGh0V2lfUGsteWE5ZHB4WXZhYzktNlEzUUo0SUVUZjFjXzgyTjBqRnM1U09sclpsaldpZ1NoVjluQm4xODdKeVQxSTZpTVRLOTgzc1BzdlZZbTg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T11:50:26.739586+00:00",
+ "updated": "2026-12-25T12:00:39.820273+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 22,
-  "new": 5,
+  "items": 261,
+  "stories": 26,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
