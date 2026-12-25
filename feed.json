@@ -1823,13 +1823,45 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid close on mind-blowing, multi-year Jude Bellingham contract with Ballon d'Or clause attached - Exclusive\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZC1zd2gyMmxHTzVyaTFRVE1jdmlRS3dmN0dYRE9SNjN0c3pTYmJMV0hHMVVnaWRwTnJPSGN0aGxvanR2UlBZNmR5aEJwMzRGVzFOaVdNV0hMcVlRWk1HcGR3eWt5Ym9IdFl3R3VQWFhxZmE0RVBERmpOVGJPXzlCNkJNOHJEeEdSLUhFcUlXXzVlUk51MzZubVRjTGJkRjFUYnVVc1lHWkRrRnNSZ3ExVnNMZElKUDBx?oc=5\nHáček: "
+  },
+  {
+   "title": "Pálava místo kyselého moštu. Jak švýcarská média glosují Lemieuxův útěk do Sparty",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483602/palava-misto-kyseleho-mostu-jak-svycarska-media-glosuji-lemieuxuv-utek-do-sparty.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-25T14:00:00+01:00",
+   "found": "2026-12-25T13:10:27.752795+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pálava místo kyselého moštu. Jak švýcarská média glosují Lemieuxův útěk do Sparty\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483602/palava-misto-kyseleho-mostu-jak-svycarska-media-glosuji-lemieuxuv-utek-do-sparty.html\nHáček: "
+  },
+  {
+   "title": "Man Utd transfer boost after £10m deal as striker ‘open to move’",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5",
+   "outlets": "London Evening Standard",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd",
+   "pub": "2026-12-25T13:04:18+00:00",
+   "found": "2026-12-25T13:10:27.752795+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd transfer boost after £10m deal as striker ‘open to move’\nZdroj: https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T13:00:42.132054+00:00",
+ "updated": "2026-12-25T13:10:27.752795+00:00",
  "last_scan": {
-  "items": 255,
+  "items": 253,
   "stories": 21,
-  "new": 3,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
