@@ -1025,16 +1025,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool transfer news: Loan dilemma leaves Reds with costly decision\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUVFSW0zb01kOHpCLWZEbUpFdUVKdi11MHZYZ1ZQZFVabGM0OS1KQ21Jejl5TFhtNkRDUTI3YjFZZXNMQXVTUkQ4UzBiSE43SkJLY0NUSmNjaHhsd3o1YU1hSWJNaEpFZl9ONUNJd0s4WkQ1bFFhOWdYN1JwNHhXRnFlVGtWWnVXZGdMYU9jYlhuMU91ek9r?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T00:39:06.815716+00:00",
+ "updated": "2026-12-25T00:40:25.457606+00:00",
  "last_scan": {
   "items": 244,
   "stories": 12,
-  "new": 2,
+  "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
