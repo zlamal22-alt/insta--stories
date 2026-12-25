@@ -1201,13 +1201,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Șumudică quits CFR Cluj after 11-point deduction as Simao Rocha nears free exit\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGo5LW03TDBIMmloX3lWc05YdlFSdUk1ZkFZX0ZKeEdsSlV1Sm05bFVFbjlNaDNwTF9RVi1rTERXTmJJNS1MaGViMU5GNlU?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T06:59:39.278120+00:00",
+ "updated": "2026-12-25T07:00:59.862448+00:00",
  "last_scan": {
-  "items": 246,
-  "stories": 11,
-  "new": 1,
+  "items": 242,
+  "stories": 12,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Chance liga (HTTPError)"
+  ],
   "gemini": true
  }
 }
