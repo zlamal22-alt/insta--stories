@@ -2191,13 +2191,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Midfielder's Celtic Return Officially Confirmed\nZdroj: https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjMweWxibVp2SW84UVhFNzVzZjhrQkdVV0lZQk5CN3htQ2p1OUp1WGs1RXQzelo1ekJMVVN4U1dmUTRUdTE2a2VtckNDbmZwdWNreVZVZl9jS3N2bWYtbVpjS3pKU3ZPcnF6QUNac0VBZ203RzhOU0xnaW5kd2FIZjJMdE1hMGhhUWVXVU14Z2hxczNRazBTSmk2OEl1MnhwZ19iR3c5OEFoSGloODZFV0xERlVYZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Jean-Philippe Mateta reportedly keen on Manchester United move as Thomas Frank rules out January sale",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1d5UHRyVFN0dHlrdTZqeFhRRDRvbUI4Q1dBMmVZTlEwQy0zXzZfZ0dWbWM0RVU1NktFYXQ0cnFuSjNlRkVkejVrSkQ1eFcxc0ZPNXhLMHlJaFhnSWZtRHlZM3BKcThoTEFGaHg0eWVNT0g2bWgtWjlLWmhzT1hUMXA0WTRKYmRqNTlDRENiM2JfenM2T1hYMWtQeU53THU2cGlFTmRianpvdWJ2WmNkRTh3?oc=5",
+   "outlets": "Read Man Utd",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2026-12-25T18:43:21+00:00",
+   "found": "2026-12-25T18:50:31.406793+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Jean-Philippe Mateta reportedly keen on Manchester United move as Thomas Frank rules out January sale\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxPT1d5UHRyVFN0dHlrdTZqeFhRRDRvbUI4Q1dBMmVZTlEwQy0zXzZfZ0dWbWM0RVU1NktFYXQ0cnFuSjNlRkVkejVrSkQ1eFcxc0ZPNXhLMHlJaFhnSWZtRHlZM3BKcThoTEFGaHg0eWVNT0g2bWgtWjlLWmhzT1hUMXA0WTRKYmRqNTlDRENiM2JfenM2T1hYMWtQeU53THU2cGlFTmRianpvdWJ2WmNkRTh3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-25T18:40:33.687168+00:00",
+ "updated": "2026-12-25T18:50:31.406793+00:00",
  "last_scan": {
   "items": 266,
-  "stories": 32,
-  "new": 4,
+  "stories": 34,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
