@@ -2767,13 +2767,29 @@
    "age_found": 14,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Patrik Kadeřávek končí kariéru: proč odešel z Chomutova\nZdroj: https://news.google.com/rss/articles/CBMigwFBVV95cUxQSU9QdmlIYkhNb2J5N01mT2FHRDNBdUV6YWhHLUJ0M3ZrUWczaDE5QzktRWdobnUyYzlLRWZYdFIyRlRBMUs0aU9KejY4OXRHSmtKbUJDUHVMTnRISHBQS3FVajhpNlEyWU8yY1F2TkFFdlFEdHA4aXBmd1hLRXF4ZUN1VQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Stomilionový propadák má ligového zájemce. Sparta se může zbavit Vojty",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDJsa1JTU0VZZXRhS280WmdKaWx2VVhxdWhENXd4OVhDV2JGdkJrZFRYQUVkei01aEdDNTlqRU0ydXc4UWJ0ZjZtUXYzMmhwa2dEdVh2anduWW1SdTN2aElGR1pIMjJtcVRfUGFqRmFxZmhNOXB3SkM3UHEyVkJCQ2VRdmdRa0RVcWlDbnhJWTBTMkx6?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-26T08:50:00+00:00",
+   "found": "2026-12-26T09:00:39.887703+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Stomilionový propadák má ligového zájemce. Sparta se může zbavit Vojty\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxQSDJsa1JTU0VZZXRhS280WmdKaWx2VVhxdWhENXd4OVhDV2JGdkJrZFRYQUVkei01aEdDNTlqRU0ydXc4UWJ0ZjZtUXYzMmhwa2dEdVh2anduWW1SdTN2aElGR1pIMjJtcVRfUGFqRmFxZmhNOXB3SkM3UHEyVkJCQ2VRdmdRa0RVcWlDbnhJWTBTMkx6?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T08:50:26.920429+00:00",
+ "updated": "2026-12-26T09:00:39.887703+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 30,
-  "new": 6,
+  "items": 262,
+  "stories": 32,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
