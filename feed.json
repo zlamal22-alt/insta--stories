@@ -2863,12 +2863,28 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Velká čistka v Portugalsku! Bývalý stoper Sparty a Plzně je mezi nechtěnými\nZdroj: https://www.sport.cz/clanek/fotbal-velka-cistka-v-portugalsku-byvaly-stoper-sparty-a-plzne-je-mezi-nechtenymi-5601034\nHáček: "
+  },
+  {
+   "title": "Slavia v Lize mistrů: stačí jí na baráž dvě lednové výhry?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjBqQVNKdU9ZSHBOR1NvdlFEVlB0ckdweVNOZV9lUUpQUzNQTTJmbHdMNW1DeGN2b3hzZFRTbExfd1hWbFI2U3hRVFYwU0JpbUV5emk5T2x2aWM5dGQ4QXRNdDFGZzlMLUc3Mi11NmpLSFp2RFRWNkhTSmoyZVgxYmZVZi1KNnVSbVFVbmNQTVNiSWxLMkMwR2hxZ3RVZw?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-26T10:11:00+00:00",
+   "found": "2026-12-26T10:20:25.709142+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia v Lize mistrů: stačí jí na baráž dvě lednové výhry?\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNdjBqQVNKdU9ZSHBOR1NvdlFEVlB0ckdweVNOZV9lUUpQUzNQTTJmbHdMNW1DeGN2b3hzZFRTbExfd1hWbFI2U3hRVFYwU0JpbUV5emk5T2x2aWM5dGQ4QXRNdDFGZzlMLUc3Mi11NmpLSFp2RFRWNkhTSmoyZVgxYmZVZi1KNnVSbVFVbmNQTVNiSWxLMkMwR2hxZ3RVZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T10:10:24.619201+00:00",
+ "updated": "2026-12-26T10:20:25.709142+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 35,
+  "items": 263,
+  "stories": 34,
   "new": 4,
   "pushed": 0,
   "failed": [],
