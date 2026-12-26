@@ -3215,13 +3215,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool given boost in pursuit of Barcelona defender Alejandro Balde\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxOUDdtWnBLMkdwVTJicW1QSHdlRkVpSlNkUWdMSjJCQkdIdnBKU25UUjVVOW9xUnhqNE90akVGV2RrQkZnUTN1ZERXUE5YaVBJdml2UVNBdHA0dW9jLS1SY3ROWmxITXR5aEVETU1YVXFuUkQtZkdkbk1MYVhwa1pjYVI3djR6dGhFSnJxTk1lS1UwUXd1R2kzOW1GQlg?oc=5\nHáček: "
+  },
+  {
+   "title": "ONLINE: Třinec - Vítkovice 2:2. Sparta zdemolovala Litvínov 7:0! Debakl Kladna 0:5",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Kovář",
+   "pub": "2026-12-26T18:00:00+01:00",
+   "found": "2026-12-26T17:40:25.508514+00:00",
+   "age_found": 40,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Třinec - Vítkovice 2:2. Sparta zdemolovala Litvínov 7:0! Debakl Kladna 0:5\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T17:30:33.457131+00:00",
+ "updated": "2026-12-26T17:40:25.508514+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 55,
-  "new": 15,
+  "items": 253,
+  "stories": 59,
+  "new": 11,
   "pushed": 0,
   "failed": [],
   "gemini": true
