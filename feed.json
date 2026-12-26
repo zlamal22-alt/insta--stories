@@ -3023,13 +3023,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: New Chelsea update hands potentially huge transfer boost to Arsenal\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxPUlFkV0tBZFpGbGxnRnZhdEp3Z3RMXzZmdEVFWnpaVVhoQ3BKLXcxNnZXMUxWUmhoaUVKSll1MUV0eFlEMXFBMktGeEdKWExPX3I3VEhoTDMwc054ZkFZeXNfdVFKOVVjdUl3WVBSTTA2a05hRjlkY095U3NPMElHcXpYei1QU19vY1BFY0M0N2IwRWx5bDZURjNhbWdzUdIBowFBVV95cUxQNjA0eGptY0ZXbTNqWWxDeFdsbDBITVpCei1takVfaHJMOUNWX09wYW9MZWxGRnpxTjFwRlFMdjlYVkdLbW9SVEprOXhzTXFmc0lkTGdyOFhTLTA1ZGtpYkg4NUZieTVqaXhQcEZpTW00VlBqSmZHX1ZCcVhvS2F2Q0t1MUpXV05qaHhIOFVoaUFqdGRwcFNBV0VOWkRuQVowaWN3?oc=5\nHáček: "
+  },
+  {
+   "title": "Calvin Bassey’s 3 options after Inter Milan transfer blow",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LbDA0OFQ5QndMeG1GYzV3aVYxUmhnSGZMYmhrd2ZWT1JWLWtvd0Fxc3F1YVVOaF91SllKaVBIVE9UZnZDMWlITndQWXhYeVRKbWdkbkZLNjV0cFpIWGo1LUpHRTRYYVNMLUticU5pT0FFTjh6VGc?oc=5",
+   "outlets": "Afrik-Foot",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Inter, Milan",
+   "pub": "2026-12-26T11:38:09+00:00",
+   "found": "2026-12-26T11:50:29.984352+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Calvin Bassey’s 3 options after Inter Milan transfer blow\nZdroj: https://news.google.com/rss/articles/CBMidkFVX3lxTE5LbDA0OFQ5QndMeG1GYzV3aVYxUmhnSGZMYmhrd2ZWT1JWLWtvd0Fxc3F1YVVOaF91SllKaVBIVE9UZnZDMWlITndQWXhYeVRKbWdkbkZLNjV0cFpIWGo1LUpHRTRYYVNMLUticU5pT0FFTjh6VGc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T11:40:26.278724+00:00",
+ "updated": "2026-12-26T11:50:29.984352+00:00",
  "last_scan": {
-  "items": 268,
-  "stories": 36,
-  "new": 6,
+  "items": 265,
+  "stories": 33,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
