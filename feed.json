@@ -3343,13 +3343,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €10 million transfer: Holmes Junior could join Manchester City\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxORlVTWFYzcUJqY1NSdlNXd0pmSzZrRDFfRGotamlaXzVOUWp0aWJIR3MxRVVUbWlQSWlMbDhUdXItRWZUdkhDYXVKaWt6Tnk1blhSdXFpRkc4aUhpNGtwRW9ydEYzTmFPNHRwMUtHVHdIQldMckV0UmtLazNON3MzbkFPRXRmMEVseDZrdVFXWW5ESEViMElQVDROWFF5Y2M?oc=5\nHáček: "
+  },
+  {
+   "title": "'Bassey was discussed' - Romano reveals Man Utd held talks with Fulham defender's agent",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0FYZ0EtME9HbVFaRVdKUno4WFRQUlZsaVFTX29pOGlkUmRlLUNjVUtIVEdwLWZ3N0s3QU56NEpfUExoZnJfYmlkTWo2NDU1QmswcEExMHEzUmVyZ2ZDTGxvXzl3X2ZiT1YxTmdCM2JWeHlWR2xycHVLaFVNN3NXTEg1Yk9CeGFjcWVrZlBhX2RlZUdxYi0xT3RzZnp1czFNcXgwQmUtcEZkakVsVDhmNFJiYW1yUQ?oc=5",
+   "outlets": "AllNigeriaSoccer",
+   "sources": 1,
+   "score": 54,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Romano",
+   "pub": "2026-12-26T18:08:28+00:00",
+   "found": "2026-12-26T18:17:07.940312+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'Bassey was discussed' - Romano reveals Man Utd held talks with Fulham defender's agent\nZdroj: https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0FYZ0EtME9HbVFaRVdKUno4WFRQUlZsaVFTX29pOGlkUmRlLUNjVUtIVEdwLWZ3N0s3QU56NEpfUExoZnJfYmlkTWo2NDU1QmswcEExMHEzUmVyZ2ZDTGxvXzl3X2ZiT1YxTmdCM2JWeHlWR2xycHVLaFVNN3NXTEg1Yk9CeGFjcWVrZlBhX2RlZUdxYi0xT3RzZnp1czFNcXgwQmUtcEZkakVsVDhmNFJiYW1yUQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T18:10:26.955480+00:00",
+ "updated": "2026-12-26T18:17:07.940312+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 67,
-  "new": 11,
+  "items": 256,
+  "stories": 73,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
