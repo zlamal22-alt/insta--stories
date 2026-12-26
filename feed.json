@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Draper to miss Australian Open as comeback delayed",
-   "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 56,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury, Sky Sports",
-   "pub": "2026-12-24T18:38:00+00:00",
-   "found": "2026-12-24T18:50:25.989778+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Draper to miss Australian Open as comeback delayed\nZdroj: https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed\nHáček: "
-  },
-  {
    "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
    "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport",
@@ -3391,17 +3375,47 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kane replacement: Bayern preparing move for Premier League star\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxNMldZS29ZN0pRclc2aGdwU3hjWWhfNEVuLVNSRnUzZlQxN2FTVzMxd3A3TUtlMnZ2MHdhZFhVTWdWaUlrMXpEdU1sb216TWF5NHVEUTVzV1BoMFFGTnlSYWNsM1Mza1A2dWl5VzhTdzZIc243U2ZXSnBPbkNlVHlxdHVJWXMya3RESklOdUR3b3BtUWRrODU4?oc=5\nHáček: "
+  },
+  {
+   "title": "Man Utd reach decision on selling Rashford to Bayern in January after Ornstein confirms interest",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnI0SjdJUHZZMWljeGdzeTRlLXp6M05wb0dFSWpkTDJfV1huTHFmMi12bGdWRlRiRzByWkxXN1pvR3dGc0lwRnNlYUZXaTRzSm5aT25RQ3FiN1RaMXc3cFFhM1pDbHpsMTZPdTMtczM0Ty1RbjBqQ1dFbFlqRlM3NUZRVER1U2dHRXdWQnlRMTZXSV9QSkpZdm1EaVhrMUx2?oc=5",
+   "outlets": "Football365",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Bayern, Ornstein",
+   "pub": "2026-12-26T18:43:01+00:00",
+   "found": "2026-12-26T18:50:28.492500+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach decision on selling Rashford to Bayern in January after Ornstein confirms interest\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnI0SjdJUHZZMWljeGdzeTRlLXp6M05wb0dFSWpkTDJfV1huTHFmMi12bGdWRlRiRzByWkxXN1pvR3dGc0lwRnNlYUZXaTRzSm5aT25RQ3FiN1RaMXc3cFFhM1pDbHpsMTZPdTMtczM0Ty1RbjBqQ1dFbFlqRlM3NUZRVER1U2dHRXdWQnlRMTZXSV9QSkpZdm1EaVhrMUx2?oc=5\nHáček: "
+  },
+  {
+   "title": "Kladno - Plzeň 0:5. Nellis hattrickem skolil Třinec! Sparta přejela Litvínov 7:0",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Kovář",
+   "pub": "2026-12-26T19:35:00+01:00",
+   "found": "2026-12-26T18:50:28.492500+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kladno - Plzeň 0:5. Nellis hattrickem skolil Třinec! Sparta přejela Litvínov 7:0\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T18:40:25.811508+00:00",
+ "updated": "2026-12-26T18:50:28.492500+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 64,
-  "new": 10,
+  "items": 264,
+  "stories": 58,
+  "new": 11,
   "pushed": 0,
-  "failed": [
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
