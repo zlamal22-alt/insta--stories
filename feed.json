@@ -2497,15 +2497,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Daily Talking Points: Buendia signs new Villa deal, Jake Paul KO’d and McBrearty tributes\nZdroj: https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFZ2R2pQTkRQUFJOVVd0aHF4Y3Y1N3lOY21JRnpOMmNQd2Y0a0ZrTFNPMlNhVmVzQjRibmhNR3F2Yl9MeWpLSGR1bkFKV3lkODBCS2phVmNyR3hRVllsZTN1LVJfT0RydFdCbVpESFZyQUdFcU9UNHl5NVpidlhqdjloOXA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T06:13:07.275093+00:00",
+ "updated": "2026-12-26T06:20:41.858203+00:00",
  "last_scan": {
   "items": 249,
-  "stories": 16,
-  "new": 0,
+  "stories": 17,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: \"Florian Plettenberg\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
