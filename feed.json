@@ -2879,11 +2879,27 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia v Lize mistrů: stačí jí na baráž dvě lednové výhry?\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNdjBqQVNKdU9ZSHBOR1NvdlFEVlB0ckdweVNOZV9lUUpQUzNQTTJmbHdMNW1DeGN2b3hzZFRTbExfd1hWbFI2U3hRVFYwU0JpbUV5emk5T2x2aWM5dGQ4QXRNdDFGZzlMLUc3Mi11NmpLSFp2RFRWNkhTSmoyZVgxYmZVZi1KNnVSbVFVbmNQTVNiSWxLMkMwR2hxZ3RVZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Dvacítka odhalila kapitána i asistenty. Céčko dostal loňský kat Kanady",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-odhalila-kapitana-i-asistenty-cecko-dostal-lonsky-kat-kanady-5601068",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2026-12-26T11:23:20+01:00",
+   "found": "2026-12-26T10:30:33.218982+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dvacítka odhalila kapitána i asistenty. Céčko dostal loňský kat Kanady\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-odhalila-kapitana-i-asistenty-cecko-dostal-lonsky-kat-kanady-5601068\nHáček: "
   }
  ],
- "updated": "2026-12-26T10:20:25.709142+00:00",
+ "updated": "2026-12-26T10:30:33.218982+00:00",
  "last_scan": {
-  "items": 263,
+  "items": 264,
   "stories": 34,
   "new": 4,
   "pushed": 0,
