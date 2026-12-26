@@ -3055,13 +3055,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Zůstane Vojta ve Spartě? Velký zájem má mít jiný český klub\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
+  },
+  {
+   "title": "Kometa Naderi i nový král Kinský. Ceny Čechů zamíchaly pořadím, padá Souček i slávista",
+   "url": "https://isport.blesk.cz/clanek/fotbal/483613/kometa-naderi-i-novy-kral-kinsky-ceny-cechu-zamichaly-poradim-pada-soucek-i-slavista.html",
+   "outlets": "iSport, iSport.cz",
+   "sources": 2,
+   "score": 55,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Souček",
+   "pub": "2026-12-26T13:00:00+01:00",
+   "found": "2026-12-26T12:10:27.146281+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kometa Naderi i nový král Kinský. Ceny Čechů zamíchaly pořadím, padá Souček i slávista\nZdroj: https://isport.blesk.cz/clanek/fotbal/483613/kometa-naderi-i-novy-kral-kinsky-ceny-cechu-zamichaly-poradim-pada-soucek-i-slavista.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T12:00:39.748356+00:00",
+ "updated": "2026-12-26T12:10:27.146281+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 33,
-  "new": 6,
+  "items": 261,
+  "stories": 31,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
