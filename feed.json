@@ -2865,11 +2865,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Velká čistka v Portugalsku! Bývalý stoper Sparty a Plzně je mezi nechtěnými\nZdroj: https://www.sport.cz/clanek/fotbal-velka-cistka-v-portugalsku-byvaly-stoper-sparty-a-plzne-je-mezi-nechtenymi-5601034\nHáček: "
   }
  ],
- "updated": "2026-12-26T09:40:29.769787+00:00",
+ "updated": "2026-12-26T09:50:37.718550+00:00",
  "last_scan": {
-  "items": 267,
-  "stories": 38,
-  "new": 5,
+  "items": 263,
+  "stories": 35,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
