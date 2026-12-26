@@ -3695,13 +3695,29 @@
    "age_found": 3,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd: Juventus centre-back ‘offered’ to United with price to seal deal revealed\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1lNUzhvRkFKMWZ5aXAtZFAwZFhwQ04zLUd6NzVJTFN0M21iRC1sWGt5dFFEdTk4WjQ5TTZYQmQ3czhpSlF6NGdHdHFNS0Qxa0J1UXU2ZDJ6emI1T3VlSFBNR2xmNE9qQjA5MEhrcVJMV2s3NEdXTjdTU2tGM210MkxnQ0hPWHdHQ1V4QnlPdC1fM1hPOGt1ZEtETW8tdDZvU01KRklxQ3NXZzJWOXoyb3hFanNDUXM?oc=5\nHáček: "
+  },
+  {
+   "title": "Marcus Rashford open to Bayern move, Man Utd stance revealed — Romano",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmk5R3l6bVBISGZ1M0dlbWktLTdRd2ZHVGRDYTJwaHZabGsxTFY3a1JQMVppNzNyc1dsY1NRcjlpZG9uckp6R3pOSU96WEFGQzFVb09RbkxVYW94R3JoREN6TWNlNVRCTmVnaDd2QXFPSXdHSGs3UHFkenhlaDBoc3JlTVBZNUxSRWdRY29QVTd4WldpTURYbkYxWmtBZkV5LVU3YTBBV3F3UdIBrwFBVV95cUxOUXdXWGdQdDNwRnZaOWpyZXZJU1ZPUUNEdElQSkMySjE4eWhrVTg4SnRLMnQyZDZpVnk1bWxoOTkwLVBTbEFGMTlyb254Vk96TXJMRGhjOTA0UUVmLTlJWTA3cUlJU3Z6MzdqUkpRcFpjdHZ3Tml5SkFiN3ZxeXozZTFVZDRYY0RocHUwczdzUnpEcFd2Ni1raTFoTmxTVmRNQlhhVXdxM0tJV0pJNndV?oc=5",
+   "outlets": "Tribuna.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Man Utd, Bayern, Romano",
+   "pub": "2026-12-26T20:59:31+00:00",
+   "found": "2026-12-26T21:50:27.596756+00:00",
+   "age_found": 51,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Marcus Rashford open to Bayern move, Man Utd stance revealed — Romano\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTmk5R3l6bVBISGZ1M0dlbWktLTdRd2ZHVGRDYTJwaHZabGsxTFY3a1JQMVppNzNyc1dsY1NRcjlpZG9uckp6R3pOSU96WEFGQzFVb09RbkxVYW94R3JoREN6TWNlNVRCTmVnaDd2QXFPSXdHSGs3UHFkenhlaDBoc3JlTVBZNUxSRWdRY29QVTd4WldpTURYbkYxWmtBZkV5LVU3YTBBV3F3UdIBrwFBVV95cUxOUXdXWGdQdDNwRnZaOWpyZXZJU1ZPUUNEdElQSkMySjE4eWhrVTg4SnRLMnQyZDZpVnk1bWxoOTkwLVBTbEFGMTlyb254Vk96TXJMRGhjOTA0UUVmLTlJWTA3cUlJU3Z6MzdqUkpRcFpjdHZ3Tml5SkFiN3ZxeXozZTFVZDRYY0RocHUwczdzUnpEcFd2Ni1raTFoTmxTVmRNQlhhVXdxM0tJV0pJNndV?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T21:40:25.766792+00:00",
+ "updated": "2026-12-26T21:50:27.596756+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 50,
-  "new": 3,
+  "items": 247,
+  "stories": 38,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
