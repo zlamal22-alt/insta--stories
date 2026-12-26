@@ -3823,13 +3823,29 @@
    "age_found": 25,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official apologises to incensed Liverpool boss Iraola over Hull goal controversy\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpjTlRFOGVKTHhFQmdDa3RpTXRWTkVhSERHeGNzUmgtcVRqWTJGTTE3d3c5NUlfZXltN0JlbFpOTllxRmxxRzFPVW05ME50SXp1Y0xKZlA1NTIyQnM2S09TUkFuQzA1d245LW5qQ3l2dDI0cHlQbExyd3Z1aDJpX3NveUVXa3doeFdkUThjREQ1VEg0?oc=5\nHáček: "
+  },
+  {
+   "title": "Myslel jsem, že půjdu ven, řekl o faulu Nestrašil. První útok inkasoval, pak se rozstřílel",
+   "url": "https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483631/myslel-jsem-ze-pujdu-ven-rekl-o-faulu-nestrasil-prvni-utok-inkasoval-pak-se-rozstrilel.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: český",
+   "pub": "2026-12-27T00:15:00+01:00",
+   "found": "2026-12-26T23:30:34.311903+00:00",
+   "age_found": 16,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Myslel jsem, že půjdu ven, řekl o faulu Nestrašil. První útok inkasoval, pak se rozstřílel\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483631/myslel-jsem-ze-pujdu-ven-rekl-o-faulu-nestrasil-prvni-utok-inkasoval-pak-se-rozstrilel.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T23:20:23.717754+00:00",
+ "updated": "2026-12-26T23:30:34.311903+00:00",
  "last_scan": {
-  "items": 221,
-  "stories": 20,
-  "new": 1,
+  "items": 223,
+  "stories": 21,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
