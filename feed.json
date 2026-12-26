@@ -3745,19 +3745,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Can Directly Damage Man Utd Survival Hopes With Sneaky January Transfer Move\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnhGLUpaQTE2N3pJZWZHamdHWmZBREhnSGRkQTRsU3ljS3BkZGpsd2dDZy1pNUdPY2tKTmFVZ1ZBMF9Nd2NTNjE3Uzk1OTlNSzQ4cUVTQ0dKWkJ2WkJNdHNyVGpIS01hbUJkbFFWUnc3SXE4TU4ycE9WZ2pVNzlzV2VrdExqMWZhdjI1M2tjZENVYm1CRnhz?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T22:05:51.659623+00:00",
+ "updated": "2026-12-26T22:10:27.901065+00:00",
  "last_scan": {
-  "items": 229,
-  "stories": 26,
-  "new": 0,
+  "items": 243,
+  "stories": 33,
+  "new": 2,
   "pushed": 0,
-  "failed": [
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)",
-   "GN: Chance liga (HTTPError)",
-   "GN: fotbalová reprezentace (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
