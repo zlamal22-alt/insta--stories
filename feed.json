@@ -3807,13 +3807,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Děsivý moment. Česká opora po krvavém zranění nedohrála\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127\nHáček: "
+  },
+  {
+   "title": "Official apologises to incensed Liverpool boss Iraola over Hull goal controversy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpjTlRFOGVKTHhFQmdDa3RpTXRWTkVhSERHeGNzUmgtcVRqWTJGTTE3d3c5NUlfZXltN0JlbFpOTllxRmxxRzFPVW05ME50SXp1Y0xKZlA1NTIyQnM2S09TUkFuQzA1d245LW5qQ3l2dDI0cHlQbExyd3Z1aDJpX3NveUVXa3doeFdkUThjREQ1VEg0?oc=5",
+   "outlets": "talkSPORT",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Liverpool",
+   "pub": "2026-12-26T22:55:30+00:00",
+   "found": "2026-12-26T23:20:23.717754+00:00",
+   "age_found": 25,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official apologises to incensed Liverpool boss Iraola over Hull goal controversy\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpjTlRFOGVKTHhFQmdDa3RpTXRWTkVhSERHeGNzUmgtcVRqWTJGTTE3d3c5NUlfZXltN0JlbFpOTllxRmxxRzFPVW05ME50SXp1Y0xKZlA1NTIyQnM2S09TUkFuQzA1d245LW5qQ3l2dDI0cHlQbExyd3Z1aDJpX3NveUVXa3doeFdkUThjREQ1VEg0?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T23:10:42.472405+00:00",
+ "updated": "2026-12-26T23:20:23.717754+00:00",
  "last_scan": {
-  "items": 232,
-  "stories": 31,
-  "new": 2,
+  "items": 221,
+  "stories": 20,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
