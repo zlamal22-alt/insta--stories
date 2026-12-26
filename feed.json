@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-   "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Manchester United, Man Utd, Sky Sports",
-   "pub": "2026-12-24T13:30:00+00:00",
-   "found": "2026-12-24T13:40:32.509204+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bottom at Christmas: How Man Utd are pulling off the reverse Leicester\nZdroj: https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible\nHáček: "
-  },
-  {
-   "title": "Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWk9nMkRzWnk4UFFuMkVlN21XVG9xUGw3QlBjMURYbWI3R19aNG0yVHVwT2NaakRMRC1ybnJYZ21UXy10R0tlS2NTTDUyNTBJMUZYLTE3Zy12allGajEyUE5mM0VUN0hSSlFFM1dwSWMyWWllNVBST25wZDY4WGlpVTJ2T0Q5WnhPMl9FcmthRjV3UWtZY0hTVko0RTNGbURzamNCeWh2OEozUlI5RjZDRmRLQ3VwUU0?oc=5",
-   "outlets": "DaveOCKOP",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Liverpool, Fabrizio Romano",
-   "pub": "2026-12-24T13:32:33+00:00",
-   "found": "2026-12-24T13:40:32.509204+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano compares Liverpool transfer situation to Alejandro Garnacho\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxOWk9nMkRzWnk4UFFuMkVlN21XVG9xUGw3QlBjMURYbWI3R19aNG0yVHVwT2NaakRMRC1ybnJYZ21UXy10R0tlS2NTTDUyNTBJMUZYLTE3Zy12allGajEyUE5mM0VUN0hSSlFFM1dwSWMyWWllNVBST25wZDY4WGlpVTJ2T0Q5WnhPMl9FcmthRjV3UWtZY0hTVko0RTNGbURzamNCeWh2OEozUlI5RjZDRmRLQ3VwUU0?oc=5\nHáček: "
-  },
-  {
-   "title": "Bournemouth injury news as Marco Rose confirms Alex Scott decision ahead of Tottenham",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tMkZ4cGsyTzMxRzJrVEhIY0JtYjk2VzFDcTF4TWl6eHNlR3Voc0dSMFQ3OHZIdDd6TVViMFZ2M0VRUGU4OHdJY0dPbDhZOE5VVVhSX2NKM3BybjJob1hHby1keVEwclRFUHJfZC1hMXBlTXF3Z2lzbw?oc=5",
-   "outlets": "Dave.Sport",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "injury, Tottenham",
-   "pub": "2026-12-24T13:16:13+00:00",
-   "found": "2026-12-24T13:40:32.509204+00:00",
-   "age_found": 24,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bournemouth injury news as Marco Rose confirms Alex Scott decision ahead of Tottenham\nZdroj: https://news.google.com/rss/articles/CBMieEFVX3lxTE8tMkZ4cGsyTzMxRzJrVEhIY0JtYjk2VzFDcTF4TWl6eHNlR3Voc0dSMFQ3OHZIdDd6TVViMFZ2M0VRUGU4OHdJY0dPbDhZOE5VVVhSX2NKM3BybjJob1hHby1keVEwclRFUHJfZC1hMXBlTXF3Z2lzbw?oc=5\nHáček: "
-  },
-  {
    "title": "Ipswich head coach: Anthony Barry talks break down as Tractor Boys seek Gary O'Neil successor",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdWU4UVJCYnVzV3c2NEY2Q1NQVlRFZ1pZQkFDdUQwY09kdUR4ZzJXaGdhSVZiaG81NFRkajRxeG5MWjlwS09GaUdELVdMYnotRjlJUkxyUnNrNlVFYWQ1SVhHRTI3d0RDSkxhemlEbGJvOTJBV3Nab3JGRUNxSGdUdWNsU2VBREtIcThPcmhLaUwwSFM5ckJmS0psc0I3ckhHNFVnWEJ4anQ1LU5FRENGTDdTa3A5TnhUMGhhNnpYeGpDMkQtV2c2RThaRGxwQ2xHMmp6ai1ncw?oc=5",
    "outlets": "Sky Sports",
@@ -3135,18 +3087,31 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd ignoring Pochettino’s five-word January demand in push for £25m striker\nZdroj: https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVlYRHBrUW1fR1J0UTEtSl8zYjlPUU1yLUctYU5LeEZYTmg1WGpFVlZEY1RWMnNhWVlwX2J6NUQwQzRyTk52V0VmS2pVNEJIUDh5a3p0aDlEZmtHWUY5R1FhZkJRWHlDc2dsaXJVSlpNWkdZcE02VVFnN1NJOFJiSGwzUVM1NGEwLXIyV3RNTGxuNGJMemRGaG1ZTzVWVG5waHVtTUlBajR1c3MtamdF?oc=5\nHáček: "
+  },
+  {
+   "title": "Sparta Rotterdam - Groningen 24. 01. 2027, H2H vzájemné zápasy",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPREhHaWpoUmMwaWZLblBwN2hrd21fU0x2OXp2bDlqN3NvUGs3em1palF2MkdFb21SaU9vN3RHNE1VUk14OVJ6SkpCUEhoOXdHN01jNllrQmF6WGpjZWRYLWRLNnF4YXNMUlhhODFmOEtLcXd5QUFBS0xJSXdRQ0lKUDVn?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-26T13:39:24+00:00",
+   "found": "2026-12-26T13:40:27.849890+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta Rotterdam - Groningen 24. 01. 2027, H2H vzájemné zápasy\nZdroj: https://news.google.com/rss/articles/CBMiggFBVV95cUxPREhHaWpoUmMwaWZLblBwN2hrd21fU0x2OXp2bDlqN3NvUGs3em1palF2MkdFb21SaU9vN3RHNE1VUk14OVJ6SkpCUEhoOXdHN01jNllrQmF6WGpjZWRYLWRLNnF4YXNMUlhhODFmOEtLcXd5QUFBS0xJSXdRQ0lKUDVn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T13:30:31.750729+00:00",
+ "updated": "2026-12-26T13:40:27.849890+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 35,
-  "new": 5,
+  "items": 261,
+  "stories": 36,
+  "new": 6,
   "pushed": 0,
-  "failed": [
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
