@@ -3841,11 +3841,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Myslel jsem, že půjdu ven, řekl o faulu Nestrašil. První útok inkasoval, pak se rozstřílel\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483631/myslel-jsem-ze-pujdu-ven-rekl-o-faulu-nestrasil-prvni-utok-inkasoval-pak-se-rozstrilel.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T23:30:34.311903+00:00",
+ "updated": "2026-12-26T23:40:24.777116+00:00",
  "last_scan": {
-  "items": 223,
-  "stories": 21,
-  "new": 4,
+  "items": 226,
+  "stories": 24,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
