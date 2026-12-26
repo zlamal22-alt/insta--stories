@@ -2463,13 +2463,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal eye January loan move for Real Madrid's Vinicius; Liverpool target Monaco's Camara: Report\nZdroj: https://news.google.com/rss/articles/CBMijAJBVV95cUxOUnA0Z2VjenV5M25WVEdNclJ4aGoyeHBoX0hmb1N2QjFLVVU5eklfQnc0Q3dkRlNKalJqMGQxdUhVaGxJenBUb2VrZnlBYjMtUDZmRlAxbG5wVHc2Z1d3LVRRRE5wZXJ2UUkzTVVvekhEbEx6QV92UXFremFTRS14c1hCOE1Ia3lWeV94S3E2S3NwMzRvZjlrN0pyOS1rNzhLY1ZOYU5wRWlDTXFQVmxNXzNCMWxwcHpyYno5QUZhZDRGNzlZSHJENkRkNE51c182LWo0bXVBRlo5cm5JUGJzU0NxVEtvZWZEeDJnci1zR2JEVTRoMmIzMjdnQ2gwaURaS1duZlJGajVDZVhQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Arsenal and Manchester United target sets date for transfer decision as Real Madrid re-enter €80 million race - Reports",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTDY4cU1ySFNxeDdQT3ozMU9qeC05NGQyZkJ0bHZHLXROUXlOaGVXWS1XVy1MS0RudXB6QVhwQXMteU5Xd09VMmI0MXU4RERyOHFNYVlrZWRRQXJvT01INzZpd0Q3anVmVDFuVm8xcDk0MjNadXlwbUppVkhwR2hPazhzdnkxR1ZsaXpMX0FkY3BRRUw2MGE2d2ZmOVplbFlmbjZlUHM2UlhlZUprVVdudG1DZ2dWSlVjdHduUWZabldhNDF1Rjl0TWV5WHd2VV85YjBwWXM1VnBvMFRWcnZsQXZn?oc=5",
+   "outlets": "Sportskeeda",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Real Madrid, Manchester United",
+   "pub": "2026-12-26T05:35:00+00:00",
+   "found": "2026-12-26T05:40:23.940705+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal and Manchester United target sets date for transfer decision as Real Madrid re-enter €80 million race - Reports\nZdroj: https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTDY4cU1ySFNxeDdQT3ozMU9qeC05NGQyZkJ0bHZHLXROUXlOaGVXWS1XVy1MS0RudXB6QVhwQXMteU5Xd09VMmI0MXU4RERyOHFNYVlrZWRRQXJvT01INzZpd0Q3anVmVDFuVm8xcDk0MjNadXlwbUppVkhwR2hPazhzdnkxR1ZsaXpMX0FkY3BRRUw2MGE2d2ZmOVplbFlmbjZlUHM2UlhlZUprVVdudG1DZ2dWSlVjdHduUWZabldhNDF1Rjl0TWV5WHd2VV85YjBwWXM1VnBvMFRWcnZsQXZn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T05:30:33.248915+00:00",
+ "updated": "2026-12-26T05:40:23.940705+00:00",
  "last_scan": {
   "items": 251,
-  "stories": 14,
-  "new": 2,
+  "stories": 15,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
