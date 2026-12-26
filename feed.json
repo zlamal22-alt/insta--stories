@@ -3151,13 +3151,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Litvínov - Sparta 0:1. Hosté uspěli s coach challenge, vzápětí udeřil Kousal!\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
+  },
+  {
+   "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2026-12-26T15:56:53+00:00",
+   "found": "2026-12-26T16:00:41.321170+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino wants Man Utd players to ignore transfer rumours\nZdroj: https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-26T15:50:25.830608+00:00",
+ "updated": "2026-12-26T16:00:41.321170+00:00",
  "last_scan": {
-  "items": 254,
-  "stories": 41,
-  "new": 8,
+  "items": 248,
+  "stories": 36,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
