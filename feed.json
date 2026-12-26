@@ -2847,13 +2847,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd now turn to ex-Liverpool star as shock January signing as club reaches verdict on selling\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUd3cXU3aThzc05LYWtqVEt5Y2E4NU11VlFEWS1fY0h1cWNuLVEzbm1VMG1zY2UtQ19icnpidXBCQXNGMDdNUUpFZDdXdk5lZFAyYzF3Q2dObUh4dzFGX1M5OTVaSlZvSnpFNnc5SEJmUU9HZ1I2U1NZUGhLbE9jekVURndNU2tsdnV6ODRMUVVUUlVaR1NKd1BrcWZ3dVRUd0ZzVVlOWHBjN2V5VTNEOWN0cno4YVNa?oc=5\nHáček: "
+  },
+  {
+   "title": "Velká čistka v Portugalsku! Bývalý stoper Sparty a Plzně je mezi nechtěnými",
+   "url": "https://www.sport.cz/clanek/fotbal-velka-cistka-v-portugalsku-byvaly-stoper-sparty-a-plzne-je-mezi-nechtenymi-5601034",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, konec",
+   "pub": "2026-12-26T10:34:51+01:00",
+   "found": "2026-12-26T09:40:29.769787+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Velká čistka v Portugalsku! Bývalý stoper Sparty a Plzně je mezi nechtěnými\nZdroj: https://www.sport.cz/clanek/fotbal-velka-cistka-v-portugalsku-byvaly-stoper-sparty-a-plzne-je-mezi-nechtenymi-5601034\nHáček: "
   }
  ],
- "updated": "2026-12-26T09:30:32.810186+00:00",
+ "updated": "2026-12-26T09:40:29.769787+00:00",
  "last_scan": {
-  "items": 271,
+  "items": 267,
   "stories": 38,
-  "new": 3,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
