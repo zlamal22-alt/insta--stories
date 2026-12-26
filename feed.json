@@ -3183,13 +3183,29 @@
    "age_found": 27,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Alexei confirms form with Mydaddypaddy in Christmas Hurdle cracker\nZdroj: https://www.skysports.com/racing/news/12040/13627536/kempton-alexei-confirms-form-with-mydaddypaddy-in-christmas-hurdle-cracker-after-sinnatra-impresses-for-skeltons\nHáček: "
+  },
+  {
+   "title": "Liverpool confirmed lineup vs Hull as Giovanni Leoni returns but three key players miss out",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVFvTG1PNjIxaWxQUFkzUW4wSnBubHZRbDg2M1VLRERLd0FGTDFIQzUyb042czdNSGhzWXYwa1pkSE8yeGdQT3JNQ2dSYmZRejRnRFVVbS1hSkREXzBTanNzcUpWaGhqcjBKM1BUWDlibkVjUmtBbnJucml5UjRyXzVsTDh1OU90YzBWcGhHbmF2WlZOblJIMTdNbGttZ1hLX0dXNDBYRDB6dlc3Qk4wbFhoT09YUl83cTVFYmFYcDdBYmM?oc=5",
+   "outlets": "Read Liverpool",
+   "sources": 1,
+   "score": 50,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně, Liverpool",
+   "pub": "2026-12-26T16:24:07+00:00",
+   "found": "2026-12-26T16:30:35.849426+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool confirmed lineup vs Hull as Giovanni Leoni returns but three key players miss out\nZdroj: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVFvTG1PNjIxaWxQUFkzUW4wSnBubHZRbDg2M1VLRERLd0FGTDFIQzUyb042czdNSGhzWXYwa1pkSE8yeGdQT3JNQ2dSYmZRejRnRFVVbS1hSkREXzBTanNzcUpWaGhqcjBKM1BUWDlibkVjUmtBbnJucml5UjRyXzVsTDh1OU90YzBWcGhHbmF2WlZOblJIMTdNbGttZ1hLX0dXNDBYRDB6dlc3Qk4wbFhoT09YUl83cTVFYmFYcDdBYmM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T16:20:27.619501+00:00",
+ "updated": "2026-12-26T16:30:35.849426+00:00",
  "last_scan": {
-  "items": 248,
-  "stories": 34,
-  "new": 8,
+  "items": 250,
+  "stories": 37,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
