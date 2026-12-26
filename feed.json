@@ -3279,13 +3279,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Thembinkosi Lorch signs for Young Africans SC as free agent\nZdroj: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tdXR4eHk1VlcyTHFQOE1ud3dIXzBvM0o3TENEOXJWaXpBZ0ZobElBVkxscEtzVUE4WEl6eXF6cGRvOER5a3FXWER6U1MzTko3bFE?oc=5\nHáček: "
+  },
+  {
+   "title": "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5",
+   "outlets": "The New York Times",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Bayern",
+   "pub": "2026-12-26T17:51:09+00:00",
+   "found": "2026-12-26T18:00:40.694686+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich weighing up move for Marcus Rashford from Manchester United\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklTYkFZb3B0bXZXbkIzUEtEUkRnRURjZFlqeW9ZX0hRb05xb0FMYUpyRDFRcWphWDhHVF8xU0lNbXgybjNEd2FIMFFwUmRjYjFZTnA2VnJsMHV0NjZuaDdUWDhiVktBS0pTNjVkZXNmWGZwZDkxRmljV2IydVVWYjlCbnI4bE9kM0gyRkFOQ0ZRYnVfS0s0LVBpa1hPNFl1QXc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T17:50:30.030685+00:00",
+ "updated": "2026-12-26T18:00:40.694686+00:00",
  "last_scan": {
-  "items": 254,
-  "stories": 64,
-  "new": 13,
+  "items": 255,
+  "stories": 66,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
