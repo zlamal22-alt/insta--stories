@@ -2383,13 +2383,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Circle For Lamine Camara As Chelsea’s Withdrawal Opens January Door\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDlWRWRlb1JvZWJSalhWOENZZXdaT3NUay05Rzh5S0tSN1JrUktNakNRQ1R0T0ljVjNESnZhY3Fpb09lSTJUWDdTRGVEcjZnZ0ZPSXJjVW1pUVc4Zm5oaENTRU9HVGZJZzB4M1BxSWZHd3hOSW1mS1NjQUdaWmZMVklpV1hGRmhGNWZnLUNsSVY5OTZXVXNDc3lKMlluWmZYSDN4Mmt3ZlhCRTIzVXFhQTVB?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: 0% chance Nico Paz leaves in January, future to be decided in summer",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZnY5Z3QwcTF1ZUFtbUVTd2ROSjl4RnVhajZPYUswQklXaThYWjdTa1MzUW5YdmRTSDZTQUsyQklDaGVpS3B5NFBTTmF2cjVsSXFXZXFjdw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 46,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "leaves, Romano",
+   "pub": "2026-12-26T00:15:00+00:00",
+   "found": "2026-12-26T00:40:24.266416+00:00",
+   "age_found": 25,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: 0% chance Nico Paz leaves in January, future to be decided in summer\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZnY5Z3QwcTF1ZUFtbUVTd2ROSjl4RnVhajZPYUswQklXaThYWjdTa1MzUW5YdmRTSDZTQUsyQklDaGVpS3B5NFBTTmF2cjVsSXFXZXFjdw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T00:30:32.881902+00:00",
+ "updated": "2026-12-26T00:40:24.266416+00:00",
  "last_scan": {
-  "items": 246,
-  "stories": 10,
-  "new": 2,
+  "items": 249,
+  "stories": 13,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
