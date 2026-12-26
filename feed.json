@@ -3407,13 +3407,45 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kladno - Plzeň 0:5. Nellis hattrickem skolil Třinec! Sparta přejela Litvínov 7:0\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
+  },
+  {
+   "title": "Plzeň loví v Anglii! Na radaru má slovenského reprezentanta",
+   "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-plzen-lovi-v-anglii-na-radaru-ma-slovenskeho-reprezentanta-5602047",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-26T19:57:14+01:00",
+   "found": "2026-12-26T19:00:45.810930+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň loví v Anglii! Na radaru má slovenského reprezentanta\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-plzen-lovi-v-anglii-na-radaru-ma-slovenskeho-reprezentanta-5602047\nHáček: "
+  },
+  {
+   "title": "Benjamin Sesko: Fabrizio Romano drops bombshell about reason for Man United striker’s injury",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1ZBLXV6UW42dl8tSVZJYVEwUE00ZDcyR25ZNjBjeW52V0d5TmZwRENWRGM0UGdUeVBKWjN2NHZ4Z0lmZW9xS0d0d0p0d1NOWUFjb2FON3RkS0FXRnlWc01VQWdsVGhuVk9IeUx2Y3FzMFVDVzVRb3ZENWU5RWlfNS1JNFp6ME10d0hiTXhvZDIxenRicWJXZ0FRT0FIb0VDUXpmMzNiYTZ1S0E?oc=5",
+   "outlets": "The Peoples Person",
+   "sources": 1,
+   "score": 46,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Fabrizio Romano",
+   "pub": "2026-12-26T18:45:43+00:00",
+   "found": "2026-12-26T19:00:45.810930+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Benjamin Sesko: Fabrizio Romano drops bombshell about reason for Man United striker’s injury\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1ZBLXV6UW42dl8tSVZJYVEwUE00ZDcyR25ZNjBjeW52V0d5TmZwRENWRGM0UGdUeVBKWjN2NHZ4Z0lmZW9xS0d0d0p0d1NOWUFjb2FON3RkS0FXRnlWc01VQWdsVGhuVk9IeUx2Y3FzMFVDVzVRb3ZENWU5RWlfNS1JNFp6ME10d0hiTXhvZDIxenRicWJXZ0FRT0FIb0VDUXpmMzNiYTZ1S0E?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T18:50:28.492500+00:00",
+ "updated": "2026-12-26T19:00:45.810930+00:00",
  "last_scan": {
   "items": 264,
   "stories": 58,
-  "new": 11,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
