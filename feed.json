@@ -2351,13 +2351,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano denies Manchester United interest in Darwin Nunez\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFlvelpEOUt3di15TVFpZ0dEVTlsSnJoSE9nS2prcU5MWEY2TXhoN3Bib0Z0c0JTeDhWRTQzM08tNU9ES2xiWmhNcVNXemVrcHkwbHZfRDhVMGNucUIxcHRQX2FYTFZsZGNqaUNjWWtWR2luZVd3a3pST2R1RkZSSGk2dGY2MFdJWUEzQ0prdFhVZzhUQm1v?oc=5\nHáček: "
+  },
+  {
+   "title": "Matej Deket: Borac Confirms Official Transfer Offer",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWg0aGx2RndiYm15MVNxcFBXS2V3SzE4SDJ4eVBXOHZzaHJSR3ZmY1BwNDJBOWNJU1MxV3RnZzlmUmNnd3Z6aVA4S3RTWm9UWFBHVHQwZm83OW1lM1puVEpqZUs4NE5rV1ZJb3lqN3FLdEcwWHJYaUhiN29tMHFlMTB0b3gtOFZfclh1TDRFQTgtNUJ5RThFVkhMVFNWWkFFaDZVbnhlYkMtRWl1RGFWSWo1Nm1jazNW?oc=5",
+   "outlets": "KarloBag.eu",
+   "sources": 1,
+   "score": 54,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2026-12-26T00:06:45+00:00",
+   "found": "2026-12-26T00:10:26.721025+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Matej Deket: Borac Confirms Official Transfer Offer\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUWg0aGx2RndiYm15MVNxcFBXS2V3SzE4SDJ4eVBXOHZzaHJSR3ZmY1BwNDJBOWNJU1MxV3RnZzlmUmNnd3Z6aVA4S3RTWm9UWFBHVHQwZm83OW1lM1puVEpqZUs4NE5rV1ZJb3lqN3FLdEcwWHJYaUhiN29tMHFlMTB0b3gtOFZfclh1TDRFQTgtNUJ5RThFVkhMVFNWWkFFaDZVbnhlYkMtRWl1RGFWSWo1Nm1jazNW?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T00:00:43.658841+00:00",
+ "updated": "2026-12-26T00:10:26.721025+00:00",
  "last_scan": {
-  "items": 246,
-  "stories": 11,
-  "new": 0,
+  "items": 245,
+  "stories": 10,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
