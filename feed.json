@@ -2959,13 +2959,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vinícius Open to Leaving Real Madrid in January as Arsenal and PSG Monitor Situation\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWQyc3N4TTIwRkZObHEtOWFZcDNabU5fLUl6NWpzZDJpMGVNLUJBbVBrMzBMMkdtWmFkcHN2aEh5U3pfeFJTVUY1bkdYOUdMVFZjX0NCWnV0Ul9feXl0bDZOcV94X0Jzb041dGFqUUt2ZWRkbjBoOUdieXBaZVhkVUtuQUNHRzZ4cDJVMjRMV1F6Z2wxNEtZbm9rb093MmQ3?oc=5\nHáček: "
+  },
+  {
+   "title": "Naderiho nový kontrakt může rozpoutat bouři v kabině Rangers",
+   "url": "https://www.sport.cz/clanek/fotbal-naderiho-novy-kontrakt-muze-rozpoutat-bouri-v-kabine-rangers-5601033",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: reprezentace",
+   "pub": "2026-12-26T12:03:03+01:00",
+   "found": "2026-12-26T11:10:38.944202+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Naderiho nový kontrakt může rozpoutat bouři v kabině Rangers\nZdroj: https://www.sport.cz/clanek/fotbal-naderiho-novy-kontrakt-muze-rozpoutat-bouri-v-kabine-rangers-5601033\nHáček: "
   }
  ],
- "updated": "2026-12-26T11:00:46.052964+00:00",
+ "updated": "2026-12-26T11:10:38.944202+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 32,
-  "new": 3,
+  "items": 266,
+  "stories": 35,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
