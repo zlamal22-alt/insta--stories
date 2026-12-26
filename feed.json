@@ -2975,13 +2975,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Naderiho nový kontrakt může rozpoutat bouři v kabině Rangers\nZdroj: https://www.sport.cz/clanek/fotbal-naderiho-novy-kontrakt-muze-rozpoutat-bouri-v-kabine-rangers-5601033\nHáček: "
+  },
+  {
+   "title": "Mazzarri sacked by Iraklis Thessaloniki, three consecutive league defeats prove fatal",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFBpTGVJSnJUWWVNVzV0WWZnaTRqalZ2UkZlRzcyTklaWld6YWdIX1d3TTFyX0IyWVc3TG9fa3RpN0lXaEtxbjJmRTM0ZUtiUGZ6MnV4ZEMySXdJLWxtQm9RMzlPTWwxai1nQlpWc2xwOE5UTUVfTUhVSWtoc25wbzJMN0hqLWZFYkV1OVpIX3FqQWExWUtQem9qRlBDWmZUeXpnMHMzMTVfS3ktNTV2dkhJOUluVlNIRnZQWjYyZXFXYm16UU9zRXBjWXdnSWo4R0Z6RWdHdFZsY3IyUFFGSkdn0gHnAUFVX3lxTE5OQTNESTlPbzRIdldfSVZUdTk1Zm1oLXgtSmZRaFZ0SmQ4Tm1NLW1pNlYyOGxkZXpuOUlUMmVKdHd3bUVtam82a0dSR0lJejRuZC1PYmhMVzE5aExTUm5fdjg2ZkowdlJDQW9OUUhNT0V0aGxFMGt3TzdQMkxsb3F3NnVuanlJeXNtSFFJaDJmTTN0VHRralVTWUtYMXU5WGpodHNIWUtiX2xRWlN6Z2ZDOU5zaGtRUDVOdFNGQmpOLWhmc1FEb29NZVMwakpJQmtCdlNhUkVqWWdoUDlPTGpJcFhxSDQ5RQ?oc=5",
+   "outlets": "La Gazzetta dello Sport",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, sacked",
+   "pub": "2026-12-26T11:10:54+00:00",
+   "found": "2026-12-26T11:20:25.901661+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mazzarri sacked by Iraklis Thessaloniki, three consecutive league defeats prove fatal\nZdroj: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFBpTGVJSnJUWWVNVzV0WWZnaTRqalZ2UkZlRzcyTklaWld6YWdIX1d3TTFyX0IyWVc3TG9fa3RpN0lXaEtxbjJmRTM0ZUtiUGZ6MnV4ZEMySXdJLWxtQm9RMzlPTWwxai1nQlpWc2xwOE5UTUVfTUhVSWtoc25wbzJMN0hqLWZFYkV1OVpIX3FqQWExWUtQem9qRlBDWmZUeXpnMHMzMTVfS3ktNTV2dkhJOUluVlNIRnZQWjYyZXFXYm16UU9zRXBjWXdnSWo4R0Z6RWdHdFZsY3IyUFFGSkdn0gHnAUFVX3lxTE5OQTNESTlPbzRIdldfSVZUdTk1Zm1oLXgtSmZRaFZ0SmQ4Tm1NLW1pNlYyOGxkZXpuOUlUMmVKdHd3bUVtam82a0dSR0lJejRuZC1PYmhMVzE5aExTUm5fdjg2ZkowdlJDQW9OUUhNT0V0aGxFMGt3TzdQMkxsb3F3NnVuanlJeXNtSFFJaDJmTTN0VHRralVTWUtYMXU5WGpodHNIWUtiX2xRWlN6Z2ZDOU5zaGtRUDVOdFNGQmpOLWhmc1FEb29NZVMwakpJQmtCdlNhUkVqWWdoUDlPTGpJcFhxSDQ5RQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T11:10:38.944202+00:00",
+ "updated": "2026-12-26T11:20:25.901661+00:00",
  "last_scan": {
   "items": 266,
-  "stories": 35,
-  "new": 7,
+  "stories": 36,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
