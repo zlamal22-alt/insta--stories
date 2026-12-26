@@ -3119,13 +3119,29 @@
    "age_found": 36,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Here we go again: Another storm to bring more rain, wind to Mass.\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxNUG90ekNRMmVvU3R1aGtFSDlyS3dsUTIyUUdmSWFiQ2hGNzBUR3RCcUh3RTZ6aW5PV1o3eFRZYkFCZ2hQcm9tclF1bWJQMHlNTzJmYVhWdUpEc1YyTUk2LXRHOGtnSVB6LWR3eXBsOGtyeG9yMG9DbFk3STJ5TVBFaUp1NkxsUDcwV09pQnhRcTM4ZjdLZk83Z1NB?oc=5\nHáček: "
+  },
+  {
+   "title": "Zabystřan zajel osmý čas v prvním tréninku na sjezd SP v Bormiu",
+   "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-zabystran-zajel-osmy-cas-v-prvnim-treninku-na-sjezd-sp-v-bormiu-5601082",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-26T14:59:14+01:00",
+   "found": "2026-12-26T14:00:36.876054+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zabystřan zajel osmý čas v prvním tréninku na sjezd SP v Bormiu\nZdroj: https://www.sport.cz/clanek/zimni-sporty-lyzovani-zabystran-zajel-osmy-cas-v-prvnim-treninku-na-sjezd-sp-v-bormiu-5601082\nHáček: "
   }
  ],
- "updated": "2026-12-26T13:50:26.350469+00:00",
+ "updated": "2026-12-26T14:00:36.876054+00:00",
  "last_scan": {
   "items": 259,
-  "stories": 35,
-  "new": 8,
+  "stories": 41,
+  "new": 13,
   "pushed": 0,
   "failed": [],
   "gemini": true
