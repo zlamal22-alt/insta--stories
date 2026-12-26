@@ -2575,13 +2575,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal let a £190m star leave when he was a boy, now he's better than Vini Jr\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3FuaXBjUFRQTElGNWZhRDJWV2tSWFNRbnZzaHFTNE9fSTVndHIwOHB1RjBWc3VNMlZ4cC0zd3NDOF9IdHFBRTZZaWlMMkVsUFU5Sm5VSjVMemlnemE4XzZDTUxqN2JJUlEzSHU0WmNmdVdseV84aXZCWUprd2pSdmotalpIY0lUaTBDOE80R254a3Ut?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid star handed clear verdict by Fabrizio Romano amid Arsenal links",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNl91UFYxM2F2SFFjak1RLTR3alluYnFPLUZ5VF9vNVgtbU95X25vZmpfc3d4T2l1UWlPRkZheFJTYWpDcEQ3QnFCbkJmMHMzMVJOc2U3TndqWHI3YnE1QTZuaGdPNk1VNTIzekFQY2pUVjUzS2VCdnpGS0JZd3BIcGNOZ2cwblRNM3dSTnE0elRVUEpteHJGa2VHcHFzOHVzN244THE3MU04S056YjZ2bDZxNHVlV2o2?oc=5",
+   "outlets": "now.arsenal",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Arsenal, Fabrizio Romano",
+   "pub": "2026-12-26T07:28:05+00:00",
+   "found": "2026-12-26T07:30:32.336478+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid star handed clear verdict by Fabrizio Romano amid Arsenal links\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNl91UFYxM2F2SFFjak1RLTR3alluYnFPLUZ5VF9vNVgtbU95X25vZmpfc3d4T2l1UWlPRkZheFJTYWpDcEQ3QnFCbkJmMHMzMVJOc2U3TndqWHI3YnE1QTZuaGdPNk1VNTIzekFQY2pUVjUzS2VCdnpGS0JZd3BIcGNOZ2cwblRNM3dSTnE0elRVUEpteHJGa2VHcHFzOHVzN244THE3MU04S056YjZ2bDZxNHVlV2o2?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T07:20:27.329133+00:00",
+ "updated": "2026-12-26T07:30:32.336478+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 40,
-  "new": 5,
+  "items": 273,
+  "stories": 39,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
