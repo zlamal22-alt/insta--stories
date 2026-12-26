@@ -3071,13 +3071,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kometa Naderi i nový král Kinský. Ceny Čechů zamíchaly pořadím, padá Souček i slávista\nZdroj: https://isport.blesk.cz/clanek/fotbal/483613/kometa-naderi-i-novy-kral-kinsky-ceny-cechu-zamichaly-poradim-pada-soucek-i-slavista.html\nHáček: "
+  },
+  {
+   "title": "Češi budí v zámoří respekt. Experti webu NHL je řadí mezi favority, od dvou útočníků čekají velké věci",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-cesi-budi-v-zamori-respekt-experti-webu-nhl-je-radi-mezi-favority-od-dvou-utocniku-cekaji-velke-veci-5601075",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 67,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, oficiálně, český úhel: český",
+   "pub": "2026-12-26T13:11:22+01:00",
+   "found": "2026-12-26T12:20:27.786878+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Češi budí v zámoří respekt. Experti webu NHL je řadí mezi favority, od dvou útočníků čekají velké věci\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-cesi-budi-v-zamori-respekt-experti-webu-nhl-je-radi-mezi-favority-od-dvou-utocniku-cekaji-velke-veci-5601075\nHáček: "
   }
  ],
- "updated": "2026-12-26T12:10:27.146281+00:00",
+ "updated": "2026-12-26T12:20:27.786878+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 31,
-  "new": 3,
+  "items": 258,
+  "stories": 30,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
