@@ -3103,13 +3103,29 @@
    "age_found": 1,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta Rotterdam - Groningen 24. 01. 2027, H2H vzájemné zápasy\nZdroj: https://news.google.com/rss/articles/CBMiggFBVV95cUxPREhHaWpoUmMwaWZLblBwN2hrd21fU0x2OXp2bDlqN3NvUGs3em1palF2MkdFb21SaU9vN3RHNE1VUk14OVJ6SkpCUEhoOXdHN01jNllrQmF6WGpjZWRYLWRLNnF4YXNMUlhhODFmOEtLcXd5QUFBS0xJSXdRQ0lKUDVn?oc=5\nHáček: "
+  },
+  {
+   "title": "Here we go again: Another storm to bring more rain, wind to Mass.",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUG90ekNRMmVvU3R1aGtFSDlyS3dsUTIyUUdmSWFiQ2hGNzBUR3RCcUh3RTZ6aW5PV1o3eFRZYkFCZ2hQcm9tclF1bWJQMHlNTzJmYVhWdUpEc1YyTUk2LXRHOGtnSVB6LWR3eXBsOGtyeG9yMG9DbFk3STJ5TVBFaUp1NkxsUDcwV09pQnhRcTM4ZjdLZk83Z1NB?oc=5",
+   "outlets": "Yahoo",
+   "sources": 1,
+   "score": 47,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "here we go",
+   "pub": "2026-12-26T13:14:16+00:00",
+   "found": "2026-12-26T13:50:26.350469+00:00",
+   "age_found": 36,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Here we go again: Another storm to bring more rain, wind to Mass.\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxNUG90ekNRMmVvU3R1aGtFSDlyS3dsUTIyUUdmSWFiQ2hGNzBUR3RCcUh3RTZ6aW5PV1o3eFRZYkFCZ2hQcm9tclF1bWJQMHlNTzJmYVhWdUpEc1YyTUk2LXRHOGtnSVB6LWR3eXBsOGtyeG9yMG9DbFk3STJ5TVBFaUp1NkxsUDcwV09pQnhRcTM4ZjdLZk83Z1NB?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T13:40:27.849890+00:00",
+ "updated": "2026-12-26T13:50:26.350469+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 36,
-  "new": 6,
+  "items": 259,
+  "stories": 35,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
