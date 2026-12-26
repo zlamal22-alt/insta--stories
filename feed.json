@@ -3809,11 +3809,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Děsivý moment. Česká opora po krvavém zranění nedohrála\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127\nHáček: "
   }
  ],
- "updated": "2026-12-26T23:00:40.357041+00:00",
+ "updated": "2026-12-26T23:10:42.472405+00:00",
  "last_scan": {
-  "items": 235,
-  "stories": 33,
-  "new": 3,
+  "items": 232,
+  "stories": 31,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
