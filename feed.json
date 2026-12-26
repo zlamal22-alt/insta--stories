@@ -3471,14 +3471,30 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal Hold Talks Over Vasco da Gama Brazilian Defender Breno Sales\nZdroj: https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUGt2SV9MdHpvcldmN0k1Q0ltMFk5emtxakFKdl9OVEc1cTVOYUhpTVRtc3cwdVBGTXhHMHdaemlGX05JWWlSZGFYU082NHc4bGVZREZ4VkhTd0RiUGRMODlPQzFYbHAzaWw4a3ZoRnRQdUxOQlFsVUJYTXJnMTRfSnI3dC1MeTBLTVRvOU9BR1NqUnB4UU1DVjZSOWdjaEFqMGVaLXdoRnUtTjRfWG1vN3R1RVg1dUFkTDM3dk1pUVBEbkMxeC10UlRLVlVhVkh2QWR3?oc=5\nHáček: "
+  },
+  {
+   "title": "Krejčí chyběl Wolverhamptonu kvůli zranění",
+   "url": "https://www.sport.cz/clanek/fotbal-premier-league-krejci-chybel-wolverhamptonu-kvuli-zraneni-5602074",
+   "outlets": "Sport.cz, iDNES.cz",
+   "sources": 2,
+   "score": 77,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, zranění, český úhel: Krejčí",
+   "pub": "2026-12-26T20:31:52+01:00",
+   "found": "2026-12-26T19:40:26.750943+00:00",
+   "age_found": 9,
+   "pushed": true,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Krejčí chyběl Wolverhamptonu kvůli zranění\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-krejci-chybel-wolverhamptonu-kvuli-zraneni-5602074\nHáček: "
   }
  ],
- "updated": "2026-12-26T19:30:35.277791+00:00",
+ "updated": "2026-12-26T19:40:26.750943+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 55,
-  "new": 6,
-  "pushed": 0,
+  "items": 272,
+  "stories": 56,
+  "new": 15,
+  "pushed": 1,
   "failed": [],
   "gemini": true
  }
