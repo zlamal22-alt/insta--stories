@@ -3359,13 +3359,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd decide on selling Marcus Rashford to Bayern Munich in January transfer window\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXpCQWN1b3JreUl4NUs4V0Y5SWkwR2h0R3pmWjJyRFhaX1hIMjNoN09yQjFRQmU5eWh4clhaWkhNZXl0emxvS0puX3lSejJaY1hUQUQxR1U3Tm9LZlhSSE5Za3RWUjljWkxFLUFGSWlZNkg0T2dnNFdfVjdKNnJvbG16WUp5WHlNOVp4WG9WdlZVLWFuYm9CZ2lBd9IBoAFBVV95cUxNOVRRR3d5X1pvQUQ3TGwwTmV1bGIxSER3LWNJejdjWnNiZXRLVmdpTUwxUERWTXc5b0o4OC1kMnBJTHRtdWRNaVY0YmZLZjRWaFR3VGE5Z1U1Tm01SWp5azhLZTFKTUk2M3pGOVZ6Q09kVEh2MURvQmJyWGFyalZkdzVkd29xbEZsN3pZTEw2eWxQOFNFMUFFakpmbkZCekVp?oc=5\nHáček: "
+  },
+  {
+   "title": "Velká posila pro Plzeň? Viktoria si vyhlédla v Anglii útočníka, který hrál i v Itálii",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHd2ZzNKNHowT3VjS3d4V1lMUDRzc1JJQlhwbktqcDlXN2sxNURrUHJPb0ktYzVuMzV5SF8zYjljTk5wSDFaQ3g2dG9WWkpZRG4yVkR1NnlxVFJwVWEwZXo3cjlfaXBvRktpRFlpVlNQQXUzNE5QV1JYWXpGckFBTlptMl91RzVISE9TVWludTNEaXk1OXItX0U4c2V6Vml6a2ZjOUlwYkZaNGp3bG96TWdZVU50bXN5M0prNDFZSWNkLTA?oc=5",
+   "outlets": "Seznam",
+   "sources": 1,
+   "score": 57,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "oficiálně, český úhel: Plzeň",
+   "pub": "2026-12-26T17:47:14+00:00",
+   "found": "2026-12-26T18:30:32.774375+00:00",
+   "age_found": 43,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Velká posila pro Plzeň? Viktoria si vyhlédla v Anglii útočníka, který hrál i v Itálii\nZdroj: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHd2ZzNKNHowT3VjS3d4V1lMUDRzc1JJQlhwbktqcDlXN2sxNURrUHJPb0ktYzVuMzV5SF8zYjljTk5wSDFaQ3g2dG9WWkpZRG4yVkR1NnlxVFJwVWEwZXo3cjlfaXBvRktpRFlpVlNQQXUzNE5QV1JYWXpGckFBTlptMl91RzVISE9TVWludTNEaXk1OXItX0U4c2V6Vml6a2ZjOUlwYkZaNGp3bG96TWdZVU50bXN5M0prNDFZSWNkLTA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T18:20:36.571449+00:00",
+ "updated": "2026-12-26T18:30:32.774375+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 74,
-  "new": 4,
+  "items": 260,
+  "stories": 66,
+  "new": 12,
   "pushed": 0,
   "failed": [],
   "gemini": true
