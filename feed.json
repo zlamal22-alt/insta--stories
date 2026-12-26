@@ -2895,13 +2895,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dvacítka odhalila kapitána i asistenty. Céčko dostal loňský kat Kanady\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-odhalila-kapitana-i-asistenty-cecko-dostal-lonsky-kat-kanady-5601068\nHáček: "
+  },
+  {
+   "title": "Trent se po trestu za obcházení platového stropu v NBA upsal Portlandu",
+   "url": "https://www.sport.cz/clanek/basketbal-trent-se-po-trestu-za-obchazeni-platoveho-stropu-v-nba-upsal-portlandu-5601076",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Krejčí",
+   "pub": "2026-12-26T11:37:59+01:00",
+   "found": "2026-12-26T10:40:26.737102+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Trent se po trestu za obcházení platového stropu v NBA upsal Portlandu\nZdroj: https://www.sport.cz/clanek/basketbal-trent-se-po-trestu-za-obchazeni-platoveho-stropu-v-nba-upsal-portlandu-5601076\nHáček: "
   }
  ],
- "updated": "2026-12-26T10:30:33.218982+00:00",
+ "updated": "2026-12-26T10:40:26.737102+00:00",
  "last_scan": {
-  "items": 264,
-  "stories": 34,
-  "new": 4,
+  "items": 265,
+  "stories": 36,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
