@@ -2383,11 +2383,27 @@
    "age_found": 25,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: 0% chance Nico Paz leaves in January, future to be decided in summer\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZnY5Z3QwcTF1ZUFtbUVTd2ROSjl4RnVhajZPYUswQklXaThYWjdTa1MzUW5YdmRTSDZTQUsyQklDaGVpS3B5NFBTTmF2cjVsSXFXZXFjdw?oc=5\nHáček: "
+  },
+  {
+   "title": "Official: Huddersfield owner Kevin Nagle converts £20.6m loan into equity",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hU0lyWFVicWVqdnQ5TXdEN1RicktRdE5FeXJFS1F1RWJOODZRS0dVT0tSZklSMUZ0Q3YwS3JUdmxhR01SNDBkSy1ORnY4NXV4NGlCd05ydw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, velká částka",
+   "pub": "2026-12-26T02:37:00+00:00",
+   "found": "2026-12-26T03:00:39.141666+00:00",
+   "age_found": 24,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Huddersfield owner Kevin Nagle converts £20.6m loan into equity\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hU0lyWFVicWVqdnQ5TXdEN1RicktRdE5FeXJFS1F1RWJOODZRS0dVT0tSZklSMUZ0Q3YwS3JUdmxhR01SNDBkSy1ORnY4NXV4NGlCd05ydw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T02:50:27.060879+00:00",
+ "updated": "2026-12-26T03:00:39.141666+00:00",
  "last_scan": {
-  "items": 246,
+  "items": 245,
   "stories": 7,
   "new": 2,
   "pushed": 0,
