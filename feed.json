@@ -3231,13 +3231,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vinicius Junior's Summer Snub Could Give Arsenal A Second Chance As Transfer Calculus Shifts\nZdroj: https://news.google.com/rss/articles/CBMixgFBVV95cUxNbll5MTIzVmR6WU95ODBkLXdmTU16SXdpR09VYlo2ZEVYNkdXaDZsWVZDSWhlbkp4UlJjQkFfdTY0QU1fSmFIU2NGZFR3RkFDNXZZaTN3WlVOZXVfeWVyUTk3bGNiQ1h5ZHc1M0NWQUhSRG1fcGZMVmVKeGNaUm1SeFBUVnBKa3dmYy13eUI0YnBoVWZUd0EzVVJORnhkb05uMnhyS0hCSGZoZkV3cHNLbU1UeGhWUWxxb2k4aFVvdzlBdzFGSVE?oc=5\nHáček: "
+  },
+  {
+   "title": "ONLINE: Videomomenty ze zápasu Hradec Králové - Liberec",
+   "url": "https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-ze-zapasu-hradec-kralove-liberec-5601052",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Liberec",
+   "pub": "2026-12-26T14:00:00+01:00",
+   "found": "2026-12-26T13:10:25.231193+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Videomomenty ze zápasu Hradec Králové - Liberec\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-ze-zapasu-hradec-kralove-liberec-5601052\nHáček: "
   }
  ],
- "updated": "2026-12-26T13:00:53.477338+00:00",
+ "updated": "2026-12-26T13:10:25.231193+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 33,
-  "new": 6,
+  "items": 257,
+  "stories": 36,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
