@@ -3679,13 +3679,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Česko - Norsko 8:3. Junioři vstoupili do MS výhrou. Řádil čtyřbodový Čihař, Mrtka nedohrál\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483606/online-cesko-u20-norsko-u20-juniori-hraji-prvni-zapas-na-ms-s-novackem-elitni-skupiny.html\nHáček: "
+  },
+  {
+   "title": "Man Utd: Juventus centre-back ‘offered’ to United with price to seal deal revealed",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1lNUzhvRkFKMWZ5aXAtZFAwZFhwQ04zLUd6NzVJTFN0M21iRC1sWGt5dFFEdTk4WjQ5TTZYQmQ3czhpSlF6NGdHdHFNS0Qxa0J1UXU2ZDJ6emI1T3VlSFBNR2xmNE9qQjA5MEhrcVJMV2s3NEdXTjdTU2tGM210MkxnQ0hPWHdHQ1V4QnlPdC1fM1hPOGt1ZEtETW8tdDZvU01KRklxQ3NXZzJWOXoyb3hFanNDUXM?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Juventus",
+   "pub": "2026-12-26T21:27:57+00:00",
+   "found": "2026-12-26T21:30:37.757665+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd: Juventus centre-back ‘offered’ to United with price to seal deal revealed\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1lNUzhvRkFKMWZ5aXAtZFAwZFhwQ04zLUd6NzVJTFN0M21iRC1sWGt5dFFEdTk4WjQ5TTZYQmQ3czhpSlF6NGdHdHFNS0Qxa0J1UXU2ZDJ6emI1T3VlSFBNR2xmNE9qQjA5MEhrcVJMV2s3NEdXTjdTU2tGM210MkxnQ0hPWHdHQ1V4QnlPdC1fM1hPOGt1ZEtETW8tdDZvU01KRklxQ3NXZzJWOXoyb3hFanNDUXM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T21:20:36.388236+00:00",
+ "updated": "2026-12-26T21:30:37.757665+00:00",
  "last_scan": {
   "items": 260,
-  "stories": 60,
-  "new": 13,
+  "stories": 57,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
