@@ -3167,13 +3167,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino wants Man Utd players to ignore transfer rumours\nZdroj: https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "ONLINE: Litvínov - Sparta 0:2. Strach o Kašeho! Na Kousalův gól navázal Daníček",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-26T17:00:00+01:00",
+   "found": "2026-12-26T16:10:27.667971+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Litvínov - Sparta 0:2. Strach o Kašeho! Na Kousalův gól navázal Daníček\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T16:00:41.321170+00:00",
+ "updated": "2026-12-26T16:10:27.667971+00:00",
  "last_scan": {
-  "items": 248,
-  "stories": 36,
-  "new": 5,
+  "items": 244,
+  "stories": 32,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
