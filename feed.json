@@ -2447,13 +2447,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník, Karviná, Třinec? Ostrava řeší, jak využít talentovaného teenagera\nZdroj: https://isport.blesk.cz/clanek/fotbal-domaci-souteze-chance-narodni-liga/483604/banik-karvina-trinec-ostrava-resi-jak-vyuzit-talentovaneho-teenagera.html\nHáček: "
+  },
+  {
+   "title": "Arsenal eye January loan move for Real Madrid's Vinicius; Liverpool target Monaco's Camara: Report",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUnA0Z2VjenV5M25WVEdNclJ4aGoyeHBoX0hmb1N2QjFLVVU5eklfQnc0Q3dkRlNKalJqMGQxdUhVaGxJenBUb2VrZnlBYjMtUDZmRlAxbG5wVHc2Z1d3LVRRRE5wZXJ2UUkzTVVvekhEbEx6QV92UXFremFTRS14c1hCOE1Ia3lWeV94S3E2S3NwMzRvZjlrN0pyOS1rNzhLY1ZOYU5wRWlDTXFQVmxNXzNCMWxwcHpyYno5QUZhZDRGNzlZSHJENkRkNE51c182LWo0bXVBRlo5cm5JUGJzU0NxVEtvZWZEeDJnci1zR2JEVTRoMmIzMjdnQ2gwaURaS1duZlJGajVDZVhQ?oc=5",
+   "outlets": "Dailyhunt",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Liverpool",
+   "pub": "2026-12-26T04:55:21+00:00",
+   "found": "2026-12-26T05:00:38.693279+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal eye January loan move for Real Madrid's Vinicius; Liverpool target Monaco's Camara: Report\nZdroj: https://news.google.com/rss/articles/CBMijAJBVV95cUxOUnA0Z2VjenV5M25WVEdNclJ4aGoyeHBoX0hmb1N2QjFLVVU5eklfQnc0Q3dkRlNKalJqMGQxdUhVaGxJenBUb2VrZnlBYjMtUDZmRlAxbG5wVHc2Z1d3LVRRRE5wZXJ2UUkzTVVvekhEbEx6QV92UXFremFTRS14c1hCOE1Ia3lWeV94S3E2S3NwMzRvZjlrN0pyOS1rNzhLY1ZOYU5wRWlDTXFQVmxNXzNCMWxwcHpyYno5QUZhZDRGNzlZSHJENkRkNE51c182LWo0bXVBRlo5cm5JUGJzU0NxVEtvZWZEeDJnci1zR2JEVTRoMmIzMjdnQ2gwaURaS1duZlJGajVDZVhQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T04:50:35.200951+00:00",
+ "updated": "2026-12-26T05:00:38.693279+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 16,
-  "new": 2,
+  "items": 259,
+  "stories": 20,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
