@@ -3215,13 +3215,29 @@
    "age_found": 36,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rolfes o Bonifacovi: v Leverkusenu jen 12 minut v Bundeslize, v cestě stojí Kofane a Schick\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IeUptcVZrbm8zZUJtd3VrM0hzNHdZVXd3X2F2VG9jelBMS2F2WXR6OFlmWWdoZjZRckFLMUttN2Ntc3JlbkZQblVkODdQczA?oc=5\nHáček: "
+  },
+  {
+   "title": "Vinicius Junior's Summer Snub Could Give Arsenal A Second Chance As Transfer Calculus Shifts",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbll5MTIzVmR6WU95ODBkLXdmTU16SXdpR09VYlo2ZEVYNkdXaDZsWVZDSWhlbkp4UlJjQkFfdTY0QU1fSmFIU2NGZFR3RkFDNXZZaTN3WlVOZXVfeWVyUTk3bGNiQ1h5ZHc1M0NWQUhSRG1fcGZMVmVKeGNaUm1SeFBUVnBKa3dmYy13eUI0YnBoVWZUd0EzVVJORnhkb05uMnhyS0hCSGZoZkV3cHNLbU1UeGhWUWxxb2k4aFVvdzlBdzFGSVE?oc=5",
+   "outlets": "Gooner Daily",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Arsenal, Vinicius",
+   "pub": "2026-12-26T12:54:00+00:00",
+   "found": "2026-12-26T13:00:53.477338+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vinicius Junior's Summer Snub Could Give Arsenal A Second Chance As Transfer Calculus Shifts\nZdroj: https://news.google.com/rss/articles/CBMixgFBVV95cUxNbll5MTIzVmR6WU95ODBkLXdmTU16SXdpR09VYlo2ZEVYNkdXaDZsWVZDSWhlbkp4UlJjQkFfdTY0QU1fSmFIU2NGZFR3RkFDNXZZaTN3WlVOZXVfeWVyUTk3bGNiQ1h5ZHc1M0NWQUhSRG1fcGZMVmVKeGNaUm1SeFBUVnBKa3dmYy13eUI0YnBoVWZUd0EzVVJORnhkb05uMnhyS0hCSGZoZkV3cHNLbU1UeGhWUWxxb2k4aFVvdzlBdzFGSVE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T12:50:27.998374+00:00",
+ "updated": "2026-12-26T13:00:53.477338+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 30,
-  "new": 2,
+  "items": 259,
+  "stories": 33,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
