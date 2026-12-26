@@ -3039,13 +3039,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Calvin Bassey’s 3 options after Inter Milan transfer blow\nZdroj: https://news.google.com/rss/articles/CBMidkFVX3lxTE5LbDA0OFQ5QndMeG1GYzV3aVYxUmhnSGZMYmhrd2ZWT1JWLWtvd0Fxc3F1YVVOaF91SllKaVBIVE9UZnZDMWlITndQWXhYeVRKbWdkbkZLNjV0cFpIWGo1LUpHRTRYYVNMLUticU5pT0FFTjh6VGc?oc=5\nHáček: "
+  },
+  {
+   "title": "Fotbalové přestupy ONLINE: Zůstane Vojta ve Spartě? Velký zájem má mít jiný český klub",
+   "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: český",
+   "pub": "2026-12-26T12:40:00+01:00",
+   "found": "2026-12-26T12:00:39.748356+00:00",
+   "age_found": 21,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Zůstane Vojta ve Spartě? Velký zájem má mít jiný český klub\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
   }
  ],
- "updated": "2026-12-26T11:50:29.984352+00:00",
+ "updated": "2026-12-26T12:00:39.748356+00:00",
  "last_scan": {
   "items": 265,
   "stories": 33,
-  "new": 2,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
