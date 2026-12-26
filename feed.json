@@ -3217,11 +3217,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rolfes o Bonifacovi: v Leverkusenu jen 12 minut v Bundeslize, v cestě stojí Kofane a Schick\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IeUptcVZrbm8zZUJtd3VrM0hzNHdZVXd3X2F2VG9jelBMS2F2WXR6OFlmWWdoZjZRckFLMUttN2Ntc3JlbkZQblVkODdQczA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T12:40:31.295147+00:00",
+ "updated": "2026-12-26T12:50:27.998374+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 33,
-  "new": 7,
+  "items": 261,
+  "stories": 30,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
