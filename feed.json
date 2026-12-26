@@ -3791,13 +3791,29 @@
    "age_found": 14,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Held captive in London: Arsenal tighten grip on Barcelona target and complicate his exit\nZdroj: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ3VxLVdjLU1zSjR2VkJ4OVM2SDJiSkdvNG9OcXlHSXpPNkZfVHB5bFJsUVhDR2lBdUdoZWYwQ2I5LTRJX3VjMHNOZXJ2UXBNQXlKdEl6R2hQbmVxUDlMcTA2T0VDRHM5VmNScnVuSlZHZFl1RTNUeUxpbTQ1RFdDRDJKVFhsajJQZHByTjd3SVFxd0FIVVEyeUo5U3NpaE5zY2tKcGVGaWtpN0FjYXVpaEtMUHVkdTdNWk9PSEJLZS1CSkVwZVpraUFtaWd1WDhZSGlGdEt3?oc=5\nHáček: "
+  },
+  {
+   "title": "Děsivý moment. Česká opora po krvavém zranění nedohrála",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 69,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, zranění, český úhel: česká",
+   "pub": "2026-12-26T23:52:46+01:00",
+   "found": "2026-12-26T23:00:40.357041+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Děsivý moment. Česká opora po krvavém zranění nedohrála\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-desivy-moment-ceska-opora-po-krvavem-zraneni-nedohrala-5602127\nHáček: "
   }
  ],
- "updated": "2026-12-26T22:50:26.780983+00:00",
+ "updated": "2026-12-26T23:00:40.357041+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 41,
-  "new": 7,
+  "items": 235,
+  "stories": 33,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
