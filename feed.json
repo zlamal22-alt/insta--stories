@@ -2385,11 +2385,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: 0% chance Nico Paz leaves in January, future to be decided in summer\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZnY5Z3QwcTF1ZUFtbUVTd2ROSjl4RnVhajZPYUswQklXaThYWjdTa1MzUW5YdmRTSDZTQUsyQklDaGVpS3B5NFBTTmF2cjVsSXFXZXFjdw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T01:10:26.553830+00:00",
+ "updated": "2026-12-26T01:20:32.431438+00:00",
  "last_scan": {
   "items": 244,
-  "stories": 8,
-  "new": 0,
+  "stories": 9,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
