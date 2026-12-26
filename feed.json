@@ -2623,15 +2623,33 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Juventus enquire about Manchester United winger Patrick Dorgu\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFlyM2RYRzIzM1g1bXExU0Y2NTlqUzhiYWJFVk00WHdESlUzUEJoMG11WU1iLUNTeDB4dWpFQS0tdE96VVdZQ0Z3Z2FJYUFvY2ZvZDlQTlNIRUdmUlFMbDZFRDBXbnB2UmxzUThUaTVsOGVoYXc1N3NyLXZJMGRMdmZ0SUxPUVYtbU1nS3JSTVprMDVDZUI2MTZZbnc1QmIx?oc=5\nHáček: "
+  },
+  {
+   "title": "Baník řeší budoucnost Jakuba Piry. Kde bude hrát nejvíc?",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa29iNFpaanZSTmhkWUYzaFlIZ2ZNOWdzWm5wMEpaX3F5ZTV6SVhkYWhSaWtua3VtOWRKbDk5b0MyUU02TWlBM25BcUZrX2NiMl8wdEUyMGp3aWtvb2RWazdlQS1UV0tjNjQ5QW1ZclFLOFVncjYyYkdtRVFQNlhXTDJ5NFA3eE1hamZJMVdR?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Baník",
+   "pub": "2026-12-26T07:38:00+00:00",
+   "found": "2026-12-26T08:00:43.030109+00:00",
+   "age_found": 23,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník řeší budoucnost Jakuba Piry. Kde bude hrát nejvíc?\nZdroj: https://news.google.com/rss/articles/CBMijgFBVV95cUxOa29iNFpaanZSTmhkWUYzaFlIZ2ZNOWdzWm5wMEpaX3F5ZTV6SVhkYWhSaWtua3VtOWRKbDk5b0MyUU02TWlBM25BcUZrX2NiMl8wdEUyMGp3aWtvb2RWazdlQS1UV0tjNjQ5QW1ZclFLOFVncjYyYkdtRVFQNlhXTDJ5NFA3eE1hamZJMVdR?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-26T07:50:27.490723+00:00",
+ "updated": "2026-12-26T08:00:43.030109+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 39,
+  "items": 269,
+  "stories": 32,
   "new": 6,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"here we go\" football (HTTPError)"
+  ],
   "gemini": true
  }
 }
