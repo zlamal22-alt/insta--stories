@@ -3167,13 +3167,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Roberto Fernandez sees himself at Espanyol this Christmas despite Manchester United interest\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUVQTFZOZDhGVS1mR2RSdXUyV2JPX0lfdU9DemNyN0dsZmpzWEtLbmNZVUtTSVlxZ1Fmc1FhaHFrNllkeFM4UW9JR2ZpQ1hGam1hcWdfZUc4ejRTVDBtaW9ZTzJEQzd4dDZYQzVHRVlUeE9BZWZ4N25ZVU5yR1NlQUZwdXRIbXZSSm9GZUZWb3NHekc5ZmFRc2VvRUxrdXBkTUVGc2ZjcFlhWUdUbWxWZURzYw?oc=5\nHáček: "
+  },
+  {
+   "title": "Osmnáctiletá česká naděje zazářila. Mezi elitou v Belgii zajela životní výsledek",
+   "url": "https://www.sport.cz/clanek/cyklistika-osmnactileta-ceska-nadeje-zazarila-mezi-elitou-v-belgii-zajela-zivotni-vysledek-5601084",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: česká",
+   "pub": "2026-12-26T15:13:18+01:00",
+   "found": "2026-12-26T14:20:26.700609+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Osmnáctiletá česká naděje zazářila. Mezi elitou v Belgii zajela životní výsledek\nZdroj: https://www.sport.cz/clanek/cyklistika-osmnactileta-ceska-nadeje-zazarila-mezi-elitou-v-belgii-zajela-zivotni-vysledek-5601084\nHáček: "
   }
  ],
- "updated": "2026-12-26T14:10:27.073299+00:00",
+ "updated": "2026-12-26T14:20:26.700609+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 45,
-  "new": 8,
+  "items": 256,
+  "stories": 44,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
