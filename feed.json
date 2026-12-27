@@ -3823,13 +3823,29 @@
    "age_found": 42,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Piotr Zieliński signs for Inter Milan\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWFFYlg3cEtSdWh6ZUJNU0t1cjdweXlqcWRwd2lBZGFMRkZDMkR4WFRadXBSd2NQMWx0ODVyTHhpdlpDQ0h1UF95MnNDekNRbTJGdzY0V0psRDhKODdGd1R6WmozWjE2TTRyN0JIZ1QyaHF6LUx2cXFfc3RDNkM3bGhRNy05Z2hqYVRwRGlRcjVxSDFvU0lXNTNja2Q4WnV3?oc=5\nHáček: "
+  },
+  {
+   "title": "Oregon Running Back Dierre Hill Jr. Drops Insight Into Injury Recovery",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2hNSThoOEtISktqZVFxelRhYnNibHhoUkdiRjlpNElTdnJXZGJxdktzT1loUjVoOEl0Vl9vVlVzSzNBNzJ0T3Q4Vzg4VlVjeHEyZEJLZlBpTGo5aHVIYktnVW9rZTZfdWhveWRIS3ptbTVBYzMwZGx5Vk5zWGlzcmZWQ3JxekhIVTBWYUh5ZDRfOWFSUFRzOElRbi03d0Ntei1zWmlCZ2ZXNGc?oc=5",
+   "outlets": "Sports Illustrated",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury",
+   "pub": "2026-12-27T02:15:36+00:00",
+   "found": "2026-12-27T02:20:23.948719+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Oregon Running Back Dierre Hill Jr. Drops Insight Into Injury Recovery\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2hNSThoOEtISktqZVFxelRhYnNibHhoUkdiRjlpNElTdnJXZGJxdktzT1loUjVoOEl0Vl9vVlVzSzNBNzJ0T3Q4Vzg4VlVjeHEyZEJLZlBpTGo5aHVIYktnVW9rZTZfdWhveWRIS3ptbTVBYzMwZGx5Vk5zWGlzcmZWQ3JxekhIVTBWYUh5ZDRfOWFSUFRzOElRbi03d0Ntei1zWmlCZ2ZXNGc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T02:10:25.852984+00:00",
+ "updated": "2026-12-27T02:20:23.948719+00:00",
  "last_scan": {
-  "items": 241,
-  "stories": 21,
-  "new": 5,
+  "items": 239,
+  "stories": 20,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
