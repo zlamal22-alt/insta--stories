@@ -4639,15 +4639,33 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Leeds can officially replace Gruev with move to sign £12m star\nZdroj: https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhWMVdJaG9oM1FMTExtbGR6ZklIdnM2UFhlZ0d2b2FET28tdGFDRnJLcjYzeXBESUlmaHVOUXZ4TElPZ2xGZ1VGTzZXWHlCUmw0eVE0bUtvNXpMeENCR3RMS1RJdUc3dGxCQndDNmJnZS02TGNRdzRfcDF3SzlFYVNkVGRWQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "V lize basketbalistů prohrály vedoucí Pardubice i druhá Slavia",
+   "url": "https://www.sport.cz/clanek/basketbal-v-lize-basketbalistu-prohraly-vedouci-pardubice-i-druha-slavia-5602177",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-27T18:26:53+01:00",
+   "found": "2026-12-27T17:30:53.088020+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: V lize basketbalistů prohrály vedoucí Pardubice i druhá Slavia\nZdroj: https://www.sport.cz/clanek/basketbal-v-lize-basketbalistu-prohraly-vedouci-pardubice-i-druha-slavia-5602177\nHáček: "
   }
  ],
- "updated": "2026-12-27T17:20:25.457795+00:00",
+ "updated": "2026-12-27T17:30:53.088020+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 47,
-  "new": 9,
+  "items": 273,
+  "stories": 43,
+  "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
+  ],
   "gemini": true
  }
 }
