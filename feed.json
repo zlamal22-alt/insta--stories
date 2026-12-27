@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Co čeká fotbalisty Viktorie Plzeň v úvodu roku? Koho vyzvou v generálce?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTNteWNJVlR6dm5KbjljaWJabmhvQ2xUdmJJakF5SG5zbDd6cGxfd0hqV3ZuM0ZiYVhXbE5NalVqZzNkVzdqOFJXMThYYnN1YnBLQWEzZXcyNjQ0aUItNWFZdk9ac1ZnUUM0eG11UVBzR3MwNUhVOXhJeVpqQkNmaXA2VFNxc1k0T09tczJxeGVFcU1HVEVIYUVHcHROdUc1anAtTFV1ZmQ?oc=5",
-   "outlets": "Plzeňský deník",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Plzeň",
-   "pub": "2026-12-25T20:40:14+00:00",
-   "found": "2026-12-25T20:50:40.164234+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Co čeká fotbalisty Viktorie Plzeň v úvodu roku? Koho vyzvou v generálce?\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQTNteWNJVlR6dm5KbjljaWJabmhvQ2xUdmJJakF5SG5zbDd6cGxfd0hqV3ZuM0ZiYVhXbE5NalVqZzNkVzdqOFJXMThYYnN1YnBLQWEzZXcyNjQ0aUItNWFZdk9ac1ZnUUM0eG11UVBzR3MwNUhVOXhJeVpqQkNmaXA2VFNxc1k0T09tczJxeGVFcU1HVEVIYUVHcHROdUc1anAtTFV1ZmQ?oc=5\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano confirms Liverpool now in talks to sign phenomenal player",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa3NXOXZpWE01V000VlBvTENEdldENVZ6OC1BUTctS1ZOTzEtVjZfQWZsVEpJZ3R0ZVFfRzR5R3BxS3RsVHVJeDBzdDdHYjVlaFIxVENVanVGam9veGpQU1hMTVdndnRIX28zN2VEeDkwVExERVVoQUdfcjhtYmc5czE5SXdmdGFnVkdhVTR0ZVhockdWWVdqYkpyb1p6VHVUeDRVMlF5dTRqVUxKSWhqbnctMXhFYzNwTjI3aGJTdm0?oc=5",
    "outlets": "Anfield Watch",
@@ -4799,13 +4783,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nottingham Forest Set to Table £20m Bid to Sign English Star for Glasner\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxObE1kT3ZfcTNUOWJ3TTZXM2dMcWVnNUZnaGxtVmM3SUh4cko0X2RlMGZIZnI4bjZOY2FvUXFsSkNDQzhKWVR4Rk9MTW9fZmtDeTMtTXRPN0ROcklham1HTHhZMEZIUjVMNjhSemUxMnBFZWNPY3kyckIzUms0aTIyUUZOT0c3Y0c0MFZ4THlyQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Fotbalové přestupy ONLINE: Liberec má první zimní posilu, Sigma řeší slovenského obránce",
+   "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
+   "outlets": "Sport.cz, iSport",
+   "sources": 2,
+   "score": 55,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Liberec",
+   "pub": "2026-12-27T20:54:00+01:00",
+   "found": "2026-12-27T20:00:37.826628+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Liberec má první zimní posilu, Sigma řeší slovenského obránce\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T19:50:26.558318+00:00",
+ "updated": "2026-12-27T20:00:37.826628+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 35,
-  "new": 4,
+  "items": 250,
+  "stories": 27,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
