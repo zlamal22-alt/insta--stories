@@ -4623,13 +4623,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester City reach verbal agreement to sign Girona teenager\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmtRUGRRVWRVOTVSRmJsSGRNNllhWU1HcmJhSmF3TUFYWVprWFR2Q19tZEIxU0RNam5BWkk0NFgyZEhXSEtZc1VzSUhmOHk3TDN1Q2JGM1FQckwxcEpIXzFxcVhPSl9YbGNJU1FYMFFtb1U1cW84OUI5SFpsZTJsVmU0TmFWOEh5SXBJM2E0TDJaLVlGSEJPVWhsMNIBoAFBVV95cUxNUnRqVDF6Z2Q5dWl1c2xSeVpyR0U1VmtCTE9FNlVjUGRZUnlYU3d3cTFhR1RMRkhwOHZRTW16ekQ3NGQzemlPUWJLblNHV09LSFBfaWtuTUs1WmRpNllIcHhNYm0tcG5fQXQ3bGZDN2ZhNXY3VFpXWFBtcXQ2WmFaMV82N0UxTjdHc1lCN2FBSERkTnVkU3lNVG93OWhTUUh3?oc=5\nHáček: "
+  },
+  {
+   "title": "Leeds can officially replace Gruev with move to sign £12m star",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhWMVdJaG9oM1FMTExtbGR6ZklIdnM2UFhlZ0d2b2FET28tdGFDRnJLcjYzeXBESUlmaHVOUXZ4TElPZ2xGZ1VGTzZXWHlCUmw0eVE0bUtvNXpMeENCR3RMS1RJdUc3dGxCQndDNmJnZS02TGNRdzRfcDF3SzlFYVNkVGRWQQ?oc=5",
+   "outlets": "Football FanCast",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně, velká částka",
+   "pub": "2026-12-27T17:15:12+00:00",
+   "found": "2026-12-27T17:20:25.457795+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Leeds can officially replace Gruev with move to sign £12m star\nZdroj: https://news.google.com/rss/articles/CBMihgFBVV95cUxQMHhWMVdJaG9oM1FMTExtbGR6ZklIdnM2UFhlZ0d2b2FET28tdGFDRnJLcjYzeXBESUlmaHVOUXZ4TElPZ2xGZ1VGTzZXWHlCUmw0eVE0bUtvNXpMeENCR3RMS1RJdUc3dGxCQndDNmJnZS02TGNRdzRfcDF3SzlFYVNkVGRWQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T17:10:26.905408+00:00",
+ "updated": "2026-12-27T17:20:25.457795+00:00",
  "last_scan": {
-  "items": 281,
-  "stories": 48,
-  "new": 8,
+  "items": 279,
+  "stories": 47,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
