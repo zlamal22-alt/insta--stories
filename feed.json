@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Krajčo by měl radost. Teď chce Baník víc než jen porazit Spartu",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDVGLUZXWUFuQUpiRjRDT1ZkR2J5MkdGNUpSR2U5em5nUkY0VldCZmxtcUxmQ09CSVhwWDEtT09GOEJBazVCclNCSTg2eDdLZVdrMTdKM3ltT1kzNUV6bENuSU91YjNObXFVbHdzclk1MGpwVlRGVHZ4TUQ3OEd5WldiLU1Fd2xuU09WRnVXUG8tWDNubXNnZHpOLUMtbG9RdV9hU0lYb0xraUk?oc=5",
-   "outlets": "Médium.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Baník",
-   "pub": "2026-12-26T06:51:47+00:00",
-   "found": "2026-12-26T07:00:42.673144+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Krajčo by měl radost. Teď chce Baník víc než jen porazit Spartu\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDVGLUZXWUFuQUpiRjRDT1ZkR2J5MkdGNUpSR2U5em5nUkY0VldCZmxtcUxmQ09CSVhwWDEtT09GOEJBazVCclNCSTg2eDdLZVdrMTdKM3ltT1kzNUV6bENuSU91YjNObXFVbHdzclk1MGpwVlRGVHZ4TUQ3OEd5WldiLU1Fd2xuU09WRnVXUG8tWDNubXNnZHpOLUMtbG9RdV9hU0lYb0xraUk?oc=5\nHáček: "
-  },
-  {
    "title": "Sestřelil Nora, za brutální zákrok přišla dlouhá stopka. Slovenský mladík už zná trest",
    "url": "https://www.sport.cz/clanek/hokej-u20-ms-sestrelil-nora-za-brutalni-zakrok-prisla-dlouha-stopka-slovensky-mladik-uz-zna-trest-5601072",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejtěžší zápas, jaký mohl chytat. Oršulák si v bráně zpíval, ale přišel o nulu\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483658/nejtezsi-zapas-jaky-mohl-chytat-orsulak-si-v-brane-zpival-ale-prisel-o-nulu.html\nHáček: "
+  },
+  {
+   "title": "How Rashford gave Man Utd something different in number nine role",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2026-12-27T23:21:05+00:00",
+   "found": "2026-12-27T23:30:32.403493+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How Rashford gave Man Utd something different in number nine role\nZdroj: https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-27T23:20:26.454540+00:00",
+ "updated": "2026-12-27T23:30:32.403493+00:00",
  "last_scan": {
-  "items": 246,
+  "items": 244,
   "stories": 23,
-  "new": 0,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
