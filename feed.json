@@ -4641,13 +4641,15 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Pursue Rashford as Man Utd Demand Buying Commitment\nZdroj: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tU2ZhYWwwZkJJZDctQ3RqSk83MXlWWEhFV2RtSUxjcHNWdWs4WU9YSWVuSXp1UnpObTFVVUc5N1BxdTRMaVRxWnJmcUNBa0pXSENlMUVkWDFEVVBmbnBvQVVTOW8?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T16:50:26.804450+00:00",
+ "updated": "2026-12-27T17:00:42.854931+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 54,
-  "new": 12,
+  "items": 278,
+  "stories": 48,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"David Ornstein\" (HTTPError)"
+  ],
   "gemini": true
  }
 }
