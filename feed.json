@@ -4801,13 +4801,15 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd Close To Agreeing Deal For Bellingham Regen To Be First Pochettino Signing\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXpUWEpPeHhXNnllTHYwNDQxX3JsR29jUERPNjRlSTBjeFFyQzVWLVBvOUh4cS1sa3FLMklGc3loS1VpWnNqRVViakxaUldrbER6RHVOX3E1UXRVNFNqTlhiYjA0czJhMG1HcWlTNTNvSlZaOUxGeVQ1WGZES0lyTnFQeDl0b0Q5SDlwc3FSZDlKU3Zx?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T20:30:34.219240+00:00",
+ "updated": "2026-12-27T20:40:39.690646+00:00",
  "last_scan": {
-  "items": 261,
-  "stories": 35,
-  "new": 6,
+  "items": 252,
+  "stories": 33,
+  "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: fotbalová reprezentace (HTTPError)"
+  ],
   "gemini": true
  }
 }
