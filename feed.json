@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nuda v brance. Český gólman si zpíval a bavil se s fanoušky: Nejtěžší možný zápas\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-nuda-v-brance-cesky-golman-si-zpival-a-bavil-se-s-fanousky-nejtezsi-mozny-zapas-5602325\nHáček: "
   }
  ],
- "updated": "2026-12-27T22:30:33.785169+00:00",
+ "updated": "2026-12-27T22:40:40.178123+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 35,
-  "new": 6,
+  "items": 253,
+  "stories": 32,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
