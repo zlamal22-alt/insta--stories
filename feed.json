@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Noussair Mazraoui reportedly offered to Galatasaray, with Fenerbahce and Milan also watching",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1R3STF2ZDdWSDczNTNtX2lweTF2Wk1ZdHVfWExlVy1JZ0FHS19jYXBfUmw0dmxUQ3JyUUNnb0h3SWF3MS1DSkJjOWNsTlYzTTFSZUlvVm96S1lhWnQ0UW8tTEJjYjFDZTc0d3pZbkltLS0tVXhsMjlBbUJtNVZBY29kV0ZaOXdEOGhqSDMwNEZsWXhyYk53V3dOSjNoeGQ2bGk4SjlRRkdTdUxoRE1hcDYxbw?oc=5",
-   "outlets": "Read Man Utd",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Milan",
-   "pub": "2026-12-25T12:00:00+00:00",
-   "found": "2026-12-25T12:10:28.755916+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Noussair Mazraoui reportedly offered to Galatasaray, with Fenerbahce and Milan also watching\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1R3STF2ZDdWSDczNTNtX2lweTF2Wk1ZdHVfWExlVy1JZ0FHS19jYXBfUmw0dmxUQ3JyUUNnb0h3SWF3MS1DSkJjOWNsTlYzTTFSZUlvVm96S1lhWnQ0UW8tTEJjYjFDZTc0d3pZbkltLS0tVXhsMjlBbUJtNVZBY29kV0ZaOXdEOGhqSDMwNEZsWXhyYk53V3dOSjNoeGQ2bGk4SjlRRkdTdUxoRE1hcDYxbw?oc=5\nHáček: "
-  },
-  {
    "title": "Julián Álvarez closes 2026 with 13 goals and 11 assists as foot injury rules him out at Celta",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42UG5tTzgtWENtRkF6VFRPRGxDd0tBaVhST1Atc2NvaVNNX2dHT0Nmc2d5NDlEaGotY2hGSWdiV3ZPMVA2NmstNnF5YmZXSXc?oc=5",
    "outlets": "懂球帝",
@@ -4127,13 +4111,61 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Inter president Marotta reveals Barcelona's summer approach for 'great captain' Martinez\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNVlR6czFpYjVSQzRkbFNYYWtXc0RHTUVfM2dWeEVwMkJZbjFnYmo2UV9hNnJ0MVEwSTVncHZaWlN1RjdjUWhmaTM3RXo2LWUyQkxwTFhLOHZJbW5KQXhsUWstaHVObzVza05URy13YmgtUldrYXNfSVZ4YzB2YXN2MzBWRUloVFpEQUM1ZTA3bVVYUjhELXBGWW9HQmFPdw?oc=5\nHáček: "
+  },
+  {
+   "title": "Plzeň zužuje kádr: Souaré míří do Brna, ale přestup má ještě háček. Co Vorlický?",
+   "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483640/plzen-zuzuje-kadr-souare-miri-do-brna-ale-prestup-ma-jeste-hacek-co-vorlicky.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 59,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-27T12:58:00+01:00",
+   "found": "2026-12-27T12:10:26.593184+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň zužuje kádr: Souaré míří do Brna, ale přestup má ještě háček. Co Vorlický?\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483640/plzen-zuzuje-kadr-souare-miri-do-brna-ale-prestup-ma-jeste-hacek-co-vorlicky.html\nHáček: "
+  },
+  {
+   "title": "Český brankář Mrázek má po konci v zámoří nové angažmá",
+   "url": "https://www.sport.cz/clanek/hokej-cesky-brankar-mrazek-ma-po-konci-v-zamori-nove-angazma-5602152",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-27T13:08:12+01:00",
+   "found": "2026-12-27T12:10:26.593184+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český brankář Mrázek má po konci v zámoří nové angažmá\nZdroj: https://www.sport.cz/clanek/hokej-cesky-brankar-mrazek-ma-po-konci-v-zamori-nove-angazma-5602152\nHáček: "
+  },
+  {
+   "title": "“A scenario I don’t contemplate” – Moretto rules out Gimenez’s Milan return",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zQk1lbzZSekNwbXV2NDF4bVJBZEJrSXZqYU9wR1NEQWNsTVFaaWYzZmNISk02SWwtTkVRM2QzdW0tZFhhWEhZdEhPWkk1WWx0YWM2ZVJiNFEyUjUtdzN0UTdwM3JyUWk2aTgwWEUzNNIBdEFVX3lxTE15dm9BWkxlQi1IWVNrNWk2VzMwU3YwRHliVi1MbUlzVG9VQmxTVDNPWDQ4NGdFVWFhZzhweFY1VFEtSnR6Y0JPWUwxVThfTkZMWXBwUlZTTVpyUk9MYTcyRmE1US1LYV96cEdycFNqMmQzS1B1?oc=5",
+   "outlets": "SempreMilan",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Milan, Moretto",
+   "pub": "2026-12-27T12:03:04+00:00",
+   "found": "2026-12-27T12:10:26.593184+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: “A scenario I don’t contemplate” – Moretto rules out Gimenez’s Milan return\nZdroj: https://news.google.com/rss/articles/CBMib0FVX3lxTE0zQk1lbzZSekNwbXV2NDF4bVJBZEJrSXZqYU9wR1NEQWNsTVFaaWYzZmNISk02SWwtTkVRM2QzdW0tZFhhWEhZdEhPWkk1WWx0YWM2ZVJiNFEyUjUtdzN0UTdwM3JyUWk2aTgwWEUzNNIBdEFVX3lxTE15dm9BWkxlQi1IWVNrNWk2VzMwU3YwRHliVi1MbUlzVG9VQmxTVDNPWDQ4NGdFVWFhZzhweFY1VFEtSnR6Y0JPWUwxVThfTkZMWXBwUlZTTVpyUk9MYTcyRmE1US1LYV96cEdycFNqMmQzS1B1?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T12:00:41.010949+00:00",
+ "updated": "2026-12-27T12:10:26.593184+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 34,
-  "new": 6,
+  "items": 263,
+  "stories": 40,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
