@@ -4575,17 +4575,63 @@
    "age_found": 28,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fulham Rule Out January Exit for Calvin Bassey\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUlpQl9OZUlnY1dSWllJN2FEaGJxRkFKajRab3c3cGZfYng5djVUY1hPYTEtQ1lya2I1X0VQczZ5S1BJMFNDTF9XTDVjWFJzLTBRaHoxLTBSVUdnZVJrRnR4TmRPZzR4Nkhxb1hPR1dKbXVBclgxX0hRZmtRN3JHb2RtaGF5TEpvcjFxeDI0RQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Útočník Pedro při návratu do sestavy Chelsea nasázel nováčkovi hattrick",
+   "url": "https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, zranění, Chelsea",
+   "pub": "2026-12-27T17:08:31+01:00",
+   "found": "2026-12-27T16:10:26.138325+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Útočník Pedro při návratu do sestavy Chelsea nasázel nováčkovi hattrick\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172\nHáček: "
+  },
+  {
+   "title": "LIVE: Al Nassr FC vs Al-Wasl SC — Confirmed Lineups, Live Score, Standings & Stats",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LQXJadlRDbHR5clUwYk1OZmc1bG9rbEZIcnNWSVk5LTl1d2xTOGZPMkdxMjdYU2E2Qk5LekpuaG5tVHpjNHhYek9lOWhjSFNwWWFHNEVmZGRJR0E2Ykk5VW54cHAxT3hnZEhuaEY0UXJtZlViSWpCVm9B?oc=5",
+   "outlets": "AllFootball",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2026-12-27T16:09:23+00:00",
+   "found": "2026-12-27T16:10:26.138325+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: LIVE: Al Nassr FC vs Al-Wasl SC — Confirmed Lineups, Live Score, Standings & Stats\nZdroj: https://news.google.com/rss/articles/CBMiekFVX3lxTE5LQXJadlRDbHR5clUwYk1OZmc1bG9rbEZIcnNWSVk5LTl1d2xTOGZPMkdxMjdYU2E2Qk5LekpuaG5tVHpjNHhYek9lOWhjSFNwWWFHNEVmZGRJR0E2Ykk5VW54cHAxT3hnZEhuaEY0UXJtZlViSWpCVm9B?oc=5\nHáček: "
+  },
+  {
+   "title": "Přestupy v extralize ONLINE: Olomouc získala finského juniorského vicemistra světa",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/301460/prestupy-v-extralize-online-kladno-reaguje-na-marodku-zkousi-kanadskeho-utocnika.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Olomouc",
+   "pub": "2026-12-27T16:45:00+01:00",
+   "found": "2026-12-27T16:10:26.138325+00:00",
+   "age_found": 25,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Přestupy v extralize ONLINE: Olomouc získala finského juniorského vicemistra světa\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/301460/prestupy-v-extralize-online-kladno-reaguje-na-marodku-zkousi-kanadskeho-utocnika.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T16:00:42.017634+00:00",
+ "updated": "2026-12-27T16:10:26.138325+00:00",
  "last_scan": {
-  "items": 263,
-  "stories": 44,
-  "new": 5,
+  "items": 267,
+  "stories": 50,
+  "new": 9,
   "pushed": 0,
-  "failed": [
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
