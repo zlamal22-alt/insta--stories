@@ -4801,24 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejtěžší zápas, jaký mohl chytat. Oršulák si v bráně zpíval, ale přišel o nulu\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483658/nejtezsi-zapas-jaky-mohl-chytat-orsulak-si-v-brane-zpival-ale-prisel-o-nulu.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T23:11:01.901521+00:00",
+ "updated": "2026-12-27T23:20:26.454540+00:00",
  "last_scan": {
-  "items": 230,
-  "stories": 9,
-  "new": 1,
+  "items": 246,
+  "stories": 23,
+  "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
