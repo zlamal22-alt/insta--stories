@@ -4543,15 +4543,49 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG's transfer offer for Kenan Yıldız has been revealed! It could go down in Turkish football history\nZdroj: https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3h4MFFCeXhpd3RxS2lDcmhodVlXNk1SYmxaYUxpQ3lOclAwVDFURkFDZzhELW9iV3phTFY3TlFVM3g3YXkwNXJaUHpPdnhnLXNOLTRfdkR2VWdvMmpCM2NCemlMR041a3hTTjBFZm1NN29vQ2lGNTRWeFQ4NjZOZG0zeG0?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool make decision on signing £25m former Arsenal star in January",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhNbmpGSVBEdHk3OFI0R3dJVk54ZVR6a3h1NE9zdllqRUZWS2NpZUtfVXVMbXZvY2ZoZ1RZTlR4VUloMTBXeUhoQmhpMzhCb0oyaEdIWW5lRExuQ2c5TUYtQjM4OWg3TDJTOHl2YnZvMnB3NkVTZEowbmpoUElmemQ1M1Via3NkWUV3dXRYWnJHRVN3NThBN21uT3h6U1FNWHhtOFg0Y1Y?oc=5",
+   "outlets": "Liverpool FC",
+   "sources": 1,
+   "score": 48,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Liverpool, Arsenal",
+   "pub": "2026-12-27T15:57:17+00:00",
+   "found": "2026-12-27T16:00:42.017634+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool make decision on signing £25m former Arsenal star in January\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhNbmpGSVBEdHk3OFI0R3dJVk54ZVR6a3h1NE9zdllqRUZWS2NpZUtfVXVMbXZvY2ZoZ1RZTlR4VUloMTBXeUhoQmhpMzhCb0oyaEdIWW5lRExuQ2c5TUYtQjM4OWg3TDJTOHl2YnZvMnB3NkVTZEowbmpoUElmemQ1M1Via3NkWUV3dXRYWnJHRVN3NThBN21uT3h6U1FNWHhtOFg0Y1Y?oc=5\nHáček: "
+  },
+  {
+   "title": "Fulham Rule Out January Exit for Calvin Bassey",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUlpQl9OZUlnY1dSWllJN2FEaGJxRkFKajRab3c3cGZfYng5djVUY1hPYTEtQ1lya2I1X0VQczZ5S1BJMFNDTF9XTDVjWFJzLTBRaHoxLTBSVUdnZVJrRnR4TmRPZzR4Nkhxb1hPR1dKbXVBclgxX0hRZmtRN3JHb2RtaGF5TEpvcjFxeDI0RQ?oc=5",
+   "outlets": "Head Topics, LEADERSHIP Newspapers",
+   "sources": 2,
+   "score": 36,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Inter, Milan",
+   "pub": "2026-12-27T15:31:48+00:00",
+   "found": "2026-12-27T16:00:42.017634+00:00",
+   "age_found": 28,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fulham Rule Out January Exit for Calvin Bassey\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUlpQl9OZUlnY1dSWllJN2FEaGJxRkFKajRab3c3cGZfYng5djVUY1hPYTEtQ1lya2I1X0VQczZ5S1BJMFNDTF9XTDVjWFJzLTBRaHoxLTBSVUdnZVJrRnR4TmRPZzR4Nkhxb1hPR1dKbXVBclgxX0hRZmtRN3JHb2RtaGF5TEpvcjFxeDI0RQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T15:50:26.028658+00:00",
+ "updated": "2026-12-27T16:00:42.017634+00:00",
  "last_scan": {
   "items": 263,
-  "stories": 48,
-  "new": 7,
+  "stories": 44,
+  "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
