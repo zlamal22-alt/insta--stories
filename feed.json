@@ -4655,17 +4655,31 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: V lize basketbalistů prohrály vedoucí Pardubice i druhá Slavia\nZdroj: https://www.sport.cz/clanek/basketbal-v-lize-basketbalistu-prohraly-vedouci-pardubice-i-druha-slavia-5602177\nHáček: "
+  },
+  {
+   "title": "Baník chystá změny v kádru. Na odchodu má být obránce Chaluš, má svolení k přestupu",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV21pX2hmbDhkdUhsaXpmVXJYVHdIcUJMQ1FvY1Fpa0Rwb0oxa1Z6aGtCZi1SWkdTZktMbndMUExjSWNiVk5hRjVvR3pHU183RlFGVnNIR052VFVDUmllQmZ5UV9pLTZWWDJpUEJtejY1NUNpNTFxTUVEN2s3WTJBYlduY0Q2YXRBSndxdkpudjI5ZU5oTk5tNFdpX0c2Rm5zaFZiU092S1dQRUk4dWJpeg?oc=5",
+   "outlets": "SportyŽivě",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Baník",
+   "pub": "2026-12-27T17:14:00+00:00",
+   "found": "2026-12-27T17:40:23.188325+00:00",
+   "age_found": 26,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník chystá změny v kádru. Na odchodu má být obránce Chaluš, má svolení k přestupu\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxOV21pX2hmbDhkdUhsaXpmVXJYVHdIcUJMQ1FvY1Fpa0Rwb0oxa1Z6aGtCZi1SWkdTZktMbndMUExjSWNiVk5hRjVvR3pHU183RlFGVnNIR052VFVDUmllQmZ5UV9pLTZWWDJpUEJtejY1NUNpNTFxTUVEN2s3WTJBYlduY0Q2YXRBSndxdkpudjI5ZU5oTk5tNFdpX0c2Rm5zaFZiU092S1dQRUk4dWJpeg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T17:30:53.088020+00:00",
+ "updated": "2026-12-27T17:40:23.188325+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 43,
-  "new": 1,
+  "items": 276,
+  "stories": 42,
+  "new": 9,
   "pushed": 0,
-  "failed": [
-   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
