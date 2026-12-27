@@ -4095,13 +4095,29 @@
    "age_found": 13,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinský má další nulu a sklidil chválu De Zerbiho. Trenér vyzdvihl jeho rozehrávku, trápí ho ale jiná věc\nZdroj: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVk03Y1ZnYnpLTFBUTWVVcUNQQ3d5UW82RTBibFFuck9hSmtpaVYwcDE2aXNqQTdlZGN0cmpFdlNINHUwZHhOWUprak9HT0xNZ3NtNGROMHMyZWpraFpvR185ejlzbndHdVp0ZGxjMzZ5dkdsZ2dOZGJoNWRKNUVKVVYxeUFqS3pPTjRiU0lKYjRBRTlPdVcyOEFoQlB5MXhQSXdmUnU3T2gycmtkSVRFNGs2U2I2Q0ozVVhJbDQ4QXI?oc=5\nHáček: "
+  },
+  {
+   "title": "\"You'll be sacked in the morning\": Historic club with \"Real outpost\" slide towards relegation",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVpmQ1NtQjczRVBxb1E4WVZZZ2xaa0hlMC14czdRQjA3a0Yxc2VzSWJ4TF8xYUN6YW9RQjVudl9rWE8xN3BOZWs5aDFWN2xubUwzT3p0MVdlNDRlYUFjekdQNjE4YUd0cEdna21ubmo3RWVqYkZuTlN1N00xMkJZVG1GVmx0OWdBSkozeXlGOTRTZG9rS3pWYURRV1pPZDFfT1UxamliZE10YTFLQzNIWW55Wnk0dVlDYjZYek5kcXNqUmNxSGpRYWVUemV0RlhncDBB?oc=5",
+   "outlets": "Goal.com",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, sacked",
+   "pub": "2026-12-27T11:39:51+00:00",
+   "found": "2026-12-27T11:50:25.417164+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: \"You'll be sacked in the morning\": Historic club with \"Real outpost\" slide towards relegation\nZdroj: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVpmQ1NtQjczRVBxb1E4WVZZZ2xaa0hlMC14czdRQjA3a0Yxc2VzSWJ4TF8xYUN6YW9RQjVudl9rWE8xN3BOZWs5aDFWN2xubUwzT3p0MVdlNDRlYUFjekdQNjE4YUd0cEdna21ubmo3RWVqYkZuTlN1N00xMkJZVG1GVmx0OWdBSkozeXlGOTRTZG9rS3pWYURRV1pPZDFfT1UxamliZE10YTFLQzNIWW55Wnk0dVlDYjZYek5kcXNqUmNxSGpRYWVUemV0RlhncDBB?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T11:40:26.958274+00:00",
+ "updated": "2026-12-27T11:50:25.417164+00:00",
  "last_scan": {
-  "items": 251,
-  "stories": 33,
-  "new": 4,
+  "items": 256,
+  "stories": 35,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
