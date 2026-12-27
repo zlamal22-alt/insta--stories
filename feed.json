@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Pálava místo kyselého moštu. Jak švýcarská média glosují Lemieuxův útěk do Sparty",
-   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483602/palava-misto-kyseleho-mostu-jak-svycarska-media-glosuji-lemieuxuv-utek-do-sparty.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Sparta",
-   "pub": "2026-12-25T14:00:00+01:00",
-   "found": "2026-12-25T13:10:27.752795+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pálava místo kyselého moštu. Jak švýcarská média glosují Lemieuxův útěk do Sparty\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483602/palava-misto-kyseleho-mostu-jak-svycarska-media-glosuji-lemieuxuv-utek-do-sparty.html\nHáček: "
-  },
-  {
-   "title": "Man Utd transfer boost after £10m deal as striker ‘open to move’",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5",
-   "outlets": "London Evening Standard",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Man Utd",
-   "pub": "2026-12-25T13:04:18+00:00",
-   "found": "2026-12-25T13:10:27.752795+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd transfer boost after £10m deal as striker ‘open to move’\nZdroj: https://news.google.com/rss/articles/CBMijAFBVV95cUxOWDktX0VRUVpsOVF3bzVrMFpvRVdXZ3B1MFBBeE54Z3lzTFYwSE5Md2FKZk10eXJkaTB3LW5uNmp1aDM0dXY4WndNUUNYd19MN1p2bG15ekNEdTNCQ2VYVm81RmhtaHByVmpIeEVnNG1jcVB1T1FXVTV0bGJBVDM0Ml8wVVVRWEk5N09Mcw?oc=5\nHáček: "
-  },
-  {
    "title": "Real Madrid rule out Vinicius Junior January exit amid Arsenal interest",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlI4ZmhSZXhoOGhUSHFxdEw5UC1iVmxCa3I1MkFIN2hVVTFpRlQ3Y1pseEdRaU5ZRzFSRzlOWElPMjJYMFlvM25mSklkTGx6X3pxLVJqOFM4NWRBbVFjRkxNektGSmdRb2pwU2owTXVDM0U3dVBfd0dfOGRoOHdSNzZZWlBZVTZjZEhGcWhFck9CUTF1c1llUWxGZEJHQQ?oc=5",
    "outlets": "AfricaSoccer.com",
@@ -4257,11 +4225,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Trenérská rošáda Vítkovic: v čem s Holaněm nastala změna? Pomohla i maminka v publiku\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483625/trenerska-rosada-vitkovic-v-cem-s-holanem-nastala-zmena-pomohla-i-maminka-v-publiku.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T13:00:40.677420+00:00",
+ "updated": "2026-12-27T13:10:24.118075+00:00",
  "last_scan": {
-  "items": 258,
-  "stories": 39,
-  "new": 8,
+  "items": 255,
+  "stories": 35,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
