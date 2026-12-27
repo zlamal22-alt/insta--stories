@@ -3807,17 +3807,31 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Key Alabama offensive contributor re-signs for 2027 season\nZdroj: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWUhPS2lPRGZfZWQ3OUxYZ1E1b0czQWY3VnpoZ2lBdU1waGpFUFVqNDVFY1Jua3pnQnZIMjVXMTRBN2RPWUlzYlhCNVpidGI4OHIwLUJCc2ozaEx1ZEFGTHJTMGxFNnNZeVF1ZkJOVXFNWUZBVDJjNXlvN0JkTElhQ1pySzhMYWZhdDV5Z3d1ZXYyVFBNV1hWclR1TmdvbUQ0RWFvajZGQ1h0Szc0SWU3dWJrQ1k2LXV4R28tNDhBOGlPaWVqVmtuQlJ6NW9jcm5NeGZRMWtnZmpkMmJWeTR3QmFqblc?oc=5\nHáček: "
+  },
+  {
+   "title": "CONFIRMED: Piotr Zieliński signs for Inter Milan",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWFFYlg3cEtSdWh6ZUJNU0t1cjdweXlqcWRwd2lBZGFMRkZDMkR4WFRadXBSd2NQMWx0ODVyTHhpdlpDQ0h1UF95MnNDekNRbTJGdzY0V0psRDhKODdGd1R6WmozWjE2TTRyN0JIZ1QyaHF6LUx2cXFfc3RDNkM3bGhRNy05Z2hqYVRwRGlRcjVxSDFvU0lXNTNja2Q4WnV3?oc=5",
+   "outlets": "www.footballtransfers.com",
+   "sources": 1,
+   "score": 48,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Inter, Milan",
+   "pub": "2026-12-27T01:28:27+00:00",
+   "found": "2026-12-27T02:10:25.852984+00:00",
+   "age_found": 42,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Piotr Zieliński signs for Inter Milan\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWFFYlg3cEtSdWh6ZUJNU0t1cjdweXlqcWRwd2lBZGFMRkZDMkR4WFRadXBSd2NQMWx0ODVyTHhpdlpDQ0h1UF95MnNDekNRbTJGdzY0V0psRDhKODdGd1R6WmozWjE2TTRyN0JIZ1QyaHF6LUx2cXFfc3RDNkM3bGhRNy05Z2hqYVRwRGlRcjVxSDFvU0lXNTNja2Q4WnV3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T02:00:41.959309+00:00",
+ "updated": "2026-12-27T02:10:25.852984+00:00",
  "last_scan": {
-  "items": 244,
-  "stories": 23,
-  "new": 8,
+  "items": 241,
+  "stories": 21,
+  "new": 5,
   "pushed": 0,
-  "failed": [
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
