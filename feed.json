@@ -4639,13 +4639,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poslední tým extraligy Olomouc posílil finský útočník Väisänen\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-posledni-tym-extraligy-olomouc-posilil-finsky-utocnik-vaisanen-5602173\nHáček: "
+  },
+  {
+   "title": "Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil",
+   "url": "https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "zranění, Chelsea",
+   "pub": "2026-12-27T17:08:31+01:00",
+   "found": "2026-12-27T16:30:32.681376+00:00",
+   "age_found": 22,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172\nHáček: "
   }
  ],
- "updated": "2026-12-27T16:20:36.554270+00:00",
+ "updated": "2026-12-27T16:30:32.681376+00:00",
  "last_scan": {
-  "items": 260,
-  "stories": 45,
-  "new": 4,
+  "items": 264,
+  "stories": 48,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
