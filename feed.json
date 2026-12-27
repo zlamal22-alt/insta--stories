@@ -4255,13 +4255,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Juventus willing to sell Lloyd Kelly for under €40m, Man Utd and Crystal Palace informed\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GbUxZX2h2ZkJzaldsLWNGRUlUQy0tN3c1TExVLWMwbTJ4enJia0J5Nm1wbmxFa0hudlMzYlI2b1J6ZUNVS3hfZ085OS1FNF81RzNUYWN6aw?oc=5\nHáček: "
+  },
+  {
+   "title": "Report: Arsenal encouraged in pursuit to sign €110m forward in January",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUN6TEFnVGVfaE5oMVdQTEdlRlZxTDItVWtvZHZjU21OMkJXVVZiTGNuUUZfTWZyNHlJZ19PSzNVNG1xQlppN3pHR0sxdEljcS1UdlhZY21mVERJWFc1UWZkcEROY215RVI5MmE3QnhEQ3pqeVhub3dSdWxlRjY5SnBCYnMzS3lRQUgwYXRmUXpOdkFiRFg5RlpFcw?oc=5",
+   "outlets": "Fresh Arsenal",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Arsenal",
+   "pub": "2026-12-27T13:30:07+00:00",
+   "found": "2026-12-27T13:40:26.019543+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Report: Arsenal encouraged in pursuit to sign €110m forward in January\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxNLUN6TEFnVGVfaE5oMVdQTEdlRlZxTDItVWtvZHZjU21OMkJXVVZiTGNuUUZfTWZyNHlJZ19PSzNVNG1xQlppN3pHR0sxdEljcS1UdlhZY21mVERJWFc1UWZkcEROY215RVI5MmE3QnhEQ3pqeVhub3dSdWxlRjY5SnBCYnMzS3lRQUgwYXRmUXpOdkFiRFg5RlpFcw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T13:30:31.843662+00:00",
+ "updated": "2026-12-27T13:40:26.019543+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 34,
-  "new": 5,
+  "items": 255,
+  "stories": 31,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
