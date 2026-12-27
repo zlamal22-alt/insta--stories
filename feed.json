@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Nevídaný posun! Česká tenistka deklasovala konkurenci, grandslamovou šampionku předčila o více než 800 příček",
-   "url": "https://www.sport.cz/clanek/tenis-nevidany-posun-ceska-tenistka-deklasovala-konkurenci-grandslamovou-sampionku-predcila-o-vice-nez-800-pricek-5601015",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: česká",
-   "pub": "2026-12-25T08:36:17+01:00",
-   "found": "2026-12-25T07:40:29.008634+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nevídaný posun! Česká tenistka deklasovala konkurenci, grandslamovou šampionku předčila o více než 800 příček\nZdroj: https://www.sport.cz/clanek/tenis-nevidany-posun-ceska-tenistka-deklasovala-konkurenci-grandslamovou-sampionku-predcila-o-vice-nez-800-pricek-5601015\nHáček: "
-  },
-  {
    "title": "“Extremely complicated”: Fabrizio Romano delivers blow to Man Utd’s £60m transfer pursuit",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1UweXRxT3FFTFFMTUlmN3JHLUJJVndpVnRZaGFObTE5RUItbmRuVkxweDQwVFA4cGsxdTViMldZUWxFS09abmRpREs5elF5R21rNUhRNHRsWU12MldOcHRGakVBZGo3d0J3MTdMWDJxQ0pHZHNvd3Q4LWU0clVzMUxMVUJlc1diNDlVWTRiY28ySHl4RG5sZW15MHhjcTYxdndSYVFHM09hQzdoRk94Zmc3dw?oc=5",
    "outlets": "Lente Desportiva",
@@ -4017,11 +4001,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Antonio Nusa transfer boost for Arsenal as Chelsea stance revealed\nZdroj: https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3BWRWFyOHQ5cDhTblBwb29YZ1dFb2QtaGFfY1E5Q0xaMGZ6bEhsdC1ZQWVNTHEzLVpxRXotdGJoZTVVZ1ljbWJnSGE3Qk44cm8zaTVfOTY5LVhEUjdfelotX3p1bkZIbnAzeGFuaWM1MVkycFV2YmFGbTExZEVBRW9YS3BWZWEyLTRvZm9lUy16N0hEZUJmOXZlM204ZC0xakNSeFpRY0dEVzVY?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T07:30:40.262432+00:00",
+ "updated": "2026-12-27T07:40:29.250973+00:00",
  "last_scan": {
-  "items": 241,
+  "items": 240,
   "stories": 34,
-  "new": 3,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
