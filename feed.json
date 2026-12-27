@@ -3887,17 +3887,31 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer: Rashford open to Bayern Munich move as Man Utd make two demands\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHcyZXNWcUMwbHhVNXN3NEhlcEphUDB5QUZlX1RYYjBwNUNFdVZNLXdkekEyYXVJMUJIdnE1VW16dFZpOUk1bG1tV3NzeVFsYU1MWjk2Ylg3WmtvSnBFTzg4VVRheVhPT3Bjb2Y3Y0pHR29qWE5mYVVYbWFSU2xPT0xXOW9yX1k3RnpJeEJNcHdlazlnWjlfWkJwbEdkTVpqdVp5bEEya3E?oc=5\nHáček: "
+  },
+  {
+   "title": "Vikings Fans Call for Kevin O’Connell to Be Fired After Home Crowd Boos Him in Loss to Commanders",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXdXOWZ1eWtycTRQTEo2d3Z1R3Z1T2twNlNIWnREWGVEdjdNRDJPcHNoNTBZZkR5UHctdTYwRDVacFpta3NuVnRFdEt1RG5TWU9lQmZFMU9fSWVfOTg1cHE3T3hvMkNSczNBZWw5NVVPMjdHSkpON0xNc2ZRTUNSRnVyeFF1VkFFR0hNOTRiTE9RYUdWbEE?oc=5",
+   "outlets": "Pro Football Network",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, fired",
+   "pub": "2026-12-27T05:31:08+00:00",
+   "found": "2026-12-27T05:40:32.082944+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vikings Fans Call for Kevin O’Connell to Be Fired After Home Crowd Boos Him in Loss to Commanders\nZdroj: https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXdXOWZ1eWtycTRQTEo2d3Z1R3Z1T2twNlNIWnREWGVEdjdNRDJPcHNoNTBZZkR5UHctdTYwRDVacFpta3NuVnRFdEt1RG5TWU9lQmZFMU9fSWVfOTg1cHE3T3hvMkNSczNBZWw5NVVPMjdHSkpON0xNc2ZRTUNSRnVyeFF1VkFFR0hNOTRiTE9RYUdWbEE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T05:30:34.782005+00:00",
+ "updated": "2026-12-27T05:40:32.082944+00:00",
  "last_scan": {
-  "items": 234,
-  "stories": 19,
-  "new": 6,
+  "items": 235,
+  "stories": 20,
+  "new": 2,
   "pushed": 0,
-  "failed": [
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
