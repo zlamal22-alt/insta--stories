@@ -3887,17 +3887,31 @@
    "age_found": 18,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich eye Marcus Rashford as Harry Kane injury leaves attack short\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sLVJ2by1rdkFrejlqYi1xbFp3T1hiT2k5X3ZzTWdqYnE2VE4wb3dlOGRqSlhmeW84NDVPZVRuYUxJbmJwdFVacndRWEFTeGc?oc=5\nHáček: "
+  },
+  {
+   "title": "CONFIRMED: Weston McKennie signs for Juventus FC",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFZYU1gxUE44czV6LUk3d2V1TXp0LU5veGdsLWR6VTM4UEU4aWFOM3Q3WDgzTVEycnYwOG1DRjdqZm5hY1FBQ3dILTVKX3dUUlJ2T0VaYU9kMGRWTmtFNU5jenl2aXZ5UERvODgzcUItNGhub2xYRWFTOGFCSG5lZzJ1eGtsSzhlNmlHR1d2WlA2LTV4WUptNnpqMUZLQThELU96Sw?oc=5",
+   "outlets": "www.footballtransfers.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Juventus",
+   "pub": "2026-12-27T03:21:13+00:00",
+   "found": "2026-12-27T04:10:27.892813+00:00",
+   "age_found": 49,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Weston McKennie signs for Juventus FC\nZdroj: https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFZYU1gxUE44czV6LUk3d2V1TXp0LU5veGdsLWR6VTM4UEU4aWFOM3Q3WDgzTVEycnYwOG1DRjdqZm5hY1FBQ3dILTVKX3dUUlJ2T0VaYU9kMGRWTmtFNU5jenl2aXZ5UERvODgzcUItNGhub2xYRWFTOGFCSG5lZzJ1eGtsSzhlNmlHR1d2WlA2LTV4WUptNnpqMUZLQThELU96Sw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T04:00:41.499971+00:00",
+ "updated": "2026-12-27T04:10:27.892813+00:00",
  "last_scan": {
-  "items": 227,
-  "stories": 10,
-  "new": 5,
+  "items": 232,
+  "stories": 14,
+  "new": 6,
   "pushed": 0,
-  "failed": [
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
