@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Pochettino pushes Man Utd to sign former Liverpool striker in January",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3NlQmVGNGRBMGM3N2paRjRTQXpPcGFpNkxzVlNBbDk2UnNyOUpTTklJTGVTdF92UTVleDI4Vjl5YTFqRDdtWE1BUTh1NWIwcnZnSTNOaThoNHdzSUVCNzFmcHpUczQ2OEhyeUxJb1ZMLTZIeTZsODJuc1lQVVFRYTBhNjJzTTUyWHc?oc=5",
-   "outlets": "Read Man Utd",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Liverpool",
-   "pub": "2026-12-25T10:37:11+00:00",
-   "found": "2026-12-25T10:40:30.175339+00:00",
-   "age_found": 3,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino pushes Man Utd to sign former Liverpool striker in January\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxPM3NlQmVGNGRBMGM3N2paRjRTQXpPcGFpNkxzVlNBbDk2UnNyOUpTTklJTGVTdF92UTVleDI4Vjl5YTFqRDdtWE1BUTh1NWIwcnZnSTNOaThoNHdzSUVCNzFmcHpUczQ2OEhyeUxJb1ZMLTZIeTZsODJuc1lQVVFRYTBhNjJzTTUyWHc?oc=5\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano confirms Arsenal priority as major Vinicius Junior and Antonio Nusa updates emerge",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDhCZXBUUnJiMHlUcFVJZ1FDbEZ5Wjl2V2tZTmlUaEFZazB2azJkVElmRUJJdm9udVdpdmtOM3BlaWltYzhhazdBSlpHdnRHaU1ZdHJVNEZJQ0hpX0hLeVY3c0FXandIU00zMlRXMVVpTDhqeDNvT0VwTVVud2VDbklmaWVYT1hOZ28yWE52SFdvYUxKc29lSW1nMV9wd0tJWUQxU2xSQ0RIcktXSGU4WWR5TThFWEVlWDhuMm8xRDZiRDdpYlVz?oc=5",
    "outlets": "https://aftv.co.uk/",
@@ -4017,11 +4001,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň řeší velké jméno: slovenský útočník dostal v Anglii svolení k odchodu\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483637/plzen-resi-velke-jmeno-slovensky-utocnik-dostal-v-anglii-svoleni-k-odchodu.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T10:30:32.574441+00:00",
+ "updated": "2026-12-27T10:40:39.265085+00:00",
  "last_scan": {
-  "items": 266,
-  "stories": 42,
-  "new": 5,
+  "items": 257,
+  "stories": 34,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
