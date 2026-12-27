@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Spagnola: Here comes a reminder: defense matters",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkY4SDJ5WjRMaHRBZkN0R1lSVEVGV3hYUFdqanhjOGYyQzNZY3VhYnMwYUJhendTYUU4NngtenhTbEdpTFRRRXlXalJWZzJmQzZzX0Q4NkZ4bTlpbDBQUWM0TVEtZlg1SzhMZElNUUxLUEN1cWJ6ekozVXFzX00yelA1UC1uNHFy?oc=5",
-   "outlets": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně",
-   "pub": "2026-12-25T18:50:07+00:00",
-   "found": "2026-12-25T19:00:40.881168+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Spagnola: Here comes a reminder: defense matters\nZdroj: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRkY4SDJ5WjRMaHRBZkN0R1lSVEVGV3hYUFdqanhjOGYyQzNZY3VhYnMwYUJhendTYUU4NngtenhTbEdpTFRRRXlXalJWZzJmQzZzX0Q4NkZ4bTlpbDBQUWM0TVEtZlg1SzhMZElNUUxLUEN1cWJ6ekozVXFzX00yelA1UC1uNHFy?oc=5\nHáček: "
-  },
-  {
    "title": "Česká brankářská škola v kurzu. Kinský a Horníček jsou mezi top 20 nejhodnotnějšími gólmany světa",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SUVNLWDdXUlQ3NzhVZ3Q5Sk9EbE9xWV9ZY2ZZNUlGZUt0aHZSR1NTR1FLdXB5bFB6R25wOHNNUlc3dHBicnVBdG5RaldYRWtuaEMyMVZwc1N5cWdWRVBkQUtBV201ZFFqbHUyRlVGSkVKU2RN?oc=5",
    "outlets": "inFOTBAL",
@@ -4703,13 +4687,29 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: SESTŘIHY: Kinský má sedmé čisté konto, Horníček inkasoval. United už nejsou poslední\nZdroj: https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html\nHáček: "
+  },
+  {
+   "title": "Schick mezi nejlepšími střelci Evropy. Kolikátý je a co umí Hložek?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pHRUp0TG5BRDBjajVQUTNYT3FWbVF4dUFVMkF4NFhVeERYY1hvOUdlLW5BOVFVUDZtWHBCd3BjMU44WVhJYUlwejdTUmItSnZzYkV1d29pSmxxalItQXZiRUZVeGhJMmZkeXRuWUFqdTlHM0NBMjhsSXo4UnJCekVScl9jQmhSZGNIbXYyT2pfRlhXQzhMVm9vWjlmMlVYWUpwY3FVZWQtOWc?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Schick",
+   "pub": "2026-12-27T18:31:00+00:00",
+   "found": "2026-12-27T19:00:40.201105+00:00",
+   "age_found": 30,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Schick mezi nejlepšími střelci Evropy. Kolikátý je a co umí Hložek?\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pHRUp0TG5BRDBjajVQUTNYT3FWbVF4dUFVMkF4NFhVeERYY1hvOUdlLW5BOVFVUDZtWHBCd3BjMU44WVhJYUlwejdTUmItSnZzYkV1d29pSmxxalItQXZiRUZVeGhJMmZkeXRuWUFqdTlHM0NBMjhsSXo4UnJCekVScl9jQmhSZGNIbXYyT2pfRlhXQzhMVm9vWjlmMlVYWUpwY3FVZWQtOWc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T18:50:27.590663+00:00",
+ "updated": "2026-12-27T19:00:40.201105+00:00",
  "last_scan": {
-  "items": 258,
-  "stories": 36,
-  "new": 4,
+  "items": 271,
+  "stories": 40,
+  "new": 17,
   "pushed": 0,
   "failed": [],
   "gemini": true
