@@ -4783,13 +4783,29 @@
    "age_found": 13,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Liverpool Decide to Get Rid of 'Special' Star Ahead of January\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVlZdWpQVy1heENZRDg5dzgyaW9LVC1uRWYtZnYtcjhFWnFPMEZVVjE0U3VkNHhyeGNGVHdmUTZQQXFxSzRhLW5McjFpLXZVekRaaFVVUE82N0VvUVVIdTFkcjYwQndhaEdmcVhkc2RJdm9CV3h1NHR3cjZzMzcyZEswTnZaQ1U?oc=5\nHáček: "
+  },
+  {
+   "title": "Nottingham Forest Set to Table £20m Bid to Sign English Star for Glasner",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObE1kT3ZfcTNUOWJ3TTZXM2dMcWVnNUZnaGxtVmM3SUh4cko0X2RlMGZIZnI4bjZOY2FvUXFsSkNDQzhKWVR4Rk9MTW9fZmtDeTMtTXRPN0ROcklham1HTHhZMEZIUjVMNjhSemUxMnBFZWNPY3kyckIzUms0aTIyUUZOT0c3Y0c0MFZ4THlyQQ?oc=5",
+   "outlets": "GiveMeSport",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka",
+   "pub": "2026-12-27T19:35:13+00:00",
+   "found": "2026-12-27T19:40:28.255616+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nottingham Forest Set to Table £20m Bid to Sign English Star for Glasner\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxObE1kT3ZfcTNUOWJ3TTZXM2dMcWVnNUZnaGxtVmM3SUh4cko0X2RlMGZIZnI4bjZOY2FvUXFsSkNDQzhKWVR4Rk9MTW9fZmtDeTMtTXRPN0ROcklham1HTHhZMEZIUjVMNjhSemUxMnBFZWNPY3kyckIzUms0aTIyUUZOT0c3Y0c0MFZ4THlyQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T19:30:34.527138+00:00",
+ "updated": "2026-12-27T19:40:28.255616+00:00",
  "last_scan": {
-  "items": 270,
-  "stories": 41,
-  "new": 1,
+  "items": 262,
+  "stories": 37,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
