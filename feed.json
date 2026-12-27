@@ -4431,13 +4431,45 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Děsivý faul slovenského mladíka má vážné následky. Norové informovali o stavu zraněného hokejisty\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-desivy-faul-slovenskeho-mladika-ma-vazne-nasledky-norove-informovali-o-stavu-zraneneho-hokejisty-5602162\nHáček: "
+  },
+  {
+   "title": "Slavia si vyhlédla náhradu za Chorého. Gruzínský střelec je však také v hledáčku jiných",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG5ySWhCODF1Ung1WEl0dnlCMVFjYkhjN1ZHUHAxVmgxVks5X0p3dmI4MmZDdDhUczktZkJmTl9nTmZQYUs5UWttQXRETF9DVXVRV1RHVHBzdDl5NDh5aUwwYXZvVGtDRlg4NWxtdEI0Z0lneDBSZFdiR29GZzVLeDFhUGM2QnhVWVZJRm82RzRCTGpSb2l1YUNzRnNvSElpUHJ0eWh4VkQ5Mm4tajVVcnllTDMyeWJweHNuVTFIVWs0Zw?oc=5",
+   "outlets": "Sportwin.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-27T15:19:00+00:00",
+   "found": "2026-12-27T15:20:30.281203+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia si vyhlédla náhradu za Chorého. Gruzínský střelec je však také v hledáčku jiných\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG5ySWhCODF1Ung1WEl0dnlCMVFjYkhjN1ZHUHAxVmgxVks5X0p3dmI4MmZDdDhUczktZkJmTl9nTmZQYUs5UWttQXRETF9DVXVRV1RHVHBzdDl5NDh5aUwwYXZvVGtDRlg4NWxtdEI0Z0lneDBSZFdiR29GZzVLeDFhUGM2QnhVWVZJRm82RzRCTGpSb2l1YUNzRnNvSElpUHJ0eWh4VkQ5Mm4tajVVcnllTDMyeWJweHNuVTFIVWs0Zw?oc=5\nHáček: "
+  },
+  {
+   "title": "Bakrar: Rijeka director says no official bid for Ahly forward",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSUhkYTFsakdSSVZCVmE2YTVZbnJ4amZzSXV4Q0N3czhERzBMUTlJU2g3NW9tUm11cUhENjFmM3VBSVJrTk5DM1U0Tms?oc=5",
+   "outlets": "jadwallive.com",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně",
+   "pub": "2026-12-27T14:57:25+00:00",
+   "found": "2026-12-27T15:20:30.281203+00:00",
+   "age_found": 23,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bakrar: Rijeka director says no official bid for Ahly forward\nZdroj: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSUhkYTFsakdSSVZCVmE2YTVZbnJ4amZzSXV4Q0N3czhERzBMUTlJU2g3NW9tUm11cUhENjFmM3VBSVJrTk5DM1U0Tms?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T15:10:28.060330+00:00",
+ "updated": "2026-12-27T15:20:30.281203+00:00",
  "last_scan": {
-  "items": 256,
+  "items": 255,
   "stories": 37,
-  "new": 7,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
