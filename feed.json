@@ -4095,13 +4095,29 @@
    "age_found": 43,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Pierre-Emerick Aubameyang signs for FC Barcelona\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlp4S3FDUlIzSVBhUjlWYW1rQl9mWVdZSllDTEF2eXdCOU9HSDJyT0Utd2RuMWlDMlFXSURJVEZJM2VqWkJNSWpfbGRMMUVUQlRBMFlQcmRSamdPLTJ0aEU2MlMtTkVjU0M4T1hYYmpCcWJiQ0FSSUFkSFRMTVRXY042RkRMSkw5aWZQeVJ6c0JRUmhnSThOQzhlUXVJVktubkFIdVNneG5lUQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Vémola chce zlomit prokletí. Rival už ale ví, jak na něj",
+   "url": "https://www.sport.cz/clanek/bojove-sporty-mma-vemola-chce-zlomit-prokleti-rival-uz-ale-vi-jak-na-nej-5602149",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-27T12:14:27+01:00",
+   "found": "2026-12-27T11:20:29.483387+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola chce zlomit prokletí. Rival už ale ví, jak na něj\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-vemola-chce-zlomit-prokleti-rival-uz-ale-vi-jak-na-nej-5602149\nHáček: "
   }
  ],
- "updated": "2026-12-27T11:10:27.105782+00:00",
+ "updated": "2026-12-27T11:20:29.483387+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 34,
-  "new": 7,
+  "items": 253,
+  "stories": 33,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
