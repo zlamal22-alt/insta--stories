@@ -4801,13 +4801,24 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nuda v brance. Český gólman si zpíval a bavil se s fanoušky: Nejtěžší možný zápas\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-nuda-v-brance-cesky-golman-si-zpival-a-bavil-se-s-fanousky-nejtezsi-mozny-zapas-5602325\nHáček: "
   }
  ],
- "updated": "2026-12-27T22:40:40.178123+00:00",
+ "updated": "2026-12-27T22:50:31.025835+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 32,
-  "new": 2,
+  "items": 230,
+  "stories": 11,
+  "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
