@@ -3999,13 +3999,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Antonio Nusa transfer boost for Arsenal as Chelsea stance revealed\nZdroj: https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3BWRWFyOHQ5cDhTblBwb29YZ1dFb2QtaGFfY1E5Q0xaMGZ6bEhsdC1ZQWVNTHEzLVpxRXotdGJoZTVVZ1ljbWJnSGE3Qk44cm8zaTVfOTY5LVhEUjdfelotX3p1bkZIbnAzeGFuaWM1MVkycFV2YmFGbTExZEVBRW9YS3BWZWEyLTRvZm9lUy16N0hEZUJmOXZlM204ZC0xakNSeFpRY0dEVzVY?oc=5\nHáček: "
+  },
+  {
+   "title": "Našla Slavia budoucí náhradu za Chorého? O mladého Gruzínce má zájem i Anderlecht",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGFtbkxlX1RzYVZEVmJwSko5MFhoblVRNnhPZ0dRRkxUc1hBb2taaTIwcXZPSl81VFFGQmlLRUVCbWtvSHNDM1VJTlVfajhRazhSV3hPMWJ2bW5tWVB3TzU0YkxtRjNkMjRITjU0c2pMSjQxTjhYUTFqcElBOXA5bzN1MTYxMVlmcEV2QWlXeEhwTmpRTVROVTRKVVV6NHp0OVhz?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-27T07:45:00+00:00",
+   "found": "2026-12-27T07:50:24.788431+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Našla Slavia budoucí náhradu za Chorého? O mladého Gruzínce má zájem i Anderlecht\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxNcGFtbkxlX1RzYVZEVmJwSko5MFhoblVRNnhPZ0dRRkxUc1hBb2taaTIwcXZPSl81VFFGQmlLRUVCbWtvSHNDM1VJTlVfajhRazhSV3hPMWJ2bW5tWVB3TzU0YkxtRjNkMjRITjU0c2pMSjQxTjhYUTFqcElBOXA5bzN1MTYxMVlmcEV2QWlXeEhwTmpRTVROVTRKVVV6NHp0OVhz?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T07:41:52.230500+00:00",
+ "updated": "2026-12-27T07:50:24.788431+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 36,
-  "new": 1,
+  "items": 247,
+  "stories": 38,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
