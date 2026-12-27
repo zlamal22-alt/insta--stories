@@ -3873,15 +3873,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Steven Bergwijn signs for Tottenham\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlp5MkV1X09ZYjZXN1hlc3ZzVHdHV3JXeFV3SkQ4bkFyVjR5QVR2YWlKLVJZT1dNRDJrVGVidHVpX09UNjRLWWpwQ2dxMVNObU11TVE5WVl4dm1XdE5ZZC1EZW55azhNX09hYlVFMkt3c0Fkd1NJazJ1SXVqQWVBN2EzSm1ncGQzaWdBZk1xa1FPcGlMMVNTM05n?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T03:10:26.024927+00:00",
+ "updated": "2026-12-27T03:20:25.525987+00:00",
  "last_scan": {
-  "items": 228,
-  "stories": 9,
+  "items": 224,
+  "stories": 7,
   "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
