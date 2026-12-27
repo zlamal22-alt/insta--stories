@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool re-enter race for Endrick and prepare to rival Arsenal for Real Madrid forward",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVmdoNGhZY1o5YVhWeDRocU9kenJEWmJUNkdyVlNIc004M1FqYWo5ODhULWdZUUt3QjJXLUVENU1sYjhvN0tqYVRhclVCOHM?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Real Madrid, Liverpool",
-   "pub": "2026-12-25T22:17:00+00:00",
-   "found": "2026-12-25T22:30:35.653568+00:00",
-   "age_found": 14,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool re-enter race for Endrick and prepare to rival Arsenal for Real Madrid forward\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVmdoNGhZY1o5YVhWeDRocU9kenJEWmJUNkdyVlNIc004M1FqYWo5ODhULWdZUUt3QjJXLUVENU1sYjhvN0tqYVRhclVCOHM?oc=5\nHáček: "
-  },
-  {
    "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
    "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
    "outlets": "The Guardian",
@@ -4799,17 +4783,31 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd Close To Agreeing Deal For Bellingham Regen To Be First Pochettino Signing\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXpUWEpPeHhXNnllTHYwNDQxX3JsR29jUERPNjRlSTBjeFFyQzVWLVBvOUh4cS1sa3FLMklGc3loS1VpWnNqRVViakxaUldrbER6RHVOX3E1UXRVNFNqTlhiYjA0czJhMG1HcWlTNTNvSlZaOUxGeVQ1WGZES0lyTnFQeDl0b0Q5SDlwc3FSZDlKU3Zx?oc=5\nHáček: "
+  },
+  {
+   "title": "Česko – Lotyšsko 4:1. Drtivá střelecká převaha juniorů a souboj se skvělým brankářem",
+   "url": "https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483630/online-cesko-lotyssko-juniory-ceka-druhy-zapas-na-ms-zustanou-stoprocentni.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: česká",
+   "pub": "2026-12-27T21:35:00+01:00",
+   "found": "2026-12-27T20:50:29.065577+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Česko – Lotyšsko 4:1. Drtivá střelecká převaha juniorů a souboj se skvělým brankářem\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483630/online-cesko-lotyssko-juniory-ceka-druhy-zapas-na-ms-zustanou-stoprocentni.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T20:40:39.690646+00:00",
+ "updated": "2026-12-27T20:50:29.065577+00:00",
  "last_scan": {
   "items": 252,
-  "stories": 33,
-  "new": 5,
+  "stories": 34,
+  "new": 8,
   "pushed": 0,
-  "failed": [
-   "GN: fotbalová reprezentace (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
