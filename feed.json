@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Přestupové zprávy 25. prosince: Osimhen si vybral MU, Arsenal podepsal Alvareze.",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0xDdGFjODNlY2JmQUl5Mk1WTVM0RmxuN0hxYlpCeG1abzNnT0pnamFlUjBmTmphck5PX25PUFJ5ZUctcFFQMVhmRm1zN3BhclpQOFFzc0lTemg0NEJaU2JKZDZlNXgtVUFNRERPUUJQYlZpcWcxZnNpTzZ1bW5aTnY5MEZqb2FNYXlJalI0R3NuRWRuZFE?oc=5",
-   "outlets": "Vietnam.vn",
-   "sources": 1,
-   "score": 50,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně, Arsenal",
-   "pub": "2026-12-25T04:26:32+00:00",
-   "found": "2026-12-25T04:30:35.245324+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Přestupové zprávy 25. prosince: Osimhen si vybral MU, Arsenal podepsal Alvareze.\nZdroj: https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0xDdGFjODNlY2JmQUl5Mk1WTVM0RmxuN0hxYlpCeG1abzNnT0pnamFlUjBmTmphck5PX25PUFJ5ZUctcFFQMVhmRm1zN3BhclpQOFFzc0lTemg0NEJaU2JKZDZlNXgtVUFNRERPUUJQYlZpcWcxZnNpTzZ1bW5aTnY5MEZqb2FNYXlJalI0R3NuRWRuZFE?oc=5\nHáček: "
-  },
-  {
-   "title": "Dynamo Moscow makes €18m offer for Vasilije Kostov",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUNNREh1OGJXcWxaSEpjdUU1ejZCNENrNFlOZXZYUWs3T1JJYkdpTnd6N3NOZHk5V21DbmgwbWtWYURCdlVXOUdoWGRWNWZZS1lHMUFOM2drajVhM3RQMTQyaGY5OUxyNmQzZjJ0bDc3ZTJJejlBS3hyUHlmbEV2ZlMwT3lkR1dnSFhOZFc1aU9uRDNkZGtLZVhheXpRWnpjNUV1a2xqclpQcnNCMUFFeHhKTXBWMFhN?oc=5",
-   "outlets": "KarloBag.eu",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka",
-   "pub": "2026-12-25T04:18:34+00:00",
-   "found": "2026-12-25T04:30:35.245324+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dynamo Moscow makes €18m offer for Vasilije Kostov\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUNNREh1OGJXcWxaSEpjdUU1ejZCNENrNFlOZXZYUWs3T1JJYkdpTnd6N3NOZHk5V21DbmgwbWtWYURCdlVXOUdoWGRWNWZZS1lHMUFOM2drajVhM3RQMTQyaGY5OUxyNmQzZjJ0bDc3ZTJJejlBS3hyUHlmbEV2ZlMwT3lkR1dnSFhOZFc1aU9uRDNkZGtLZVhheXpRWnpjNUV1a2xqclpQcnNCMUFFeHhKTXBWMFhN?oc=5\nHáček: "
-  },
-  {
    "title": "Aleš Majer wins Chance Liga autumn coach vote with 7 votes as Mladá Boleslav sit third",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlM2pBNWZZRC1nd29aYUhTSGlaZVp5RHBCYTdKT0FiOVJwTmdKd3pKN1hQNF8xWGk0T1o1cEdtSE90TEstQlprS3VpcmFNbGs?oc=5",
    "outlets": "懂球帝",
@@ -3953,11 +3921,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejzajímavější tým ligy, smekl kouč Slavie. Teď Sršni cítí šanci skolit favorita\nZdroj: https://isport.blesk.cz/clanek/ostatni-basketbal/483629/nejzajimavejsi-tym-ligy-smekl-kouc-slavie-ted-srsni-citi-sanci-skolit-favorita.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T04:20:26.306692+00:00",
+ "updated": "2026-12-27T04:30:32.770244+00:00",
  "last_scan": {
-  "items": 234,
-  "stories": 19,
-  "new": 8,
+  "items": 235,
+  "stories": 22,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
