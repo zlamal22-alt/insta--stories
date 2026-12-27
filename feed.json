@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Official: Tegevajaro Miyazaki defender Shigeo Miyawaki undergoes surgery for right knee meniscus injury",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12cU5pM21kWFBxWC1qTVlUanFmSGJudkFkVmVhb2dkYlFLeWYxc1dMZ3dpUUpIWkZPYXRDRktsZ2p0RFRJVEtNVVlKblVNODNybWZKaVZCSQ?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, injury",
-   "pub": "2026-12-26T03:49:00+00:00",
-   "found": "2026-12-26T04:10:25.592642+00:00",
-   "age_found": 21,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Tegevajaro Miyazaki defender Shigeo Miyawaki undergoes surgery for right knee meniscus injury\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE12cU5pM21kWFBxWC1qTVlUanFmSGJudkFkVmVhb2dkYlFLeWYxc1dMZ3dpUUpIWkZPYXRDRktsZ2p0RFRJVEtNVVlKblVNODNybWZKaVZCSQ?oc=5\nHáček: "
-  },
-  {
    "title": "Nejvýraznější cizinec podzimu: polský Souček, strhující Uganďan i sparťan, který se rozjel",
    "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483457/nejvyraznejsi-cizinec-podzimu-polsky-soucek-strhujici-ugandan-i-spartan-ktery-se-rozjel.html",
    "outlets": "iSport",
@@ -4799,15 +4783,34 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rashford ends two-year wait for Man Utd goal - but no corner turned yet\nZdroj: https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Tottenham willing to meet release clause to sign £29m striker with 10 goals this season",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1pJblV6QjVKeUM0MEJzeUliVDMwcXNELXRoOUJsbXBfLTZLc0dNaWpZYm96Q2g0R1E3UE1PcFdrbVhQbktWOWF3Z3BJaUh1VnZNVXZLd1JYNHBqTGhBdjh3bUFXTXdpbVpIaTdXYWtXR2owZ2FOYUZScWVhMmx3V1FqUlFaMXdRZU5DX2pqdXZLVDgwbUZWUnRCZDRqUWs4di02Q1pGLXoycktxcnkwS3BjaEI0VGR6SllTMFFjdEdaZw?oc=5",
+   "outlets": "Spurs Web",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Tottenham",
+   "pub": "2026-12-27T21:25:35+00:00",
+   "found": "2026-12-27T21:30:40.807404+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tottenham willing to meet release clause to sign £29m striker with 10 goals this season\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1pJblV6QjVKeUM0MEJzeUliVDMwcXNELXRoOUJsbXBfLTZLc0dNaWpZYm96Q2g0R1E3UE1PcFdrbVhQbktWOWF3Z3BJaUh1VnZNVXZLd1JYNHBqTGhBdjh3bUFXTXdpbVpIaTdXYWtXR2owZ2FOYUZScWVhMmx3V1FqUlFaMXdRZU5DX2pqdXZLVDgwbUZWUnRCZDRqUWs4di02Q1pGLXoycktxcnkwS3BjaEI0VGR6SllTMFFjdEdaZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T21:20:25.574803+00:00",
+ "updated": "2026-12-27T21:30:40.807404+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 35,
-  "new": 6,
+  "items": 249,
+  "stories": 31,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
