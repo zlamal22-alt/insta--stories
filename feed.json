@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Official: Huddersfield owner Kevin Nagle converts £20.6m loan into equity",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hU0lyWFVicWVqdnQ5TXdEN1RicktRdE5FeXJFS1F1RWJOODZRS0dVT0tSZklSMUZ0Q3YwS3JUdmxhR01SNDBkSy1ORnY4NXV4NGlCd05ydw?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, velká částka",
-   "pub": "2026-12-26T02:37:00+00:00",
-   "found": "2026-12-26T03:00:39.141666+00:00",
-   "age_found": 24,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Huddersfield owner Kevin Nagle converts £20.6m loan into equity\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hU0lyWFVicWVqdnQ5TXdEN1RicktRdE5FeXJFS1F1RWJOODZRS0dVT0tSZklSMUZ0Q3YwS3JUdmxhR01SNDBkSy1ORnY4NXV4NGlCd05ydw?oc=5\nHáček: "
-  },
-  {
    "title": "Official: Tegevajaro Miyazaki defender Shigeo Miyawaki undergoes surgery for right knee meniscus injury",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12cU5pM21kWFBxWC1qTVlUanFmSGJudkFkVmVhb2dkYlFLeWYxc1dMZ3dpUUpIWkZPYXRDRktsZ2p0RFRJVEtNVVlKblVNODNybWZKaVZCSQ?oc=5",
    "outlets": "懂球帝",
@@ -4799,13 +4783,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Crystal Palace fight back to frustrate Arsenal in draw\nZdroj: https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606\nHáček: "
+  },
+  {
+   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd, Simon Stone",
+   "pub": "2026-12-27T21:11:37+00:00",
+   "found": "2026-12-27T21:20:25.574803+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rashford ends two-year wait for Man Utd goal - but no corner turned yet\nZdroj: https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-27T21:10:34.155366+00:00",
+ "updated": "2026-12-27T21:20:25.574803+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 33,
-  "new": 8,
+  "items": 253,
+  "stories": 35,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
