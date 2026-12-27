@@ -3967,13 +3967,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd transfer news: Manchester United scout a 25-year-old\nZdroj: https://news.google.com/rss/articles/CBMikwFBVV95cUxQNTF2enI5aDlISVRtbFF6V2dodC1jdnhXVGtYRWZLWTZMTG9adnJSbzNGdXJSaU5Wcmo4QWxWeDZfenM3QnFUOEk3WDdVSmpqNDNqQ2x3bkFybW5lRnJyZzl4WFNKeHdGMEFxbGQycUNNeWVzWENmNmpHWm1mR2V4Qng4Wk50SEh6TUNZazlTWklzZEk?oc=5\nHáček: "
+  },
+  {
+   "title": "Češi řídili výhru Bostonu, Zacha se dvakrát trefil. Dobeš slaví s Montrealem",
+   "url": "https://isport.blesk.cz/clanek/hokej-nhl/483615/nhl-online-hokej-je-zpatky-boston-hraje-proti-islanders-v-akci-take-vancouver-ci-vegas.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: český",
+   "pub": "2026-12-27T06:35:00+01:00",
+   "found": "2026-12-27T06:00:41.871556+00:00",
+   "age_found": 26,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Češi řídili výhru Bostonu, Zacha se dvakrát trefil. Dobeš slaví s Montrealem\nZdroj: https://isport.blesk.cz/clanek/hokej-nhl/483615/nhl-online-hokej-je-zpatky-boston-hraje-proti-islanders-v-akci-take-vancouver-ci-vegas.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T05:50:27.031994+00:00",
+ "updated": "2026-12-27T06:00:41.871556+00:00",
  "last_scan": {
-  "items": 238,
-  "stories": 23,
-  "new": 6,
+  "items": 236,
+  "stories": 21,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
