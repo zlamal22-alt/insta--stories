@@ -4079,12 +4079,28 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola chce zlomit prokletí. Rival už ale ví, jak na něj\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-vemola-chce-zlomit-prokleti-rival-uz-ale-vi-jak-na-nej-5602149\nHáček: "
+  },
+  {
+   "title": "Kinský má další nulu a sklidil chválu De Zerbiho. Trenér vyzdvihl jeho rozehrávku, trápí ho ale jiná věc",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVk03Y1ZnYnpLTFBUTWVVcUNQQ3d5UW82RTBibFFuck9hSmtpaVYwcDE2aXNqQTdlZGN0cmpFdlNINHUwZHhOWUprak9HT0xNZ3NtNGROMHMyZWpraFpvR185ejlzbndHdVp0ZGxjMzZ5dkdsZ2dOZGJoNWRKNUVKVVYxeUFqS3pPTjRiU0lKYjRBRTlPdVcyOEFoQlB5MXhQSXdmUnU3T2gycmtkSVRFNGs2U2I2Q0ozVVhJbDQ4QXI?oc=5",
+   "outlets": "inFOTBAL",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Kinský",
+   "pub": "2026-12-27T11:27:03+00:00",
+   "found": "2026-12-27T11:40:26.958274+00:00",
+   "age_found": 13,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinský má další nulu a sklidil chválu De Zerbiho. Trenér vyzdvihl jeho rozehrávku, trápí ho ale jiná věc\nZdroj: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVk03Y1ZnYnpLTFBUTWVVcUNQQ3d5UW82RTBibFFuck9hSmtpaVYwcDE2aXNqQTdlZGN0cmpFdlNINHUwZHhOWUprak9HT0xNZ3NtNGROMHMyZWpraFpvR185ejlzbndHdVp0ZGxjMzZ5dkdsZ2dOZGJoNWRKNUVKVVYxeUFqS3pPTjRiU0lKYjRBRTlPdVcyOEFoQlB5MXhQSXdmUnU3T2gycmtkSVRFNGs2U2I2Q0ozVVhJbDQ4QXI?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T11:30:33.392733+00:00",
+ "updated": "2026-12-27T11:40:26.958274+00:00",
  "last_scan": {
-  "items": 246,
-  "stories": 30,
+  "items": 251,
+  "stories": 33,
   "new": 4,
   "pushed": 0,
   "failed": [],
