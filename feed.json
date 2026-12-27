@@ -3999,13 +3999,29 @@
    "age_found": 16,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň řeší velké jméno: slovenský útočník dostal v Anglii svolení k odchodu\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483637/plzen-resi-velke-jmeno-slovensky-utocnik-dostal-v-anglii-svoleni-k-odchodu.html\nHáček: "
+  },
+  {
+   "title": "PSG Evening News (Dec 27): €80m bid planned for Kenan Yıldız",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LdFBGMWFHM2hOUWVlQ3c5Z3cyM2ZCV2hEOTc2T011TnNtRlRjaUhPS2kzY0NPRVhkR0l1dE9PVjRnVXFhQmpSN3hpT2VCQUNFQkVOc0F4dw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, PSG",
+   "pub": "2026-12-27T10:27:00+00:00",
+   "found": "2026-12-27T10:50:29.631140+00:00",
+   "age_found": 23,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG Evening News (Dec 27): €80m bid planned for Kenan Yıldız\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LdFBGMWFHM2hOUWVlQ3c5Z3cyM2ZCV2hEOTc2T011TnNtRlRjaUhPS2kzY0NPRVhkR0l1dE9PVjRnVXFhQmpSN3hpT2VCQUNFQkVOc0F4dw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T10:40:39.265085+00:00",
+ "updated": "2026-12-27T10:50:29.631140+00:00",
  "last_scan": {
-  "items": 257,
+  "items": 258,
   "stories": 34,
-  "new": 2,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
