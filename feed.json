@@ -4671,13 +4671,29 @@
    "age_found": 26,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník chystá změny v kádru. Na odchodu má být obránce Chaluš, má svolení k přestupu\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxOV21pX2hmbDhkdUhsaXpmVXJYVHdIcUJMQ1FvY1Fpa0Rwb0oxa1Z6aGtCZi1SWkdTZktMbndMUExjSWNiVk5hRjVvR3pHU183RlFGVnNIR052VFVDUmllQmZ5UV9pLTZWWDJpUEJtejY1NUNpNTFxTUVEN2s3WTJBYlduY0Q2YXRBSndxdkpudjI5ZU5oTk5tNFdpX0c2Rm5zaFZiU092S1dQRUk4dWJpeg?oc=5\nHáček: "
+  },
+  {
+   "title": "NBL: Slavia i Pardubice padly! Ústí a Písek si po Vánocích vyšlápli na ligové lídry",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWhnXzZxMEpvanJRb3dKWEZFaV81T25HeUxodVFKbWFRQWdGNFJ5R0ZDcS1yTWtNcnJ3c0dOUjNfZ1d6bnVIdnpOeDZ2cU5FX1NMQl8xenpYaWJ1X1U4TXdaVzN5dW1OZTZoekpUTnV1WEhUYjRaanVTbzZ4VnUtUlY4aGNZbklsaHBHN2pGanNXZmtYVEZyd0EtRjdkcXlUR01pWHNzdTE4eFV3a0w5Z2hYdjF3MUVKLXVzd2tPQU4zWlZPTkhTTU9n?oc=5",
+   "outlets": "iDNES.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-27T17:40:00+00:00",
+   "found": "2026-12-27T17:50:39.215492+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: NBL: Slavia i Pardubice padly! Ústí a Písek si po Vánocích vyšlápli na ligové lídry\nZdroj: https://news.google.com/rss/articles/CBMiygFBVV95cUxPTWhnXzZxMEpvanJRb3dKWEZFaV81T25HeUxodVFKbWFRQWdGNFJ5R0ZDcS1yTWtNcnJ3c0dOUjNfZ1d6bnVIdnpOeDZ2cU5FX1NMQl8xenpYaWJ1X1U4TXdaVzN5dW1OZTZoekpUTnV1WEhUYjRaanVTbzZ4VnUtUlY4aGNZbklsaHBHN2pGanNXZmtYVEZyd0EtRjdkcXlUR01pWHNzdTE4eFV3a0w5Z2hYdjF3MUVKLXVzd2tPQU4zWlZPTkhTTU9n?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T17:40:23.188325+00:00",
+ "updated": "2026-12-27T17:50:39.215492+00:00",
  "last_scan": {
-  "items": 276,
-  "stories": 42,
-  "new": 9,
+  "items": 262,
+  "stories": 35,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
