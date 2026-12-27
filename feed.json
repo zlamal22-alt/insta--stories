@@ -4671,13 +4671,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český útočník si podmaňuje Skotsko. Řeší se nová smlouva, ve hře je ale i bouře v kabině\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmxMRzJJbk5IMDJSaUowNUw4NGtNMXg4Y09UNDd5OFhIdzFNUi1wZWg3RVdJZ25JY3BlSW5mS2Uybk8zS1hJN0lYMjlvUGhOSG8xV21VVEQ3cmRDUm1LWldqcTVRQXF0YVliNkh5Q1o0RXRyRVJ4ZHJ0X3AxdVowZ1E2YWFQZHJlUE1QQzhTa2JhcUtpa3ZOUldXWldLSmotUmd1QnAtV0xHVUR0bDlKaDVrUkx2V1FwcWcyMFU1ZDZ2QQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-27T18:08:00+00:00",
+   "found": "2026-12-27T18:20:29.273798+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T18:10:32.090697+00:00",
+ "updated": "2026-12-27T18:20:29.273798+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 41,
-  "new": 12,
+  "items": 274,
+  "stories": 42,
+  "new": 14,
   "pushed": 0,
   "failed": [],
   "gemini": true
