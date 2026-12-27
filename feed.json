@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejtěžší zápas, jaký mohl chytat. Oršulák si v bráně zpíval, ale přišel o nulu\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483658/nejtezsi-zapas-jaky-mohl-chytat-orsulak-si-v-brane-zpival-ale-prisel-o-nulu.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T23:00:44.753373+00:00",
+ "updated": "2026-12-27T23:10:29.782581+00:00",
  "last_scan": {
-  "items": 249,
-  "stories": 27,
-  "new": 7,
+  "items": 258,
+  "stories": 30,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
