@@ -4159,13 +4159,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: “A scenario I don’t contemplate” – Moretto rules out Gimenez’s Milan return\nZdroj: https://news.google.com/rss/articles/CBMib0FVX3lxTE0zQk1lbzZSekNwbXV2NDF4bVJBZEJrSXZqYU9wR1NEQWNsTVFaaWYzZmNISk02SWwtTkVRM2QzdW0tZFhhWEhZdEhPWkk1WWx0YWM2ZVJiNFEyUjUtdzN0UTdwM3JyUWk2aTgwWEUzNNIBdEFVX3lxTE15dm9BWkxlQi1IWVNrNWk2VzMwU3YwRHliVi1MbUlzVG9VQmxTVDNPWDQ4NGdFVWFhZzhweFY1VFEtSnR6Y0JPWUwxVThfTkZMWXBwUlZTTVpyUk9MYTcyRmE1US1LYV96cEdycFNqMmQzS1B1?oc=5\nHáček: "
+  },
+  {
+   "title": "Fabrizio Romano confirms Man Utd contact for £33.5m Ligue 1 star",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOFBWaEltNVRVUXNzZGRVbGVyUWo1ZDdqaGZMLVp5WW1kVE4ybEwtXzQwdmZlMmVOOXZQNXhfblo0LWVTRnlsTW5zeWlIYW1ZSERUREZqN014bkhPRDZyVTdQTzF2Uk9iYWhNXy03QW5PaDdVbHJwVUc2NWQ3anlyWUtKTEhWVEFVSFFOQUgwQTRVODg3aVNnTG8yTDJLSWdvY1RZaFI5b0NaaFJvSTF6bE1qWkF3dw?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd, Fabrizio Romano",
+   "pub": "2026-12-27T12:10:49+00:00",
+   "found": "2026-12-27T12:20:26.062749+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano confirms Man Utd contact for £33.5m Ligue 1 star\nZdroj: https://news.google.com/rss/articles/CBMitgFBVV95cUxQOFBWaEltNVRVUXNzZGRVbGVyUWo1ZDdqaGZMLVp5WW1kVE4ybEwtXzQwdmZlMmVOOXZQNXhfblo0LWVTRnlsTW5zeWlIYW1ZSERUREZqN014bkhPRDZyVTdQTzF2Uk9iYWhNXy03QW5PaDdVbHJwVUc2NWQ3anlyWUtKTEhWVEFVSFFOQUgwQTRVODg3aVNnTG8yTDJLSWdvY1RZaFI5b0NaaFJvSTF6bE1qWkF3dw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T12:10:26.593184+00:00",
+ "updated": "2026-12-27T12:20:26.062749+00:00",
  "last_scan": {
-  "items": 263,
-  "stories": 40,
-  "new": 7,
+  "items": 262,
+  "stories": 43,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
