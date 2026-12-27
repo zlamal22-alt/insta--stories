@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Arsenal dealt major transfer blow over £100m Premier League attacker",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2g5bVNFRThCTkViNWo3UXJKa1p4QjdacS1NYzltMUlwT0N0bVZ3Sk10OEN6U3IxZUtucjlCN1Y5cmFtd09wcW53d1lLSEhQU3FUYklHcUhKd3lyU3VZUEdHYnZWVWU4OVp3VDN3Qi1FcjVVRzJ4TXhhU1Z0MUZ0TDZoWk0tenB0MkR1bU5LaDJ4elJFRktCLU45bWgwX0lCSmdSTFB0aG5ZdzF6b1E?oc=5",
-   "outlets": "now.arsenal",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Arsenal",
-   "pub": "2026-12-25T05:27:59+00:00",
-   "found": "2026-12-25T05:30:31.299385+00:00",
-   "age_found": 3,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal dealt major transfer blow over £100m Premier League attacker\nZdroj: https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2g5bVNFRThCTkViNWo3UXJKa1p4QjdacS1NYzltMUlwT0N0bVZ3Sk10OEN6U3IxZUtucjlCN1Y5cmFtd09wcW53d1lLSEhQU3FUYklHcUhKd3lyU3VZUEdHYnZWVWU4OVp3VDN3Qi1FcjVVRzJ4TXhhU1Z0MUZ0TDZoWk0tenB0MkR1bU5LaDJ4elJFRktCLU45bWgwX0lCSmdSTFB0aG5ZdzF6b1E?oc=5\nHáček: "
-  },
-  {
    "title": "Șumudică quits CFR Cluj after 11-point deduction as Simao Rocha nears free exit",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UeGo5LW03TDBIMmloX3lWc05YdlFSdUk1ZkFZX0ZKeEdsSlV1Sm05bFVFbjlNaDNwTF9RVi1rTERXTmJJNS1MaGViMU5GNlU?oc=5",
    "outlets": "懂球帝",
@@ -3887,15 +3871,33 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejzajímavější tým ligy, smekl kouč Slavie. Teď Sršni cítí šanci skolit favorita\nZdroj: https://isport.blesk.cz/clanek/ostatni-basketbal/483629/nejzajimavejsi-tym-ligy-smekl-kouc-slavie-ted-srsni-citi-sanci-skolit-favorita.html\nHáček: "
+  },
+  {
+   "title": "Transfer: Rashford open to Bayern Munich move as Man Utd make two demands",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHcyZXNWcUMwbHhVNXN3NEhlcEphUDB5QUZlX1RYYjBwNUNFdVZNLXdkekEyYXVJMUJIdnE1VW16dFZpOUk1bG1tV3NzeVFsYU1MWjk2Ylg3WmtvSnBFTzg4VVRheVhPT3Bjb2Y3Y0pHR29qWE5mYVVYbWFSU2xPT0xXOW9yX1k3RnpJeEJNcHdlazlnWjlfWkJwbEdkTVpqdVp5bEEya3E?oc=5",
+   "outlets": "Daily Post Nigeria",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Bayern",
+   "pub": "2026-12-27T05:25:40+00:00",
+   "found": "2026-12-27T05:30:34.782005+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer: Rashford open to Bayern Munich move as Man Utd make two demands\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHcyZXNWcUMwbHhVNXN3NEhlcEphUDB5QUZlX1RYYjBwNUNFdVZNLXdkekEyYXVJMUJIdnE1VW16dFZpOUk1bG1tV3NzeVFsYU1MWjk2Ylg3WmtvSnBFTzg4VVRheVhPT3Bjb2Y3Y0pHR29qWE5mYVVYbWFSU2xPT0xXOW9yX1k3RnpJeEJNcHdlazlnWjlfWkJwbEdkTVpqdVp5bEEya3E?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T05:20:26.677956+00:00",
+ "updated": "2026-12-27T05:30:34.782005+00:00",
  "last_scan": {
-  "items": 232,
-  "stories": 21,
-  "new": 4,
+  "items": 234,
+  "stories": 19,
+  "new": 6,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
