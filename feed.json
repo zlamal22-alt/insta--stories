@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-   "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-   "outlets": "The Guardian",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "velká částka, Liverpool, Arsenal",
-   "pub": "2026-12-25T22:30:05+00:00",
-   "found": "2026-12-25T22:50:27.505539+00:00",
-   "age_found": 20,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: De Zerbi says Tottenham must spend in January to keep up with competition\nZdroj: https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition\nHáček: "
-  },
-  {
    "title": "Romano denies Manchester United interest in Darwin Nunez",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZFlvelpEOUt3di15TVFpZ0dEVTlsSnJoSE9nS2prcU5MWEY2TXhoN3Bib0Z0c0JTeDhWRTQzM08tNU9ES2xiWmhNcVNXemVrcHkwbHZfRDhVMGNucUIxcHRQX2FYTFZsZGNqaUNjWWtWR2luZVd3a3pST2R1RkZSSGk2dGY2MFdJWUEzQ0prdFhVZzhUQm1v?oc=5",
    "outlets": "Operativ Məlumat Mərkəzi",
@@ -4799,13 +4783,29 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Česko – Lotyšsko 4:1. Drtivá střelecká převaha juniorů a souboj se skvělým brankářem\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483630/online-cesko-lotyssko-juniory-ceka-druhy-zapas-na-ms-zustanou-stoprocentni.html\nHáček: "
+  },
+  {
+   "title": "Inter weigh up Donnarumma move  - Monday's gossip",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC, BBC Sport",
+   "sources": 2,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool, Arsenal",
+   "pub": "2026-12-27T20:48:13+00:00",
+   "found": "2026-12-27T21:00:40.151219+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Inter weigh up Donnarumma move  - Monday's gossip\nZdroj: https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-27T20:50:29.065577+00:00",
+ "updated": "2026-12-27T21:00:40.151219+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 34,
-  "new": 8,
+  "items": 257,
+  "stories": 35,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
