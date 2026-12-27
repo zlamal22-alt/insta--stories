@@ -4511,13 +4511,45 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Alonso Keeps Gusto and Penders at Chelsea for January\nZdroj: https://news.google.com/rss/articles/CBMiYkFVX3lxTE43SUhNNkJVcmZNVGpJSVRYS01ORWxWbVFzaGFDYzBEcG9IYzZiWmhYcmNqQzhpczNGc3BvaWV4aEVWLW5uNmdXcTFTaldIMGtLMzhqMzlKYV9SVUtoUTRERUF3?oc=5\nHáček: "
+  },
+  {
+   "title": "Nottingham Forest Prepare £20m Bid for Leif Davis",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZM19CVERUcEQxX1AzZXRnVjRVZTF2Rnpja3l0RTlTN3pfeVpLZzBmcnppUld2RDVud2czall6Ymd6ckJFVDR2NkhwRE9YcmJLTjIyMEJnS0ZTYnQtWGh1WnJR?oc=5",
+   "outlets": "cwibc.co.id",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka",
+   "pub": "2026-12-27T15:42:14+00:00",
+   "found": "2026-12-27T15:50:26.028658+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nottingham Forest Prepare £20m Bid for Leif Davis\nZdroj: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZM19CVERUcEQxX1AzZXRnVjRVZTF2Rnpja3l0RTlTN3pfeVpLZzBmcnppUld2RDVud2czall6Ymd6ckJFVDR2NkhwRE9YcmJLTjIyMEJnS0ZTYnQtWGh1WnJR?oc=5\nHáček: "
+  },
+  {
+   "title": "PSG's transfer offer for Kenan Yıldız has been revealed! It could go down in Turkish football history",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3h4MFFCeXhpd3RxS2lDcmhodVlXNk1SYmxaYUxpQ3lOclAwVDFURkFDZzhELW9iV3phTFY3TlFVM3g3YXkwNXJaUHpPdnhnLXNOLTRfdkR2VWdvMmpCM2NCemlMR041a3hTTjBFZm1NN29vQ2lGNTRWeFQ4NjZOZG0zeG0?oc=5",
+   "outlets": "Haberler.com",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, PSG",
+   "pub": "2026-12-27T15:45:06+00:00",
+   "found": "2026-12-27T15:50:26.028658+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG's transfer offer for Kenan Yıldız has been revealed! It could go down in Turkish football history\nZdroj: https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3h4MFFCeXhpd3RxS2lDcmhodVlXNk1SYmxaYUxpQ3lOclAwVDFURkFDZzhELW9iV3phTFY3TlFVM3g3YXkwNXJaUHpPdnhnLXNOLTRfdkR2VWdvMmpCM2NCemlMR041a3hTTjBFZm1NN29vQ2lGNTRWeFQ4NjZOZG0zeG0?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T15:40:28.205693+00:00",
+ "updated": "2026-12-27T15:50:26.028658+00:00",
  "last_scan": {
-  "items": 267,
+  "items": 263,
   "stories": 48,
-  "new": 10,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
