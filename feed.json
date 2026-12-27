@@ -4015,13 +4015,29 @@
    "age_found": 58,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Kieran Tierney signs for Arsenal FC\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxORGw5OGNGZDNyZ1FZLWNCSnNjMTJCS2pScFF5aEVHcXJueUxmcS1lekdPS0s4ZndteUFCZG5tclBBTVo4OW1GY2pORndVTmZVTzVVZXRORks2d3RycFNlV1dRbkFlajZFZHdiQ0ItRDNaTGkzX3NiVHFGWWdJbWJyNWRLMWRlWGZDMDdDeVpkTVZpZHROSHdnNWFCVGhOMk5zdWpkTVdR?oc=5\nHáček: "
+  },
+  {
+   "title": "Report: Liverpool on alert as agent prepares for crucial talks with Barcelona",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDFzNUxSaW9UcXhRN2NheUJsWmpTUjJzR1JqZlZzMlc5Sk9xNzFMMTc5WmE5RDh6YkZHSGlxelh1bEM1aFFFc1dQT19RSUd6OWZTR3hBUGd5bEtva3ZkeVNxa20tOFF0aDQwSHZNS05JNUJnd2hJXy1Xbzdma1RxN0QzT2llSUdJN3VaOE1ieWwzOU8zU2hSWllEMTRWbnVUZXfSAacBQVVfeXFMTmh6dEhVcVZscWxXTnpfbGxNRGxNTm13eGlGSmtxdUtBR2xXeFlydHpkdnZrZGxZOUVhbUpNeVkzZ2luZUVWeE5kd081clh0c2FCZmpsOUJJb0V4d0sydFZWRmJhLXBSZkZBR0hGYS1pVmtHUTFlZ1UtLVpTbVFDeGRGZUFaaE5Oemd5TWVLbjVheXhQR25XU1dGenJwRkNrckVnSzVzYm8?oc=5",
+   "outlets": "CaughtOffside",
+   "sources": 1,
+   "score": 40,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Barcelona, Liverpool",
+   "pub": "2026-12-27T06:29:06+00:00",
+   "found": "2026-12-27T06:50:26.466845+00:00",
+   "age_found": 21,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Report: Liverpool on alert as agent prepares for crucial talks with Barcelona\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDFzNUxSaW9UcXhRN2NheUJsWmpTUjJzR1JqZlZzMlc5Sk9xNzFMMTc5WmE5RDh6YkZHSGlxelh1bEM1aFFFc1dQT19RSUd6OWZTR3hBUGd5bEtva3ZkeVNxa20tOFF0aDQwSHZNS05JNUJnd2hJXy1Xbzdma1RxN0QzT2llSUdJN3VaOE1ieWwzOU8zU2hSWllEMTRWbnVUZXfSAacBQVVfeXFMTmh6dEhVcVZscWxXTnpfbGxNRGxNTm13eGlGSmtxdUtBR2xXeFlydHpkdnZrZGxZOUVhbUpNeVkzZ2luZUVWeE5kd081clh0c2FCZmpsOUJJb0V4d0sydFZWRmJhLXBSZkZBR0hGYS1pVmtHUTFlZ1UtLVpTbVFDeGRGZUFaaE5Oemd5TWVLbjVheXhQR25XU1dGenJwRkNrckVnSzVzYm8?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T06:40:27.617732+00:00",
+ "updated": "2026-12-27T06:50:26.466845+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 24,
-  "new": 2,
+  "items": 239,
+  "stories": 22,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
