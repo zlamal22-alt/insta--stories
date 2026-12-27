@@ -3889,13 +3889,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich eye Marcus Rashford as Harry Kane injury leaves attack short\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sLVJ2by1rdkFrejlqYi1xbFp3T1hiT2k5X3ZzTWdqYnE2VE4wb3dlOGRqSlhmeW84NDVPZVRuYUxJbmJwdFVacndRWEFTeGc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T03:50:25.671316+00:00",
+ "updated": "2026-12-27T04:00:41.499971+00:00",
  "last_scan": {
-  "items": 225,
-  "stories": 8,
-  "new": 2,
+  "items": 227,
+  "stories": 10,
+  "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
