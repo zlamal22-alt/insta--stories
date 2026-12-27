@@ -4623,13 +4623,29 @@
    "age_found": 25,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Přestupy v extralize ONLINE: Olomouc získala finského juniorského vicemistra světa\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/301460/prestupy-v-extralize-online-kladno-reaguje-na-marodku-zkousi-kanadskeho-utocnika.html\nHáček: "
+  },
+  {
+   "title": "Poslední tým extraligy Olomouc posílil finský útočník Väisänen",
+   "url": "https://www.sport.cz/clanek/hokej-extraliga-posledni-tym-extraligy-olomouc-posilil-finsky-utocnik-vaisanen-5602173",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Olomouc",
+   "pub": "2026-12-27T17:12:01+01:00",
+   "found": "2026-12-27T16:20:36.554270+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poslední tým extraligy Olomouc posílil finský útočník Väisänen\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-posledni-tym-extraligy-olomouc-posilil-finsky-utocnik-vaisanen-5602173\nHáček: "
   }
  ],
- "updated": "2026-12-27T16:10:26.138325+00:00",
+ "updated": "2026-12-27T16:20:36.554270+00:00",
  "last_scan": {
-  "items": 267,
-  "stories": 50,
-  "new": 9,
+  "items": 260,
+  "stories": 45,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
