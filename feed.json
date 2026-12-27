@@ -3871,12 +3871,28 @@
    "age_found": 45,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Steven Bergwijn signs for Tottenham\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxQVlp5MkV1X09ZYjZXN1hlc3ZzVHdHV3JXeFV3SkQ4bkFyVjR5QVR2YWlKLVJZT1dNRDJrVGVidHVpX09UNjRLWWpwQ2dxMVNObU11TVE5WVl4dm1XdE5ZZC1EZW55azhNX09hYlVFMkt3c0Fkd1NJazJ1SXVqQWVBN2EzSm1ncGQzaWdBZk1xa1FPcGlMMVNTM05n?oc=5\nHáček: "
+  },
+  {
+   "title": "Bayern Munich eye Marcus Rashford as Harry Kane injury leaves attack short",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sLVJ2by1rdkFrejlqYi1xbFp3T1hiT2k5X3ZzTWdqYnE2VE4wb3dlOGRqSlhmeW84NDVPZVRuYUxJbmJwdFVacndRWEFTeGc?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 50,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "leaves, Bayern, Kane",
+   "pub": "2026-12-27T03:32:00+00:00",
+   "found": "2026-12-27T03:50:25.671316+00:00",
+   "age_found": 18,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich eye Marcus Rashford as Harry Kane injury leaves attack short\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sLVJ2by1rdkFrejlqYi1xbFp3T1hiT2k5X3ZzTWdqYnE2VE4wb3dlOGRqSlhmeW84NDVPZVRuYUxJbmJwdFVacndRWEFTeGc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T03:40:26.392536+00:00",
+ "updated": "2026-12-27T03:50:25.671316+00:00",
  "last_scan": {
-  "items": 224,
-  "stories": 7,
+  "items": 225,
+  "stories": 8,
   "new": 2,
   "pushed": 0,
   "failed": [],
