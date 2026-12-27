@@ -4465,13 +4465,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bakrar: Rijeka director says no official bid for Ahly forward\nZdroj: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSUhkYTFsakdSSVZCVmE2YTVZbnJ4amZzSXV4Q0N3czhERzBMUTlJU2g3NW9tUm11cUhENjFmM3VBSVJrTk5DM1U0Tms?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T15:20:30.281203+00:00",
+ "updated": "2026-12-27T15:30:32.558006+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 37,
-  "new": 5,
+  "items": 256,
+  "stories": 35,
+  "new": 6,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)"
+  ],
   "gemini": true
  }
 }
