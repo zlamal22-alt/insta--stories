@@ -4687,13 +4687,45 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5\nHáček: "
+  },
+  {
+   "title": "Rashford scores as Man Utd win to move out of drop zone",
+   "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+   "outlets": "Sky Sports",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd, Sky Sports",
+   "pub": "2026-12-27T18:30:00+00:00",
+   "found": "2026-12-27T18:40:29.282287+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rashford scores as Man Utd win to move out of drop zone\nZdroj: https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611\nHáček: "
+  },
+  {
+   "title": "SESTŘIHY: Kinský má sedmé čisté konto, Horníček inkasoval. United už nejsou poslední",
+   "url": "https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 45,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Kinský, Liverpool",
+   "pub": "2026-12-27T19:25:00+01:00",
+   "found": "2026-12-27T18:40:29.282287+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: SESTŘIHY: Kinský má sedmé čisté konto, Horníček inkasoval. United už nejsou poslední\nZdroj: https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html\nHáček: "
   }
  ],
- "updated": "2026-12-27T18:30:38.145438+00:00",
+ "updated": "2026-12-27T18:40:29.282287+00:00",
  "last_scan": {
   "items": 276,
-  "stories": 44,
-  "new": 3,
+  "stories": 45,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
