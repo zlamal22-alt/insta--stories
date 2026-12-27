@@ -4271,12 +4271,28 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Chelsea hraje na Coventry, pak v akci United. Večer nastoupí Arsenal\nZdroj: https://news.google.com/rss/articles/CBMiywFBVV95cUxOWVRRLUp6b09wcnZCOGQtazhCZVJzRXdyMDEteUptX1B4cFRPZDRNYm8xYjJnMEc4OG16MzU5WkQ1eXR3em9kQzIzbzRoTGh2NHRmQldFdWJkejNGLXJCN1plOFk0SGtWYXVNY1hJbzhlMkk2ZWVibDRUMjVCQTVtT3YtdHMwdmNsLWloS3BORFBWNnI5Rjk3S2lVTktvemNyQTBLZVdHMGVrajduT0pyRWpvMDJ1THNpb2dEeFFtQWg2dGpBUEJUNUxLMA?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool hold Balde 'talks' - Iraola 'appreciates' Barca left-back",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3dzc2tmLW16Zy1PMTV2RWJkME1XQzdlZHFnNS02M0lFN2Jyam8xWVVWb0xhRzRBTnpSdW1zZW84YjYtZ21zaWJraHFqUWYxajBZNzhsY2lqSWF5MlViNHZicEFINm0tZXBTZUZDRXhkemlfSEVsWGNiSWtnTFAyNUpGdXhLMnNPT0E?oc=5",
+   "outlets": "This Is Anfield",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool",
+   "pub": "2026-12-27T14:08:14+00:00",
+   "found": "2026-12-27T14:10:26.531806+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool hold Balde 'talks' - Iraola 'appreciates' Barca left-back\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3dzc2tmLW16Zy1PMTV2RWJkME1XQzdlZHFnNS02M0lFN2Jyam8xWVVWb0xhRzRBTnpSdW1zZW84YjYtZ21zaWJraHFqUWYxajBZNzhsY2lqSWF5MlViNHZicEFINm0tZXBTZUZDRXhkemlfSEVsWGNiSWtnTFAyNUpGdXhLMnNPT0E?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T14:00:41.044422+00:00",
+ "updated": "2026-12-27T14:10:26.531806+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 36,
+  "items": 258,
+  "stories": 37,
   "new": 5,
   "pushed": 0,
   "failed": [],
