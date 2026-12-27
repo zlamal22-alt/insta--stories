@@ -3951,13 +3951,45 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXhqeXJuRVZycjA5Smp0ZUJCZzNyd0U5bmpWOTVZdHduZFZDZFFpWHV0aFpnd1V0dGNmMGRzVkVCR04ybWJiaVlyM2VxQ25fTVdCR2wwLUdtZTlvenpYQ0hRcmg1dXpGSlpaTFdsUjVFbkZvWUJFVUxwZXFNRzQxMUY3Q0hVQ2M0d2c?oc=5\nHáček: "
+  },
+  {
+   "title": "Man Utd given green light to pursue €30m Calvin Bassey alternative",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2FFc1l5YU1rYmVIbEFwVHVOdVhPVmM5V0xaSXJ6d2lCLXRCdzJHWUhmTjg3WVdiODY5aERKS182LVJ6b3ZLYWhLcE5KY0xhUU1JS1hCNHlybWxnd2c4QkFGOUtGQmVlcFhXc2dLbE9GSkhDTWI0S1VIczZUMFZlaVkxczZCTHBoUXE1MXhkNEhiZ1FkX0ZpY1d1WC1aaFRyY3drWEFmUHpVNVJZbjROcUpURzBjS0NYc2xiVU1YRVZVcjEzWE81OGU1eVJjN1lnNXdXUlJJNmNoeFI0OGc?oc=5",
+   "outlets": "FootballTransfers.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd",
+   "pub": "2026-12-27T10:10:00+00:00",
+   "found": "2026-12-27T10:20:25.525465+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd given green light to pursue €30m Calvin Bassey alternative\nZdroj: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2FFc1l5YU1rYmVIbEFwVHVOdVhPVmM5V0xaSXJ6d2lCLXRCdzJHWUhmTjg3WVdiODY5aERKS182LVJ6b3ZLYWhLcE5KY0xhUU1JS1hCNHlybWxnd2c4QkFGOUtGQmVlcFhXc2dLbE9GSkhDTWI0S1VIczZUMFZlaVkxczZCTHBoUXE1MXhkNEhiZ1FkX0ZpY1d1WC1aaFRyY3drWEFmUHpVNVJZbjROcUpURzBjS0NYc2xiVU1YRVZVcjEzWE81OGU1eVJjN1lnNXdXUlJJNmNoeFI0OGc?oc=5\nHáček: "
+  },
+  {
+   "title": "Only £25m: Man Utd Preparing January Move For Former Premier League Defender",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DWEc5d1NpdjVrTG9RbFNiUy05SlU2am5RN2JjME9FWVBjVFN3bnN3ZjZaVlptUXVKYUFvYkdmS2xyVXUyRXp4ZXQwN251QXhwRmxIamRjNnJiTTNqY0FMNFZhQUZrT21iWm1falRwQUdZb1hNLVdCUkVMcmw?oc=5",
+   "outlets": "GiveMeSport",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd",
+   "pub": "2026-12-27T10:15:13+00:00",
+   "found": "2026-12-27T10:20:25.525465+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Only £25m: Man Utd Preparing January Move For Former Premier League Defender\nZdroj: https://news.google.com/rss/articles/CBMifEFVX3lxTE9DWEc5d1NpdjVrTG9RbFNiUy05SlU2am5RN2JjME9FWVBjVFN3bnN3ZjZaVlptUXVKYUFvYkdmS2xyVXUyRXp4ZXQwN251QXhwRmxIamRjNnJiTTNqY0FMNFZhQUZrT21iWm1falRwQUdZb1hNLVdCUkVMcmw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T10:10:26.305055+00:00",
+ "updated": "2026-12-27T10:20:25.525465+00:00",
  "last_scan": {
   "items": 263,
-  "stories": 45,
-  "new": 6,
+  "stories": 40,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
