@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Why Antonin Kinsky refuses to dwell on Hull City blunder before Bournemouth",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1nV3ZOX21kVXpwTzdEY1A3TWc2ajNsMnlGbWNOcVgzQV90OHM4NnNpX2t0VEhwTXNVZ1hIOGp2WGh3a3QyaGgyQTVMZVlZNzVuRFFZNlNpeGlrcENiV182aGlMZ053QUlYZzdHSEQwQS1pZTV5QklGeEplMjVJSmRQY285VVRSQWJCeTRhUFowU1RKWlR0MjRzWWE1eXV0eUE?oc=5",
-   "outlets": "To The Lane And Back",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Kinsky",
-   "pub": "2026-12-25T00:35:00+00:00",
-   "found": "2026-12-25T00:50:40.131721+00:00",
-   "age_found": 16,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Why Antonin Kinsky refuses to dwell on Hull City blunder before Bournemouth\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxNeS1nV3ZOX21kVXpwTzdEY1A3TWc2ajNsMnlGbWNOcVgzQV90OHM4NnNpX2t0VEhwTXNVZ1hIOGp2WGh3a3QyaGgyQTVMZVlZNzVuRFFZNlNpeGlrcENiV182aGlMZ053QUlYZzdHSEQwQS1pZTV5QklGeEplMjVJSmRQY285VVRSQWJCeTRhUFowU1RKWlR0MjRzWWE1eXV0eUE?oc=5\nHáček: "
-  },
-  {
-   "title": "Tomás Aranda becomes Argentina's most valuable player at €20m as Juventus and Arsenal circle",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UE5rRjV6MXp6QUMzd2d3WEk2N2xydDNSeE9GSmtfdG1wbExzNFNBVk5PLVhpR3lyanNCck5fLXZOQVFoUFBUbHVCRFF3STQ?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 48,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Arsenal, Juventus",
-   "pub": "2026-12-25T00:47:00+00:00",
-   "found": "2026-12-25T01:00:40.322000+00:00",
-   "age_found": 14,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tomás Aranda becomes Argentina's most valuable player at €20m as Juventus and Arsenal circle\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4UE5rRjV6MXp6QUMzd2d3WEk2N2xydDNSeE9GSmtfdG1wbExzNFNBVk5PLVhpR3lyanNCck5fLXZOQVFoUFBUbHVCRFF3STQ?oc=5\nHáček: "
-  },
-  {
    "title": "Man Utd, AC Milan and Juventus eye Monaco striker Folarin Balogun in January",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55WEJUcThzSjlONzJ2clA1c20yT1preGYwSXhmelA1MmNkaDlhdXFsQUg3NGd2VjUwd2xuSEp4ZmR3SkdVVTZZSDlCMUJTNzQ?oc=5",
    "outlets": "懂球帝",
@@ -3841,11 +3809,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich Prepared to Offer Key Man Utd Attacker Escape Route in January—Report\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlc5Rm0wVjJzVVpBV0VmMWJMcU9zREtLRXRpc3VvOXRRc2gxN2JKUmZINHNISmc1bWVBNHdkRlBsVlNydWcydnRpbVJwbzRVanpzV3lEdWNXQmplY3RKdWdwbjRKZ0RRWmQ1QlFvcHhvN2lVeDl5aWVLVFNWUk0tSTJzLUdaYlhDYjZva0VYeXZuekg5NlJzaEJ3cFFTUlp1?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T00:50:25.024557+00:00",
+ "updated": "2026-12-27T01:00:42.364676+00:00",
  "last_scan": {
-  "items": 223,
-  "stories": 9,
-  "new": 0,
+  "items": 224,
+  "stories": 10,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
