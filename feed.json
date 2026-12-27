@@ -4655,15 +4655,33 @@
    "age_found": 22,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172\nHáček: "
+  },
+  {
+   "title": "João Pedro hat-trick sends Chelsea past Coventry 3-1",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamNKWVRuMmNxQmdsdnkyUnJDSmdzbGJKeVA2MUUzNURVb0ZueUxua3dkYWZ0YmtZSXc3QnZXSEg3cGlxbFg5N1Vxb2lqVFNDU1l3bXA4V290Sll5NGdaSnJqUEVDb25TemxSZmNmcUxoNktJV3JDaVJXdVJOcGZFODM3eUFsc3QyZlc5a1dRN3pNdld4UVVKQ2VjZw?oc=5",
+   "outlets": "Sky Sports, The Guardian, Tu Futbolero",
+   "sources": 3,
+   "score": 48,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Chelsea, Sky Sports, 3 zdroje najednou",
+   "pub": "2026-12-27T16:00:00+00:00",
+   "found": "2026-12-27T16:40:24.259734+00:00",
+   "age_found": 29,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: João Pedro hat-trick sends Chelsea past Coventry 3-1\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxNamNKWVRuMmNxQmdsdnkyUnJDSmdzbGJKeVA2MUUzNURVb0ZueUxua3dkYWZ0YmtZSXc3QnZXSEg3cGlxbFg5N1Vxb2lqVFNDU1l3bXA4V290Sll5NGdaSnJqUEVDb25TemxSZmNmcUxoNktJV3JDaVJXdVJOcGZFODM3eUFsc3QyZlc5a1dRN3pNdld4UVVKQ2VjZw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-27T16:30:32.681376+00:00",
+ "updated": "2026-12-27T16:40:24.259734+00:00",
  "last_scan": {
-  "items": 264,
-  "stories": 48,
-  "new": 6,
+  "items": 271,
+  "stories": 46,
+  "new": 11,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Florian Plettenberg\" (HTTPError)"
+  ],
   "gemini": true
  }
 }
