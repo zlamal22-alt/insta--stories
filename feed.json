@@ -4801,13 +4801,20 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: David Raya handed official award after brilliant year at Arsenal\nZdroj: https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWQzREEyd3NqUjFyOHVCMWt0MWpyWXV2TnNPd3h6TVJENE92UlIzOFNGMXFUcEJlOXRrS2dUU01LQm5RMThmT3VGUmlINTNWd0RzNENoUmtwQTBsYWZ0Z2g2cXM1WGVlTExqNERvM0dUajdaXzRfeHhoSGIyX0k4am9rSlB0Q0REWEhDV0FpY2NoZldjTkVqUVN0NnhpMi1Zcm00ZFJsQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T16:50:23.649542+00:00",
+ "updated": "2026-12-28T17:01:01.421306+00:00",
  "last_scan": {
-  "items": 297,
-  "stories": 66,
-  "new": 11,
+  "items": 262,
+  "stories": 43,
+  "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: fotbal přestup (HTTPError)",
+   "GN: Chance liga (HTTPError)",
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
+  ],
   "gemini": true
  }
 }
