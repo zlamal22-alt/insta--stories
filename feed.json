@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Official apologises to incensed Liverpool boss Iraola over Hull goal controversy",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpjTlRFOGVKTHhFQmdDa3RpTXRWTkVhSERHeGNzUmgtcVRqWTJGTTE3d3c5NUlfZXltN0JlbFpOTllxRmxxRzFPVW05ME50SXp1Y0xKZlA1NTIyQnM2S09TUkFuQzA1d245LW5qQ3l2dDI0cHlQbExyd3Z1aDJpX3NveUVXa3doeFdkUThjREQ1VEg0?oc=5",
-   "outlets": "talkSPORT",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, Liverpool",
-   "pub": "2026-12-26T22:55:30+00:00",
-   "found": "2026-12-26T23:20:23.717754+00:00",
-   "age_found": 25,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official apologises to incensed Liverpool boss Iraola over Hull goal controversy\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxOUnpjTlRFOGVKTHhFQmdDa3RpTXRWTkVhSERHeGNzUmgtcVRqWTJGTTE3d3c5NUlfZXltN0JlbFpOTllxRmxxRzFPVW05ME50SXp1Y0xKZlA1NTIyQnM2S09TUkFuQzA1d245LW5qQ3l2dDI0cHlQbExyd3Z1aDJpX3NveUVXa3doeFdkUThjREQ1VEg0?oc=5\nHáček: "
-  },
-  {
    "title": "Myslel jsem, že půjdu ven, řekl o faulu Nestrašil. První útok inkasoval, pak se rozstřílel",
    "url": "https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483631/myslel-jsem-ze-pujdu-ven-rekl-o-faulu-nestrasil-prvni-utok-inkasoval-pak-se-rozstrilel.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vinicius Júnior at PSG, the lights are red\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxQcTF2WU5hUVh3MndXbEFoTTlhcUY1VGxJNG1Ib1g4NEl3dVp0ak9OZmkzRWRZdWx4eXdBRGlKYXZxT0FtTnhudFNUaDc0Y3Jzc19CbFkzU2ZXSW54Y0RjX2pKUWk0MUNxY3RMSE9hMlNYbk80ZzlhaFdPZnFlTE1fM3gwSUN4UnNkZ0xzQ3hHUQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Transfer Centre LIVE! Football transfer news, updates and rumours",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVFldEhXcW5xMVFYbUphMG9PVWwwV0JIdGlSWmRuX2IwTTE1MldfY1ZFZjJlNkMzOFBOa1A1UkJwR3VOU1Q5RDVPY183UWFBeVJ6TjJQZUZ2Q3ZpdlZ5MUlBS3YzdkoxS21GUC1QR3FSc1FuM055aU5HdVNWWHhYb0dtNDN6OGJOTWJ2S2w4RXU3Ynk3QU9pU3hwNEZFU0VxSmJvcFNBYUVFaUt2OUc0OGFB?oc=5",
+   "outlets": "247Sports, Sky Sports",
+   "sources": 2,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Sky Sports",
+   "pub": "2026-12-28T22:58:58+00:00",
+   "found": "2026-12-28T23:00:42.107274+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer Centre LIVE! Football transfer news, updates and rumours\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxOdVFldEhXcW5xMVFYbUphMG9PVWwwV0JIdGlSWmRuX2IwTTE1MldfY1ZFZjJlNkMzOFBOa1A1UkJwR3VOU1Q5RDVPY183UWFBeVJ6TjJQZUZ2Q3ZpdlZ5MUlBS3YzdkoxS21GUC1QR3FSc1FuM055aU5HdVNWWHhYb0dtNDN6OGJOTWJ2S2w4RXU3Ynk3QU9pU3hwNEZFU0VxSmJvcFNBYUVFaUt2OUc0OGFB?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T22:50:25.168239+00:00",
+ "updated": "2026-12-28T23:00:42.107274+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 25,
-  "new": 2,
+  "items": 253,
+  "stories": 19,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
