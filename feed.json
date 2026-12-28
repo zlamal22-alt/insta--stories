@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Zbytečný zkrat, český útočník už se viděl v kabině. Soupeři se omluvil",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-zbytecny-zkrat-cesky-utocnik-uz-se-videl-v-kabine-souperi-se-omluvil-5602126",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 69,
-   "fmt": "reel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, trest, český úhel: český",
-   "pub": "2026-12-26T23:21:53+01:00",
-   "found": "2026-12-26T22:30:35.719020+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zbytečný zkrat, český útočník už se viděl v kabině. Soupeři se omluvil\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zbytecny-zkrat-cesky-utocnik-uz-se-videl-v-kabine-souperi-se-omluvil-5602126\nHáček: "
-  },
-  {
    "title": "El Ahly Cairo officially deny Al Taawoun talks and reject Emam Ashour loan",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55Ml9ScW10ei1oVDhmV09ScW96MXVjaWpLUm5VMV9lanJ5RjBCd0NHeWs3M1NpTlJ0WHRWY0pxZFlJQWMtUDdNeFRiTU9FU3YwZGZKenR3TQ?oc=5",
    "outlets": "懂球帝",
@@ -4799,13 +4783,29 @@
    "age_found": 58,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta vládne anketě zklamání podzimu, ztrácí 15 bodů na Slavii a v poháru skončila v osmifinále\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Gcm9sVTZLUDlUdndaRGNOUDI3bW5ab0xUcmQ4QkhkR2gzM0dNeFRWVFVXOHlSQ29BdnpKRXNlUEVVV0JuUU9vdHZhblRFSEE?oc=5\nHáček: "
+  },
+  {
+   "title": "Fabrizio Romano confirms Man Utd transfer blow as Arsenal face €100m hijack: FT Recap",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzY0R3FrQ2FxTFRyMEY1d1ZqN0RDNW9QaTdQMGdYeWlOZTJtaFRWUGczaWJaYnFHNUVsdzhNbGtiallZNkwzdUNZRU5ITThNLUsyT2FEOXl0SWR0NERyLVFVQnFaaDJxWG5VQkI2ZHlMS25Rb0p2VXpITnI0UXlEMXZaYzdFUkhqNEpiUTQ0bVpoNHRuOXFDRXVfT0pTNDhmbzlGT1BDS3FYc3FraVFxX29aaHYxWXk3T3FiWUprajdzenAtdGFjOVExREFreTFvQVFQcVEwU3dhNEdfaG9CR0FsYmJtTndkamw2djln?oc=5",
+   "outlets": "footballtransfers.com",
+   "sources": 1,
+   "score": 60,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd, Arsenal",
+   "pub": "2026-12-28T21:01:00+00:00",
+   "found": "2026-12-28T21:10:25.156008+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano confirms Man Utd transfer blow as Arsenal face €100m hijack: FT Recap\nZdroj: https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzY0R3FrQ2FxTFRyMEY1d1ZqN0RDNW9QaTdQMGdYeWlOZTJtaFRWUGczaWJaYnFHNUVsdzhNbGtiallZNkwzdUNZRU5ITThNLUsyT2FEOXl0SWR0NERyLVFVQnFaaDJxWG5VQkI2ZHlMS25Rb0p2VXpITnI0UXlEMXZaYzdFUkhqNEpiUTQ0bVpoNHRuOXFDRXVfT0pTNDhmbzlGT1BDS3FYc3FraVFxX29aaHYxWXk3T3FiWUprajdzenAtdGFjOVExREFreTFvQVFQcVEwU3dhNEdfaG9CR0FsYmJtTndkamw2djln?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T21:00:42.383821+00:00",
+ "updated": "2026-12-28T21:10:25.156008+00:00",
  "last_scan": {
-  "items": 274,
+  "items": 268,
   "stories": 35,
-  "new": 5,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
