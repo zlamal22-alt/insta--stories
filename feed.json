@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "El Ahly Cairo officially deny Al Taawoun talks and reject Emam Ashour loan",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55Ml9ScW10ei1oVDhmV09ScW96MXVjaWpLUm5VMV9lanJ5RjBCd0NHeWs3M1NpTlJ0WHRWY0pxZFlJQWMtUDdNeFRiTU9FU3YwZGZKenR3TQ?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně",
-   "pub": "2026-12-26T22:10:00+00:00",
-   "found": "2026-12-26T22:30:35.719020+00:00",
-   "age_found": 21,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: El Ahly Cairo officially deny Al Taawoun talks and reject Emam Ashour loan\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE55Ml9ScW10ei1oVDhmV09ScW96MXVjaWpLUm5VMV9lanJ5RjBCd0NHeWs3M1NpTlJ0WHRWY0pxZFlJQWMtUDdNeFRiTU9FU3YwZGZKenR3TQ?oc=5\nHáček: "
-  },
-  {
    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
    "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport, Sky Sports",
@@ -4799,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano confirms Man Utd transfer blow as Arsenal face €100m hijack: FT Recap\nZdroj: https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQzY0R3FrQ2FxTFRyMEY1d1ZqN0RDNW9QaTdQMGdYeWlOZTJtaFRWUGczaWJaYnFHNUVsdzhNbGtiallZNkwzdUNZRU5ITThNLUsyT2FEOXl0SWR0NERyLVFVQnFaaDJxWG5VQkI2ZHlMS25Rb0p2VXpITnI0UXlEMXZaYzdFUkhqNEpiUTQ0bVpoNHRuOXFDRXVfT0pTNDhmbzlGT1BDS3FYc3FraVFxX29aaHYxWXk3T3FiWUprajdzenAtdGFjOVExREFreTFvQVFQcVEwU3dhNEdfaG9CR0FsYmJtTndkamw2djln?oc=5\nHáček: "
+  },
+  {
+   "title": "Man Utd transfer news: Romano reacts to claim about Pochettino’s desire to sign Conor Gallagher from Tottenham",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGVVeVNOZ0FVQjFRRzZuamYwUGxrX2hCcXZxcTIzVGVJbVA1bUE3blNkS2hCU094dnI5V1lWVXNmeWMwMm9GUnlRQ3AyR0MxUWkxbzN4U3Z2YWFKT2t0SjcxTFJuSWd4UzhHRERLWjFEN3ZuTVFKWkJtVVpaVVFNTGNXUDNLQzZKNENreFFKMWoxRkR4dU1XcjRsRjdFLXE5LTRnTVNpRGRuZExRTnZISlN0NGJ1M3NGNzFmX0hhZDM?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Tottenham, Romano",
+   "pub": "2026-12-28T21:26:16+00:00",
+   "found": "2026-12-28T21:30:35.610306+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd transfer news: Romano reacts to claim about Pochettino’s desire to sign Conor Gallagher from Tottenham\nZdroj: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGVVeVNOZ0FVQjFRRzZuamYwUGxrX2hCcXZxcTIzVGVJbVA1bUE3blNkS2hCU094dnI5V1lWVXNmeWMwMm9GUnlRQ3AyR0MxUWkxbzN4U3Z2YWFKT2t0SjcxTFJuSWd4UzhHRERLWjFEN3ZuTVFKWkJtVVpaVVFNTGNXUDNLQzZKNENreFFKMWoxRkR4dU1XcjRsRjdFLXE5LTRnTVNpRGRuZExRTnZISlN0NGJ1M3NGNzFmX0hhZDM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T21:27:25.195334+00:00",
+ "updated": "2026-12-28T21:30:35.610306+00:00",
  "last_scan": {
-  "items": 268,
-  "stories": 39,
-  "new": 2,
+  "items": 267,
+  "stories": 38,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
