@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liberec prodloužil smlouvu s trenérem Kudrnou",
-   "url": "https://www.sport.cz/clanek/hokej-extraliga-liberec-prodlouzil-smlouvu-s-trenerem-kudrnou-5601079",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Liberec",
-   "pub": "2026-12-26T13:33:30+01:00",
-   "found": "2026-12-26T12:40:31.295147+00:00",
-   "age_found": 7,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liberec prodloužil smlouvu s trenérem Kudrnou\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-liberec-prodlouzil-smlouvu-s-trenerem-kudrnou-5601079\nHáček: "
-  },
-  {
    "title": "ONLINE: Premier League pokračuje, v akci Aston Villa, pak hrají Kinský i Horníček",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWdmOXVOZ2VDdDV4V0hFbG1EeW5xR2lyd1RaSkVJMjNmanBnSEg2Wnktd3U4NWhWaXllWTZkTG9mMGJydG8zQ3I1REZ0b0hiWlFJVFFKdW1DUk5TaWdWbHRtTnhGemh1YXJLZFJidVhVckdkcG5JMVBVN3ItV1R6SVplV0JtblVINm9GNllXcnhRTHBmQ1BfWDZwcWFtN25HZ0dpWEVjV2d0SEduM19pWGx5YnEtSjJq?oc=5",
    "outlets": "iDNES.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd and PSG exchange ‘calls’ for shock transfer – ‘if not January, it will be the summer’\nZdroj: https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0h4eHZDejh0eEdyTDhqa1VxbkJNMTZVbTl4dFlhRTR4aWtzR0t6eUhEUzJZa2dkM2RxNlVnS2FnTGF2ajQzbGtjLVhHNUZRWk5UcHNtODZDWUoxVGR0UVdkTV9majhER2RDZ2tHQXNnQ25xeDBTWm16Tjk5OUVOTkdlamFZMFhXWXlMMVZrMFJZdmM?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: ‘Amorim likes him’ – Milan enquiry confirmed for Man Utd forward Diallo",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iR2w1LTFnOU5aQjdWeVlQVWFwc012MFpUb3ZteWlfbmtpYjJFVkI1Q1gtNVRTbXpFY0Jwc2hmLW8zRUtjOXVaTHowZEdPak85c0tXYUdhYUlfelVSNDB6SlRmX0FjVzE5UkU0U0M4ZlQtd9IBd0FVX3lxTE5MRmdobU9lRU5vQ3luZFdOMnhRdTAxRzRiTDdPOXRlMVhnbmpkc0tINmxTOU1IWGtEWkF1MnM4MW9rdGZGQVgybUpRSVFxemRVXzRBelN3SXo2ZkxQMVNWckI0N18tZXh2WDYydkd4Nmt6VDY5cFpz?oc=5",
+   "outlets": "SempreMilan",
+   "sources": 1,
+   "score": 60,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Man Utd, Milan, Romano",
+   "pub": "2026-12-28T10:30:00+00:00",
+   "found": "2026-12-28T10:50:27.025841+00:00",
+   "age_found": 20,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: ‘Amorim likes him’ – Milan enquiry confirmed for Man Utd forward Diallo\nZdroj: https://news.google.com/rss/articles/CBMickFVX3lxTE9iR2w1LTFnOU5aQjdWeVlQVWFwc012MFpUb3ZteWlfbmtpYjJFVkI1Q1gtNVRTbXpFY0Jwc2hmLW8zRUtjOXVaTHowZEdPak85c0tXYUdhYUlfelVSNDB6SlRmX0FjVzE5UkU0U0M4ZlQtd9IBd0FVX3lxTE5MRmdobU9lRU5vQ3luZFdOMnhRdTAxRzRiTDdPOXRlMVhnbmpkc0tINmxTOU1IWGtEWkF1MnM4MW9rdGZGQVgybUpRSVFxemRVXzRBelN3SXo2ZkxQMVNWckI0N18tZXh2WDYydkd4Nmt6VDY5cFpz?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T10:40:25.085184+00:00",
+ "updated": "2026-12-28T10:50:27.025841+00:00",
  "last_scan": {
   "items": 267,
-  "stories": 37,
-  "new": 2,
+  "stories": 40,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
