@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool transfer news: £25m teenager takes a new route",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RRnluNzFGTjdsYTRWOG5jUi0ydXJ5RGhramwzQnFSck5DdlFyVVVnOW1PWDlxczNpXzVjUVpSQUNiRVQ1M2QyTC0yTURfMlRiSk1WLXA2YVhYWjF2Mm5TVEwyb3dlUTU0eS13amxQM3JSNU0?oc=5",
-   "outlets": "Vital Football",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Liverpool",
-   "pub": "2026-12-26T09:02:20+00:00",
-   "found": "2026-12-26T09:10:30.390807+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool transfer news: £25m teenager takes a new route\nZdroj: https://news.google.com/rss/articles/CBMic0FVX3lxTE9RRnluNzFGTjdsYTRWOG5jUi0ydXJ5RGhramwzQnFSck5DdlFyVVVnOW1PWDlxczNpXzVjUVpSQUNiRVQ1M2QyTC0yTURfMlRiSk1WLXA2YVhYWjF2Mm5TVEwyb3dlUTU0eS13amxQM3JSNU0?oc=5\nHáček: "
-  },
-  {
    "title": "Lídr z Pardubic hraje v Boleslavi, Sparta se představí na ledě Litvínova a Třinec čeká derby",
    "url": "https://www.sport.cz/clanek/hokej-extraliga-lidr-z-pardubic-hraje-v-boleslavi-sparta-se-predstavi-na-lede-litvinova-a-trinec-ceka-derby-5601074",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd make left-back transfer decision amid €95m Lewis Hall stance\nZdroj: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZF9UQ3NfTFJqWUo5alAtNjNRYVh4b3VKRURNY19BMDRoSVVSdWxJRjJQeDVwdjZmM3hkRFhnTER1dFh0ZVpkX196RTdvOE0taldZaG1ac0Q0YS05VGc1Rl9wMWJ4QmhNalZCci1lclNZM2pCaHQyUS15eG9tV3lLSWdLWC1INEtpZjFKLVJ3YXZrdVMwUUpzc3pGa1ZURDdGNlFhREZRaUhtN2FWVmhONndTN2MwNDIxQ0tZaVZTRFBVc1JCeXBuOVVMdlkxYWdEYWJWR3U1R2lGaXF6cWpqMg?oc=5\nHáček: "
+  },
+  {
+   "title": "Haaland tops Barcelona fan poll for 2027 transfer target",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMmJIdzVvWG04ZDRpTzR1Z3BMaE5pbUhTOVJZdHlMN1dBVDRFRmlYd2ZGc1dHd3dxdm1iRjBHQ1lqSGp4OVhGRnZteXlHWWJoLWxNV2x2YWZ3WEdMU1NQNGJzcGNmN1ZoWjRFWmo0WnNvOWN5UG9jcEhTSS1FZE5ycGsxYkY3N0FuaDd3c0lleVpPTVQ1Q1hIOA?oc=5",
+   "outlets": "Daily Beirut",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Barcelona, Haaland",
+   "pub": "2026-12-28T08:14:02+00:00",
+   "found": "2026-12-28T08:20:25.195679+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Haaland tops Barcelona fan poll for 2027 transfer target\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxOMmJIdzVvWG04ZDRpTzR1Z3BMaE5pbUhTOVJZdHlMN1dBVDRFRmlYd2ZGc1dHd3dxdm1iRjBHQ1lqSGp4OVhGRnZteXlHWWJoLWxNV2x2YWZ3WEdMU1NQNGJzcGNmN1ZoWjRFWmo0WnNvOWN5UG9jcEhTSS1FZE5ycGsxYkY3N0FuaDd3c0lleVpPTVQ1Q1hIOA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T08:10:24.703246+00:00",
+ "updated": "2026-12-28T08:20:25.195679+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 25,
-  "new": 9,
+  "items": 265,
+  "stories": 31,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
