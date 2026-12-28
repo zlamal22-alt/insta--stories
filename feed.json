@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "ONLINE: Litvínov - Sparta. V Třinci se hraje severomoravské derby, Boleslav hostí Pardubice",
-   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Sparta",
-   "pub": "2026-12-26T08:00:00+01:00",
-   "found": "2026-12-26T07:10:26.189147+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Litvínov - Sparta. V Třinci se hraje severomoravské derby, Boleslav hostí Pardubice\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483607/online-litvinov-sparta-v-trinci-se-hraje-severomoravske-derby-boleslav-hosti-pardubice.html\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano confirms major Arsenal boost in race for top January target",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVm1COUxWejRnOWt1bTE4dnFkTE5EWTE1ZTRoVHFXd2VXckxwUTlfTVVwOTJaQi05aVlFVm0tc0kwSUd1ZUkxcGpBZ1NNS1otSjVzQmZyXzR4UW1qWEoyZ3Uyd29xVFpkTEh2cXA3X1JoYTNuUUlCUEZfbE1HM3RtazZUV1VBMFNKR09sVlVoQ0gwTC1HR3VEa3paZ3JHX3lnOXVCTTNUQk0xNkRHWXhZdDNKd3VpSDJl?oc=5",
    "outlets": "now.arsenal",
@@ -4799,13 +4783,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd Transfer News Today: Rashford Bayern Contact, Kelly, Robinson (28 December)\nZdroj: https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1lSeXE2NkwtUThrenJXd1dMckQ2ODBYc2pWLTl2Zm92SUpQNmpYamtTWF9BTVhyTkhzdHRQdXI5bEZQVllnMkswQXNUQUdGc0FEQ1ZvR1FPYWgwNFM3cjFDWF9xYmZsX1NmRkRFYzJKdUVtYWJySl9IQ2lSek43a3Q0NVo2Zw?oc=5\nHáček: "
+  },
+  {
+   "title": "Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdzNvNXFBN1NMUEVyLV9hTWh3bVY4N0JZTndSRl9mUk5SNGVrd3BVMmZwUy0wZTJqZEN4N1NseFpzd1ZFWDE1Y0hZSGxteFE?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool, Fabrizio Romano",
+   "pub": "2026-12-28T03:17:00+00:00",
+   "found": "2026-12-28T03:30:34.613507+00:00",
+   "age_found": 14,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdzNvNXFBN1NMUEVyLV9hTWh3bVY4N0JZTndSRl9mUk5SNGVrd3BVMmZwUy0wZTJqZEN4N1NseFpzd1ZFWDE1Y0hZSGxteFE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T03:20:25.566857+00:00",
+ "updated": "2026-12-28T03:30:34.613507+00:00",
  "last_scan": {
-  "items": 239,
-  "stories": 7,
-  "new": 1,
+  "items": 243,
+  "stories": 10,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
