@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Man Utd watch on as Arsenal make €35m Fernandez transfer decision",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZjdOSEloVDZVdHBUSnNxTHVRc041dFlhZzh0TmlSVE5FUDVRRThmeDV5WmVqaWQzc1F1cHYyYXI1aFdMTGw4b1lzUWt2WEphbUpHQUhfb1lWYWFQZGhhY2VLcU9KdGJCWDVZX3BqeERsLUt2OFVkWV84cFNjWHExamstVDREdjd3RDVoXzB1NVk4ZTVGOHl2Q1dJN094aG0waG9JYnpmc1FpcjN3YVllUjB6cXpULVBlSkV2YlFTWkxZV3hROEFOSjlWanE1bmNNTkhhUXU1OTNQck5yb1E?oc=5",
-   "outlets": "FootballTransfers.com",
-   "sources": 1,
-   "score": 48,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Man Utd, Arsenal",
-   "pub": "2026-12-26T12:20:00+00:00",
-   "found": "2026-12-26T12:30:38.469875+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd watch on as Arsenal make €35m Fernandez transfer decision\nZdroj: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZjdOSEloVDZVdHBUSnNxTHVRc041dFlhZzh0TmlSVE5FUDVRRThmeDV5WmVqaWQzc1F1cHYyYXI1aFdMTGw4b1lzUWt2WEphbUpHQUhfb1lWYWFQZGhhY2VLcU9KdGJCWDVZX3BqeERsLUt2OFVkWV84cFNjWHExamstVDREdjd3RDVoXzB1NVk4ZTVGOHl2Q1dJN094aG0waG9JYnpmc1FpcjN3YVllUjB6cXpULVBlSkV2YlFTWkxZV3hROEFOSjlWanE1bmNNTkhhUXU1OTNQck5yb1E?oc=5\nHáček: "
-  },
-  {
    "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport",
@@ -4799,13 +4783,29 @@
    "age_found": 49,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sigma Olomouc chce slovenského pravého beka. Kdy by mohl přijít?\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXhKek1ZdzYzQy11V3BvMGdwZVFmOGFkVkdBMFdNRWI5S0xicERYRFFBV3VyYnM1TDN4dzd1TWpJYUVNZ09yYVptRjItNzVuakxOb1BfLU51VWNJMXFFSXcwYm9acjBkcjA1eDh0dHBVXzQyam9iLXdNTHFFTXpqVHNkUERVc2dxcGR6X3BYR19CWXFOLU53N0JR?oc=5\nHáček: "
+  },
+  {
+   "title": "Vémola ukázal formu. Šampionovi hrozí ztráta titulu",
+   "url": "https://www.sport.cz/clanek/bojove-sporty-mma-problem-v-oktagonu-sampionovi-hrozi-ze-prijde-o-titul-5602344",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2026-12-28T11:03:49+01:00",
+   "found": "2026-12-28T10:10:25.331820+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola ukázal formu. Šampionovi hrozí ztráta titulu\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-problem-v-oktagonu-sampionovi-hrozi-ze-prijde-o-titul-5602344\nHáček: "
   }
  ],
- "updated": "2026-12-28T10:00:42.414851+00:00",
+ "updated": "2026-12-28T10:10:25.331820+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 45,
-  "new": 7,
+  "items": 273,
+  "stories": 43,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
