@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Ipswich show signs of life in draw with Brentford",
-   "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně, Sky Sports",
-   "pub": "2026-12-26T17:05:00+00:00",
-   "found": "2026-12-26T17:10:24.589357+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ipswich show signs of life in draw with Brentford\nZdroj: https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610\nHáček: "
-  },
-  {
-   "title": "Kinský zpátky nahoře. Tottenhamu pomohl k výhře sedmým čistým kontem v sezoně",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeWVkVktRUkd5SGQyVG11UmQzV3BIT0FySXFKOGotRlBZb1JYcGFqdmxiT3NNY0lOd2RmYXkzVTVZMk1tTmZ2d3FSMFhhMG1wek5LeGFWNFRndjFmejFxb3FReVliWENHb0x6cmlxaUtCSEpXa1hlcElIdFFDQzZzMy1qZGFXTVBndUpUU0Vac2lPNlJ1dkRXN3ZKWmVPUi0tcVRUQ1dGU1h3QzZvSGJsbVhnMGlQLWZpTllQM1dJdnRQM01DaEh5U1NxRXNZRVBjeTc4TUJuY0pmdFEtc1E?oc=5",
-   "outlets": "Aktuálně.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Kinský",
-   "pub": "2026-12-26T17:05:00+00:00",
-   "found": "2026-12-26T17:10:24.589357+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinský zpátky nahoře. Tottenhamu pomohl k výhře sedmým čistým kontem v sezoně\nZdroj: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeWVkVktRUkd5SGQyVG11UmQzV3BIT0FySXFKOGotRlBZb1JYcGFqdmxiT3NNY0lOd2RmYXkzVTVZMk1tTmZ2d3FSMFhhMG1wek5LeGFWNFRndjFmejFxb3FReVliWENHb0x6cmlxaUtCSEpXa1hlcElIdFFDQzZzMy1qZGFXTVBndUpUU0Vac2lPNlJ1dkRXN3ZKWmVPUi0tcVRUQ1dGU1h3QzZvSGJsbVhnMGlQLWZpTllQM1dJdnRQM01DaEh5U1NxRXNZRVBjeTc4TUJuY0pmdFEtc1E?oc=5\nHáček: "
-  },
-  {
    "title": "Liverpool working on signing star Chelsea view as mere ‘squad player’",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55bEFJVk9tWXZrZU91Njh5bEFMV0pkanhtUWxydlFZUnNXZzRtSFJjUWNHODFtZGlNUjVTckRsOWt4NHY2dk1GWXBCYXY5VE9FcXdIMFNvNkhfcFdrZUNmbXpNLS1WUVd0d3RSZWFFdzQ5bXZpblppMGJOTXVEaDg?oc=5",
    "outlets": "TEAMtalk",
@@ -4799,13 +4767,45 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: “No. No.”: Mourinho changes his mind as Real Madrid youngster secures loan move\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGF5Y25nQVl5UUE4MDR6QkN4M3M5R3RLRjh0cW11ODVicEFNaDNoRkRONFBzeVhVcmtvejBCcTdFUVJiczZKZEJCdFdWSVNyR2gzSW5uQTVSbmFZY3BkczFPVVZvOWZULUxwNEkzdGxQVmpmS01uRkxhaS1sSGgwOGpFM242d2ZNRFdmeXFveDV2emRxRE5tVFlNVDFCdnBLNkFLRzRB?oc=5\nHáček: "
+  },
+  {
+   "title": "Mocked by clubs, banned by Reddit: The year football started questioning Fabrizio Romano",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQck9CajFYcE55WTRhR0lYRnVGR0ZTcC1EZFhwNTg2aTQ0dlI4cjFvZXpvNUhJMk1mQkxxVmEtRmhWUWRvemdFUnZSTVM1c2s0S0dkWWdybmVTUkNhM29DUUx4ZkVTanlBTk92VmhGNkIwMGVzZDlVV3VTckdfenBmLUdxUWk2d1BST1d5V1hCZ3NQU1dldUVCbC04TEJKT1ZMa2dkaF81Uy1kQWhiUmVLR0E3eF8xM3c?oc=5",
+   "outlets": "Nogomania",
+   "sources": 1,
+   "score": 56,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, banned, Fabrizio Romano",
+   "pub": "2026-12-28T15:43:52+00:00",
+   "found": "2026-12-28T15:50:24.926395+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mocked by clubs, banned by Reddit: The year football started questioning Fabrizio Romano\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxQck9CajFYcE55WTRhR0lYRnVGR0ZTcC1EZFhwNTg2aTQ0dlI4cjFvZXpvNUhJMk1mQkxxVmEtRmhWUWRvemdFUnZSTVM1c2s0S0dkWWdybmVTUkNhM29DUUx4ZkVTanlBTk92VmhGNkIwMGVzZDlVV3VTckdfenBmLUdxUWk2d1BST1d5V1hCZ3NQU1dldUVCbC04TEJKT1ZMa2dkaF81Uy1kQWhiUmVLR0E3eF8xM3c?oc=5\nHáček: "
+  },
+  {
+   "title": "Fabrizio Romano relays breaking Balde to Liverpool update",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVNCeExpYmNsaE5MYzVvWjdHQ0RSVTh1SzF4NWhLeGtHZDhXWVRRM1NqQUVoY0tWV2RYWGtjamgtUTlxUDQxbHNJdlBnbXJibVFuQ3FrYmo4S1FyWXZlN0w4bmVadUViSW5Ocl82b3VIUWVrN2h3cnlWVnB2TXRlcW1rZFhUcDJhX1NXMUhkWWxlR2dUaDBZWXVjTG1kMWJfT2fSAacBQVVfeXFMT0I5Ml9weEtPSDNmdnQ4NjZ4ZDgyTmZkMnI1b2d4bDFsbGxERmo1N3JDa0FoTzBCNW4tSFNfSU1EclgzcGtnR3pvVmdVdUI4RDBqSjRJQjdXUjBkWUlyeEFvSTdIS0F4T1VGdUdWRE9KeGh2TWJkWlRNNEVUQ0hsOUxjdG1DdHB4Tl9kOWZhZ3FiX3NRS3d5TS13ODFTSTJzVlh0b2ZmaUk?oc=5",
+   "outlets": "The Empire of The Kop",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool, Fabrizio Romano",
+   "pub": "2026-12-28T15:38:06+00:00",
+   "found": "2026-12-28T15:50:24.926395+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano relays breaking Balde to Liverpool update\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVNCeExpYmNsaE5MYzVvWjdHQ0RSVTh1SzF4NWhLeGtHZDhXWVRRM1NqQUVoY0tWV2RYWGtjamgtUTlxUDQxbHNJdlBnbXJibVFuQ3FrYmo4S1FyWXZlN0w4bmVadUViSW5Ocl82b3VIUWVrN2h3cnlWVnB2TXRlcW1rZFhUcDJhX1NXMUhkWWxlR2dUaDBZWXVjTG1kMWJfT2fSAacBQVVfeXFMT0I5Ml9weEtPSDNmdnQ4NjZ4ZDgyTmZkMnI1b2d4bDFsbGxERmo1N3JDa0FoTzBCNW4tSFNfSU1EclgzcGtnR3pvVmdVdUI4RDBqSjRJQjdXUjBkWUlyeEFvSTdIS0F4T1VGdUdWRE9KeGh2TWJkWlRNNEVUQ0hsOUxjdG1DdHB4Tl9kOWZhZ3FiX3NRS3d5TS13ODFTSTJzVlh0b2ZmaUk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T15:40:27.409039+00:00",
+ "updated": "2026-12-28T15:50:24.926395+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 48,
-  "new": 11,
+  "items": 281,
+  "stories": 56,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
