@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Angličané mají Boxing Day, Češi hokej. Proč česká liga o Vánocích nehraje?",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDNpb3FUZ1ZmRHdNNHgtSG13RGtVcVZzQTN1dHRYQnloN0F1M0RzaVFHQWxEVkpXbWkwdTUwT1FLcnphY09yWUdvTDRIRnR3LUtiTGhHTVhnbHlwdzVxR1NYWC1xMjIwVHRGUWM4TGdzeXRPZFRfQTVkYk9CN3VWd2xpYVp4S0RwU0RZeUFHM250V3dYYlJhSVZBVzRyNUZ3djZCb0huYm5MSzA?oc=5",
-   "outlets": "Footballclub.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: česká",
-   "pub": "2026-12-26T18:59:00+00:00",
-   "found": "2026-12-26T19:10:33.754207+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Angličané mají Boxing Day, Češi hokej. Proč česká liga o Vánocích nehraje?\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDNpb3FUZ1ZmRHdNNHgtSG13RGtVcVZzQTN1dHRYQnloN0F1M0RzaVFHQWxEVkpXbWkwdTUwT1FLcnphY09yWUdvTDRIRnR3LUtiTGhHTVhnbHlwdzVxR1NYWC1xMjIwVHRGUWM4TGdzeXRPZFRfQTVkYk9CN3VWd2xpYVp4S0RwU0RZeUFHM250V3dYYlJhSVZBVzRyNUZ3djZCb0huYm5MSzA?oc=5\nHáček: "
-  },
-  {
    "title": "Fulham fans taunt own manager with chant of ‘sacked in the morning’",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT3JGVUhRS0J4ZENwLURoQWh3YTFaclZHcGdPZld2ZWtxUEU2MUE3eHY3RkJWSjNNZlh1VW1CaTNsRzRBbk56VWQ4T3VjOFFHUlNid0FaWFlLQi11NExhMHR4OGdIRFFReGFwMU5aT3F0SjUxdndaM25EaWNGMVhzYjBIMDV5b0pHYktkWUFLMDRGQ2RMNUVPS2xtVjFTZWV4aXJ5Qw?oc=5",
    "outlets": "The Telegraph",
@@ -4799,13 +4783,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta bere Jablonci kapitána. Přichází stoper, který zažil její vyřazení z Evropy\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUHpjYThuV3NSc0RfNDhxZ1ZnZ2hZM1F6X1h4U0U0blhfVEhnUGtMVi0wZWpWaFNaLXFUZlJfTkJLYUh5Z1IxdnpHZjF0MTN0R1NxQ2VuZmxVbmE3N2FPMTg1R3U3cm1aRGUyNUw5WTNlRFZTSEJQLVB5ZXloWnBWWjhNTXFmS0FBbGwtRlpmaUxkTS0xM2p1cVJmT3A2MlBCYjVzMzFfQ0ZGOFlJZzFJTjNMckhsbkJBVExZ?oc=5\nHáček: "
+  },
+  {
+   "title": "Baník zbrojí, přivedl druhého nejlepšího střelce druhé ligy",
+   "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-banik-zbroji-privedl-druheho-nejlepsiho-strelce-druhe-ligy-5602764",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Baník",
+   "pub": "2026-12-28T18:56:15+01:00",
+   "found": "2026-12-28T18:00:44.065462+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník zbrojí, přivedl druhého nejlepšího střelce druhé ligy\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-banik-zbroji-privedl-druheho-nejlepsiho-strelce-druhe-ligy-5602764\nHáček: "
   }
  ],
- "updated": "2026-12-28T17:50:23.513152+00:00",
+ "updated": "2026-12-28T18:00:44.065462+00:00",
  "last_scan": {
-  "items": 299,
+  "items": 305,
   "stories": 55,
-  "new": 14,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
