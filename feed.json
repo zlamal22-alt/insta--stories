@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Sestřelil Nora, za brutální zákrok přišla dlouhá stopka. Slovenský mladík už zná trest",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-sestrelil-nora-za-brutalni-zakrok-prisla-dlouha-stopka-slovensky-mladik-uz-zna-trest-5601072",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, trest",
-   "pub": "2026-12-26T07:59:30+01:00",
-   "found": "2026-12-26T07:00:42.673144+00:00",
-   "age_found": 1,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sestřelil Nora, za brutální zákrok přišla dlouhá stopka. Slovenský mladík už zná trest\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-sestrelil-nora-za-brutalni-zakrok-prisla-dlouha-stopka-slovensky-mladik-uz-zna-trest-5601072\nHáček: "
-  },
-  {
    "title": "Antonín Kinský i Horníček v akci. Druhého čeká Haaland",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWmRobUxOd0xocUpScmVXVjdBV0luME9KaTNzZ0JBaHlBaWRDUHdVSmE4ZS13em95Y2hacjdKamNPVGNmX1RkeE5ySHZPWFVLMmVZNk9pQlR6T29hWHRZTlR2XzZYd196OFZYYi1MS0xFU3Z1VEdWYWdqelgzRnc2Wjk4cEgyQTdLalZwUVFkcVBWNXViZjlLeWZjMjF5UjlCQW1SSUJVdUhLdl9ma25LX3l4eGNXNV9qWXlwWkZwdld1azRYR2RDOEV4RFFHaGgtdmU2SVRFQmtfTmJoYUdxcTFNMlhCZ2hiVF8xU3RCR0JvWXRuWUZsUHlZaUZtN2s?oc=5",
    "outlets": "iSport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How Rashford gave Man Utd something different in number nine role\nZdroj: https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "PSG target Kenan Yıldız as Juventus demand €100 million",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlVFeklwY2pyYVJkLXZVbzdjZmRVS2thYmJFdzR4bXJIa0syUE1veHdyazRqODZUMTVQZUVwcWxhM2lKa29xWTRmdHBOZ2VBOHROQkkycVo4UzVXdXMyS09WR1MzOGRLbEVjYURpRDdTRzMyLTJnNVhyV1FicUJyNHppdlFzTFVZUG9uVTl6TllJYndXeFM2NUNobTUxdU5pOUlPUkxOSVc0ckltVW1vUkdWc3paa0V6?oc=5",
+   "outlets": "KarloBag.eu",
+   "sources": 1,
+   "score": 38,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, PSG, Juventus",
+   "pub": "2026-12-28T00:14:45+00:00",
+   "found": "2026-12-28T00:30:31.876707+00:00",
+   "age_found": 16,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG target Kenan Yıldız as Juventus demand €100 million\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlVFeklwY2pyYVJkLXZVbzdjZmRVS2thYmJFdzR4bXJIa0syUE1veHdyazRqODZUMTVQZUVwcWxhM2lKa29xWTRmdHBOZ2VBOHROQkkycVo4UzVXdXMyS09WR1MzOGRLbEVjYURpRDdTRzMyLTJnNVhyV1FicUJyNHppdlFzTFVZUG9uVTl6TllJYndXeFM2NUNobTUxdU5pOUlPUkxOSVc0ckltVW1vUkdWc3paa0V6?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T00:20:40.312417+00:00",
+ "updated": "2026-12-28T00:30:31.876707+00:00",
  "last_scan": {
-  "items": 241,
-  "stories": 16,
-  "new": 1,
+  "items": 244,
+  "stories": 20,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
