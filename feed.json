@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Nejmladší český hráč se dočká debutu. Tomajko nechal na soupisce jediné volné místo",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-nejmladsi-cesky-hrac-se-docka-debutu-tomajko-nechal-na-soupisce-jedine-volne-misto-5601071",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: český",
-   "pub": "2026-12-26T09:09:48+01:00",
-   "found": "2026-12-26T08:10:24.350255+00:00",
-   "age_found": 1,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejmladší český hráč se dočká debutu. Tomajko nechal na soupisce jediné volné místo\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-nejmladsi-cesky-hrac-se-docka-debutu-tomajko-nechal-na-soupisce-jedine-volne-misto-5601071\nHáček: "
-  },
-  {
    "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
    "url": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
    "outlets": "Sky Sports",
@@ -4799,13 +4783,29 @@
    "age_found": 3,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: £37m Man Utd Star's Old Trafford Career Must Be Over After Pochettino Decision\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQUnp3ZVQ1M0kyMDJ6Wlc5U3pfNVNjRGItR2Q5TEhtTE1vOGRJOGl2TExDSVg0MVpINVEwYWhwRG1YNW8wTzRPa0dJaG91MlQ4cG13cnNRQ1cwWElQaG5hY3JiWkJHd1VpNlJVelpVV2FzOVNCMVhlLVhrUjg2VVpRa21PcWdUWm56YzJYc1RNS0FfRTF5bjlGajQtZVY1ejVTNEE?oc=5\nHáček: "
+  },
+  {
+   "title": "ONLINE: Kompletní kolo extraligy. Kometa hostí Pardubice, Třinec hraje v Liberci",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483660/online-kompletni-kolo-extraligy-kometa-hosti-pardubice-trinec-hraje-v-liberci.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Sparta",
+   "pub": "2026-12-28T07:00:00+01:00",
+   "found": "2026-12-28T06:30:35.180531+00:00",
+   "age_found": 31,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Kompletní kolo extraligy. Kometa hostí Pardubice, Třinec hraje v Liberci\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483660/online-kompletni-kolo-extraligy-kometa-hosti-pardubice-trinec-hraje-v-liberci.html\nHáček: "
   }
  ],
- "updated": "2026-12-28T06:20:29.670412+00:00",
+ "updated": "2026-12-28T06:30:35.180531+00:00",
  "last_scan": {
-  "items": 250,
-  "stories": 23,
-  "new": 3,
+  "items": 251,
+  "stories": 25,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
