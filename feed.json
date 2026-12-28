@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr’s Premier League Loan",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhkRE1NZ012SUVTOGg3ZnN6TmllSnVRTXVkVDREdjJBdk92c0E2bFRKOEJORExsT2NBUFpuUl9kYU1VT0xvWUdSejdEeFhOSjVTQk9PdWRHWEVCenhhTU9aZDdWUTV0NEpWeEZGamRtUFpxNmtJbm5wYmhkZmNFM3RKX2N1TnpHVWlZcVlIeGljSnBzZTRBRjVn?oc=5",
-   "outlets": "Sports Illustrated",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Vinicius",
-   "pub": "2026-12-27T00:05:00+00:00",
-   "found": "2026-12-27T00:10:35.500537+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer Rumors: Man Utd Brace for Rashford Bid; Vinicius Jr’s Premier League Loan\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhkRE1NZ012SUVTOGg3ZnN6TmllSnVRTXVkVDREdjJBdk92c0E2bFRKOEJORExsT2NBUFpuUl9kYU1VT0xvWUdSejdEeFhOSjVTQk9PdWRHWEVCenhhTU9aZDdWUTV0NEpWeEZGamRtUFpxNmtJbm5wYmhkZmNFM3RKX2N1TnpHVWlZcVlIeGljSnBzZTRBRjVn?oc=5\nHáček: "
-  },
-  {
    "title": "Is the injury time out law flawed?",
    "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport",
@@ -4799,13 +4783,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal decide how much they want Man Utd to pay for Myles Lewis-Skelly\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5KYXdMekxVMWczVDNLZ1lpQ01Db090Q1BsOWxaQ2dqZFQyenMxNEh2cGZuaDdvQUJabHZ4Y0lWRlRsQ2hnbWdLenlRLUh6NjFfdFF6eGh3WHk4d2FVdUc3REV3RW9PUDRCd2pYRkI2WHNFX0VsMHZfbUgzN1hldE5JTmh3Q0x2WlFLcjJ6clJUQU9ranNOdkZYQkFWNlJwaVlv?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: Endrick's agent confirms Milan bid over €70m, Real Madrid block move",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xZ1RWMGkweHJJUEhTdmtGRl84Q0FwM2NMWmxSZ20xNmdjM1gwamR5c0tyU0ZuLV9qUnFyV1NiZU9uTlhsZDdQeXU5Ukplb3EwVjkxU1BXdw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 62,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, Real Madrid, Milan, Romano",
+   "pub": "2026-12-28T23:09:00+00:00",
+   "found": "2026-12-28T23:40:23.465032+00:00",
+   "age_found": 31,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Endrick's agent confirms Milan bid over €70m, Real Madrid block move\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xZ1RWMGkweHJJUEhTdmtGRl84Q0FwM2NMWmxSZ20xNmdjM1gwamR5c0tyU0ZuLV9qUnFyV1NiZU9uTlhsZDdQeXU5Ukplb3EwVjkxU1BXdw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T23:30:33.815483+00:00",
+ "updated": "2026-12-28T23:40:23.465032+00:00",
  "last_scan": {
-  "items": 250,
-  "stories": 16,
-  "new": 0,
+  "items": 254,
+  "stories": 22,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
