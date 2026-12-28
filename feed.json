@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Standa Hložek a Petr Kolář ve Zlíně zpívali ve zvláštním stavu. Byli opilí, mají jasno fanoušci",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmQ3enplaXB4M1pGYjBudzF5ZEpESFhsT0djVmM0cE1tV2lZOUJGNVBvcG1MaDRsaGtId1JNbGhTbVFTZXZVTDhYa29QV3lqb0xxM2locDN3ZFprSHhsa0tvYk1kQW94NTNESXRDbGx5eG1WSThUcmlsQlYxTnZYYTAtb0R0WDNPS1dKdENFb0gwQ25XVnh2V09hRjVrTmZzZE9Vc2tKckRHdFhUcE4zWUJRc1hoaHVZMjY3LW41a1BqNWV5cVh3Ry0tYmNvbEtn?oc=5",
-   "outlets": "Seznam",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Hložek",
-   "pub": "2026-12-26T15:38:56+00:00",
-   "found": "2026-12-26T15:50:25.830608+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Standa Hložek a Petr Kolář ve Zlíně zpívali ve zvláštním stavu. Byli opilí, mají jasno fanoušci\nZdroj: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmQ3enplaXB4M1pGYjBudzF5ZEpESFhsT0djVmM0cE1tV2lZOUJGNVBvcG1MaDRsaGtId1JNbGhTbVFTZXZVTDhYa29QV3lqb0xxM2locDN3ZFprSHhsa0tvYk1kQW94NTNESXRDbGx5eG1WSThUcmlsQlYxTnZYYTAtb0R0WDNPS1dKdENFb0gwQ25XVnh2V09hRjVrTmZzZE9Vc2tKckRHdFhUcE4zWUJRc1hoaHVZMjY3LW41a1BqNWV5cVh3Ry0tYmNvbEtn?oc=5\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano reveals whether Liverpool actually want to sign Joe Willock",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbGxZcFB4MURySC1PVXhUWVZPRHZMMzdMZjYweVBlM1dVdUpiNkxzcmxUeVlGTnh5eDZXeURUNl9SS3I5VXpUZVBCNE9RajFuSVlUZU5Xb1hOLTFrbGt4V1JqQkFHaHZQYkJnODhmQ0Y4QXBwTUlBbFhydkE0TmRjRl84bXFSWWIxY3hmN2NabHJZQzhRRWJNQzRvdkVyY1NYdElwMEdjeFEzSlVmUEE?oc=5",
    "outlets": "readliverpoolfc.com",
@@ -4799,13 +4783,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lev nepodal lotyšskému hrdinovi ruku, střílí do něj na sítích. Diví se hlavně Kanaďané\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483680/lev-nepodal-lotysskemu-hrdinovi-ruku-strili-do-nej-na-sitich-divi-se-hlavne-kanadane.html\nHáček: "
+  },
+  {
+   "title": "ONLINE: Videomomenty z utkání Plzeň - Hradec Králové",
+   "url": "https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-z-utkani-plzen-hradec-kralove-5602349",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-28T16:00:00+01:00",
+   "found": "2026-12-28T15:00:47.505757+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Videomomenty z utkání Plzeň - Hradec Králové\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-z-utkani-plzen-hradec-kralove-5602349\nHáček: "
   }
  ],
- "updated": "2026-12-28T14:50:32.198725+00:00",
+ "updated": "2026-12-28T15:00:47.505757+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 35,
-  "new": 4,
+  "items": 264,
+  "stories": 37,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
