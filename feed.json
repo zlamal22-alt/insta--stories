@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Barcelona, Manchester United",
-   "pub": "2026-12-26T20:21:21+00:00",
-   "found": "2026-12-26T20:30:36.924017+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd and Barcelona eye Mateta - Sunday's gossip\nZdroj: https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Liverpool’s midfield plans shift as Fabrizio Romano dismisses Joe Willock January links",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGVTR2YxZDRULURXS0owZ01SYjROWGh5RmxyRWVKVE94YW1UMlJad3ZRdEhkSUx4NEFTMXdESTY5QjJ4Vnhfak5vcF82T2hvVVNTNE90alI3bEc5NmJqWlN4cTd6SFdabzl2cmp6bXMyM1BnMHN0NWtBY1NCb19rZkpNc01hcmJhNHZXSmpNRkRzRDVPVGFXYkktLUNyUEM5WldRQkxGWW0xRl9MWld4M3d3?oc=5",
    "outlets": "AfricaSoccer.com",
@@ -4799,13 +4783,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sky Sports provide big update on Federico Chiesa leaving Liverpool in January\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0Nla0tNTVhhVHZlSDNhTVBkdVRwR1d2cmlmUFJsTGs5alpxb3JOTHNGX2hrYWxKSWthcU5rUGh1eHVPUzEyNEJKQllUVldJY0NQb3BwWFRQMkoxT1k4bXZaLWpQMjdWRlU4NUpkZm1Pa2hsMVYyazVlbmZqRG5UcjJvdVdzcllNSk5Dby1wWnZ2ZV93ZUVwSmxZd2FwMHQxMzViXy1TODB4TTFieVZDTjRuaVlnRUk?oc=5\nHáček: ODEJDE CHIESA UŽ V ZIMĚ?"
+  },
+  {
+   "title": "Fotbalová Plzeň s nákupem posil nezastavuje. Z Anglie chce vysvobodit slovenského kanonýra Strelce",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVy1BYndRX0pXcTh5ZEpzMUpMZUZGNlhpVFFOZVZVR2J4QV9RbC1QdDZIZjF0M09oNGpxMjVVRUJfRXRwX2NQMk9zaXA0SmZWTzNWVVpuUlg0bFNnOWdXaGdBbTlSZ05BcnRHSTZfYzVHajVTeXdZNXkxYjFDSWJ0WTg4ZGhFVGg1VDNKYlpaWXJ3M1pjNVFMNGtmSHd3Q0xXbzhweEo4MjBOVVJVMnBudUdJbEhLN0ZRVVA3YzZubm13RDZYdVE?oc=5",
+   "outlets": "SportyŽivě",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-28T18:44:15+00:00",
+   "found": "2026-12-28T18:50:27.378730+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalová Plzeň s nákupem posil nezastavuje. Z Anglie chce vysvobodit slovenského kanonýra Strelce\nZdroj: https://news.google.com/rss/articles/CBMixgFBVV95cUxPVy1BYndRX0pXcTh5ZEpzMUpMZUZGNlhpVFFOZVZVR2J4QV9RbC1QdDZIZjF0M09oNGpxMjVVRUJfRXRwX2NQMk9zaXA0SmZWTzNWVVpuUlg0bFNnOWdXaGdBbTlSZ05BcnRHSTZfYzVHajVTeXdZNXkxYjFDSWJ0WTg4ZGhFVGg1VDNKYlpaWXJ3M1pjNVFMNGtmSHd3Q0xXbzhweEo4MjBOVVJVMnBudUdJbEhLN0ZRVVA3YzZubm13RDZYdVE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T18:40:30.594263+00:00",
+ "updated": "2026-12-28T18:50:27.378730+00:00",
  "last_scan": {
   "items": 283,
-  "stories": 42,
-  "new": 7,
+  "stories": 46,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
