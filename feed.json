@@ -4801,13 +4801,19 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd Still Want Mateta Transfer After Talks, He’s a Better Fit Than Watkins\nZdroj: https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVNaZzE4T2Z6cWpiaWx6NUhRR1dzOHAyT19sOWt6WHBwdUV6aXJaWHVYTGNFUjI4d1dNVDQ1TWNFVDh1YlAwZExMZUR1SXJhbUE0VF9iZXJRXzFKc2ViRVJrRVFjOHVQNk5lWENQTjdtTFNldnlDSFdTbm1Cb1dJclZKazd5Z0prWFptRA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T09:20:28.651219+00:00",
+ "updated": "2026-12-28T09:30:54.562262+00:00",
  "last_scan": {
-  "items": 266,
-  "stories": 43,
-  "new": 3,
+  "items": 258,
+  "stories": 31,
+  "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)",
+   "GN: fotbalová reprezentace (HTTPError)"
+  ],
   "gemini": true
  }
 }
