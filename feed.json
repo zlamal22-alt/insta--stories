@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Zámořští experti větří další velký úspěch českého hokeje, od dvou útočníků čekají velké věci",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-cesi-budi-v-zamori-respekt-experti-webu-nhl-je-radi-mezi-favority-od-dvou-utocniku-cekaji-velke-veci-5601075",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 57,
-   "fmt": "reel",
-   "cz": true,
-   "hook": "",
-   "why": "oficiálně, český úhel: český",
-   "pub": "2026-12-26T13:11:22+01:00",
-   "found": "2026-12-26T12:40:31.295147+00:00",
-   "age_found": 29,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zámořští experti větří další velký úspěch českého hokeje, od dvou útočníků čekají velké věci\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-cesi-budi-v-zamori-respekt-experti-webu-nhl-je-radi-mezi-favority-od-dvou-utocniku-cekaji-velke-veci-5601075\nHáček: "
-  },
-  {
    "title": "Liberec prodloužil smlouvu s trenérem Kudrnou",
    "url": "https://www.sport.cz/clanek/hokej-extraliga-liberec-prodlouzil-smlouvu-s-trenerem-kudrnou-5601079",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Juventus Bracing for Large Offer from PSG for Yildiz\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxORzQtZTh4eVpSVmdiSElkRlVXOWt6alEzZWlTdUNKQmViWERCSEFuUTNpYWhNejF0Uk5mNS1IVm5wWEFBVkdqR3dweTJvTU9DSHM4VUd5dHY2SkJpc3ZGSXZRdzV6S090Rno1VVkyUXlTS1Q3bWtrQlJndWlxYV9ieGUyc0NRYTB5cWJzQlRnUkY0QQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Man Utd and PSG exchange ‘calls’ for shock transfer – ‘if not January, it will be the summer’",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0h4eHZDejh0eEdyTDhqa1VxbkJNMTZVbTl4dFlhRTR4aWtzR0t6eUhEUzJZa2dkM2RxNlVnS2FnTGF2ajQzbGtjLVhHNUZRWk5UcHNtODZDWUoxVGR0UVdkTV9majhER2RDZ2tHQXNnQ25xeDBTWm16Tjk5OUVOTkdlamFZMFhXWXlMMVZrMFJZdmM?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, PSG",
+   "pub": "2026-12-28T10:34:51+00:00",
+   "found": "2026-12-28T10:40:25.085184+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd and PSG exchange ‘calls’ for shock transfer – ‘if not January, it will be the summer’\nZdroj: https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0h4eHZDejh0eEdyTDhqa1VxbkJNMTZVbTl4dFlhRTR4aWtzR0t6eUhEUzJZa2dkM2RxNlVnS2FnTGF2ajQzbGtjLVhHNUZRWk5UcHNtODZDWUoxVGR0UVdkTV9majhER2RDZ2tHQXNnQ25xeDBTWm16Tjk5OUVOTkdlamFZMFhXWXlMMVZrMFJZdmM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T10:30:50.566331+00:00",
+ "updated": "2026-12-28T10:40:25.085184+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 39,
-  "new": 4,
+  "items": 267,
+  "stories": 37,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
