@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "AC Milán přehodnocuje plány. Tomori měl odejít, kvůli hororovému zranění Gily ale nejspíš zůstane",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnhtV0FSTHVyLWFMczBBcXpydTc1VnFRMUNhQlplWDJrcHdtVDRNZXhfd2V1engyQlFXd19mRVJrUlp0ek5neDBYQkpkc3lVYWlTSGtVTXc2WVVpVUNiUVE3RjgzRkpKSm54WjFkRnpib0t2MjhvVGJXTURvV194RzJwcUNST3E5Y05OM0IxOE1WN1lhQVpBbXU2ZDQ2UVdaNW1lN05BMjJ1ZmtxTm1rT2JXSkRJZm8?oc=5",
-   "outlets": "inFOTBAL",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, zranění",
-   "pub": "2026-12-26T10:42:07+00:00",
-   "found": "2026-12-26T10:50:26.870110+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: AC Milán přehodnocuje plány. Tomori měl odejít, kvůli hororovému zranění Gily ale nejspíš zůstane\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnhtV0FSTHVyLWFMczBBcXpydTc1VnFRMUNhQlplWDJrcHdtVDRNZXhfd2V1engyQlFXd19mRVJrUlp0ek5neDBYQkpkc3lVYWlTSGtVTXc2WVVpVUNiUVE3RjgzRkpKSm54WjFkRnpib0t2MjhvVGJXTURvV194RzJwcUNST3E5Y05OM0IxOE1WN1lhQVpBbXU2ZDQ2UVdaNW1lN05BMjJ1ZmtxTm1rT2JXSkRJZm8?oc=5\nHáček: "
-  },
-  {
    "title": "Man Utd reach decision on signing Arsenal striker target in January after he said yes to joining",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0FlbkdkcmZoXzNNVjZCUm5rRGVCaGJsMUtVaDJlSjY1cUVuNzB0UUdXcklUcWdBUWVCSEFiSHptZ0tBLVJzNkRlNnQ2dWtpTlRucGp4TzhKSWhDckl5cFU5WTZpeHNZbDE1NVhkd2EyWV9XUG9qNjY4d0U3MFl5N2hSNXB5Tno5dkN3a1NpLS02bTgwNkdyck9LaEp4ZFluUXQ0ZldhU2NWc2FEMDhCRg?oc=5",
    "outlets": "Football365",
@@ -4799,15 +4783,37 @@
    "age_found": 18,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zvláštní moment, český útočník nereagoval na podávanou ruku. Fanoušci se neshodnou\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zvlastni-moment-po-vyhre-cechu-na-ms-dvacitek-fanousci-se-neshodnou-5602340\nHáček: "
+  },
+  {
+   "title": "Trenér Popovic nečekaně skončil u australské fotbalové reprezentace",
+   "url": "https://www.sport.cz/clanek/fotbal-trener-popovic-necekane-skoncil-u-australske-fotbalove-reprezentace-5602342",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: reprezentace",
+   "pub": "2026-12-28T09:52:43+01:00",
+   "found": "2026-12-28T09:01:02.278898+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Trenér Popovic nečekaně skončil u australské fotbalové reprezentace\nZdroj: https://www.sport.cz/clanek/fotbal-trener-popovic-necekane-skoncil-u-australske-fotbalove-reprezentace-5602342\nHáček: "
   }
  ],
- "updated": "2026-12-28T08:50:36.752519+00:00",
+ "updated": "2026-12-28T09:01:02.278898+00:00",
  "last_scan": {
-  "items": 270,
-  "stories": 36,
-  "new": 6,
+  "items": 253,
+  "stories": 35,
+  "new": 8,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
