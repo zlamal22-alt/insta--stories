@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "ONLINE: Videomomenty ze zápasu Hradec Králové - Liberec",
-   "url": "https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-ze-zapasu-hradec-kralove-liberec-5601052",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Liberec",
-   "pub": "2026-12-26T14:00:00+01:00",
-   "found": "2026-12-26T13:10:25.231193+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Videomomenty ze zápasu Hradec Králové - Liberec\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-online-videomomenty-ze-zapasu-hradec-kralove-liberec-5601052\nHáček: "
-  },
-  {
    "title": "Češi budí v zámoří respekt. Experti NHL jim věští další medaili i individuální pocty",
    "url": "https://www.sport.cz/clanek/hokej-u20-ms-cesi-budi-v-zamori-respekt-experti-webu-nhl-je-radi-mezi-favority-od-dvou-utocniku-cekaji-velke-veci-5601075",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 60,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Brno čekalo 90 let. Ostrava, Olomouc a Plzeň si asi počkají ještě déle\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxNNVdval93MUVHU29ObUF6Mk1BREhDV25iMmVZRWZJbGpmd3ZVUXR3RFRDNWgya0RIcG5NSVB5YjhNS1VDd1BOSnotR1dFUVk4b3J1d0U4UlNvaFZLa3J0ME1BNjUtZHR5WXctV0o0dVl5aHVUUjZiZzJZN3lRcWtLZldhUlZudHBiSjcxdDUtd0FYZzNvVTYyRHU1WXg1OHJzZHE2Sl9CT2xjT3ByeHFSZzdkYw?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool must move mountains to sign creative genius Jurgen Klopp adores – opinion",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHQtd2VUTU1uT0FLN0o0S3ZLNWhzRkxXdXZiNlZIM1NBczZWOWQ5ejBRR0xhT2JTUEFpUkxhZDg2d0EwUzAtdmhJQ281enp0OVF6UHhjdE5BQmxOV1BaamdjTi1hOVBMMTZ1VDhYMkFsOUNROWFvNjBJYlBRc3c0elAtUVRDTjdjeTkxcEQ0ZkhMV2xiZ3FJRzUtREZmc2tuYTRrNENQN1VJX3c4RTlnclRTUlJuV1FGUFJYNlhuc3hud9IBxwFBVV95cUxNb3owNjByVzMyeDYyQm82YlZfR2FCWXRaaUR1WXM1VWFkMENuRjdzdmh3Tm1FaDMwUFJsQ2VYSDIyRGthUHBQQUJRMG1Yd0JFTnVxaUxMWTVHYmo1Q0I4ak5LSFBFV1FsNmF0UnN1cHdIY3lJUEg2NkVPWm10QmJxYzNuOENUM0xkTERWM0N3bXR5dW9hTkYyeUNKTTkxQ1l5bHJSWFNMaHZ3eGhiYU83d2x4bWpPQXVaYnIxRE1McGxRdGFUdVpZ?oc=5",
+   "outlets": "The Empire of The Kop",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool, Klopp",
+   "pub": "2026-12-28T11:38:46+00:00",
+   "found": "2026-12-28T11:50:29.583232+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool must move mountains to sign creative genius Jurgen Klopp adores – opinion\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHQtd2VUTU1uT0FLN0o0S3ZLNWhzRkxXdXZiNlZIM1NBczZWOWQ5ejBRR0xhT2JTUEFpUkxhZDg2d0EwUzAtdmhJQ281enp0OVF6UHhjdE5BQmxOV1BaamdjTi1hOVBMMTZ1VDhYMkFsOUNROWFvNjBJYlBRc3c0elAtUVRDTjdjeTkxcEQ0ZkhMV2xiZ3FJRzUtREZmc2tuYTRrNENQN1VJX3c4RTlnclRTUlJuV1FGUFJYNlhuc3hud9IBxwFBVV95cUxNb3owNjByVzMyeDYyQm82YlZfR2FCWXRaaUR1WXM1VWFkMENuRjdzdmh3Tm1FaDMwUFJsQ2VYSDIyRGthUHBQQUJRMG1Yd0JFTnVxaUxMWTVHYmo1Q0I4ak5LSFBFV1FsNmF0UnN1cHdIY3lJUEg2NkVPWm10QmJxYzNuOENUM0xkTERWM0N3bXR5dW9hTkYyeUNKTTkxQ1l5bHJSWFNMaHZ3eGhiYU83d2x4bWpPQXVaYnIxRE1McGxRdGFUdVpZ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-28T11:40:26.564034+00:00",
+ "updated": "2026-12-28T11:50:29.583232+00:00",
  "last_scan": {
-  "items": 267,
-  "stories": 35,
-  "new": 6,
+  "items": 266,
+  "stories": 37,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
