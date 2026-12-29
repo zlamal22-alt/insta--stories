@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Alkorta says Vinícius is no longer among the world's best and is not worth €100m now\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZblJDN0RlUzNUUXg1dHE5V3A0akotdExVOG5TYTAtWTRHSmg5b2hwWThxZGthTUhVLUlmYVN2WGNHcE8wOE1vUkxGQ1pmdEk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T02:00:38.631979+00:00",
+ "updated": "2026-12-29T02:10:27.168327+00:00",
  "last_scan": {
   "items": 261,
   "stories": 21,
-  "new": 6,
+  "new": 0,
   "pushed": 0,
   "failed": [],
   "gemini": true
