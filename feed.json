@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Příliš malý trest, stěžuje si norská hvězda po brutálním faulu. Osud zraněného hráče je nejistý",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-prilis-maly-trest-stezuje-si-norska-hvezda-po-brutalnim-faulu-osud-zraneneho-hrace-je-nejisty-5602132",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, zranění",
-   "pub": "2026-12-27T10:22:49+01:00",
-   "found": "2026-12-27T09:30:34.245717+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Příliš malý trest, stěžuje si norská hvězda po brutálním faulu. Osud zraněného hráče je nejistý\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-prilis-maly-trest-stezuje-si-norska-hvezda-po-brutalnim-faulu-osud-zraneneho-hrace-je-nejisty-5602132\nHáček: "
-  },
-  {
-   "title": "Michal Sadílek dostal 7 hlasů. Redaktoři ocenili i Hůlku",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDFUZENLRi1ybFJXLS1OY2NNMUJuVVl5bGk5VnV5Y0YtblNYWjV6MXJKRm1aY3daN3FRSnNFMmxpLUZWS2p5QmdGSlBlY3A0VmJLNllRX3J4OFNZSFB1S3RINUtXTXN4bVJ3RXU5R3k2Y0VuQjJzdkZQS3ZWdkhkZUpmVWFuaFEzMEx5NUpOTkZtRlpfNXhFUHVBVWZ0bGp1WGRGQlY3Vk0zaEpOY2xfVWZ5RXRmXzduNFc0WmN5T21mWXF5X2hKMGE2MVQzWmJaa25DdU9qb2FEX2xE?oc=5",
-   "outlets": "iSport.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sadílek",
-   "pub": "2026-12-27T09:15:00+00:00",
-   "found": "2026-12-27T09:30:34.245717+00:00",
-   "age_found": 16,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Michal Sadílek dostal 7 hlasů. Redaktoři ocenili i Hůlku\nZdroj: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDFUZENLRi1ybFJXLS1OY2NNMUJuVVl5bGk5VnV5Y0YtblNYWjV6MXJKRm1aY3daN3FRSnNFMmxpLUZWS2p5QmdGSlBlY3A0VmJLNllRX3J4OFNZSFB1S3RINUtXTXN4bVJ3RXU5R3k2Y0VuQjJzdkZQS3ZWdkhkZUpmVWFuaFEzMEx5NUpOTkZtRlpfNXhFUHVBVWZ0bGp1WGRGQlY3Vk0zaEpOY2xfVWZ5RXRmXzduNFc0WmN5T21mWXF5X2hKMGE2MVQzWmJaa25DdU9qb2FEX2xE?oc=5\nHáček: "
-  },
-  {
    "title": "Will Arsenal, Liverpool or Chelsea sign Alex Scott in January? Romano reveals all",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFFLRkhZZWtQcnEwM1BTa2c3Z0hHVWJfNkVHdkItXzVjM0N6U1RKaEtOUTlTT1NTSndHYTFXRDVwMmdrN1J3ZHpod2tHVU81SkpvaUd2Ry1QYUdfaXlyU0xKcnhYQU1kTUtVcXZsUmozbjBfNHZJbElpWEdVNEUzMkF0SVo0QjlvZnJLbUNB?oc=5",
    "outlets": "Football365",
@@ -4785,13 +4753,16 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Udogie gets complicated for Juventus: Tottenham won't loan him\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzRNVEwtN1JpWXFPSjVuakxhanNWVGVPRmdsbGpBczhKY3B5QmlOMDV0Tll5V0RVRFB4T1BLUEhUT0lNcklCN2pkSlh6Xy1TVjlfcHEtZU5fRnZ0TkxTQVFjYUVnR0kzdXNKTG1Gc3RjWVZEd0VTaE50dUVKakE1cVpPdXExcWttMU14T0pGSzNSbFNiQkhJSFVhcjNUQzhoUVE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T09:20:26.486628+00:00",
+ "updated": "2026-12-29T09:30:51.140498+00:00",
  "last_scan": {
   "items": 279,
-  "stories": 44,
-  "new": 8,
+  "stories": 38,
+  "new": 3,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: fotbalová reprezentace (HTTPError)"
+  ],
   "gemini": true
  }
 }
