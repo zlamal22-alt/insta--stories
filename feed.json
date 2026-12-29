@@ -4689,11 +4689,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dojemný vzkaz posily Sparty. Málem neudržela slzy\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-dojemny-vzkaz-posily-sparty-malem-neudrzela-slzy-5603167\nHáček: "
   }
  ],
- "updated": "2026-12-29T06:00:41.895200+00:00",
+ "updated": "2026-12-29T06:10:26.649008+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 32,
-  "new": 4,
+  "items": 277,
+  "stories": 33,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
