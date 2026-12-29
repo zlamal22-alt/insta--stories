@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Fotbalové přestupy ONLINE: Liberec má první zimní posilu, Sigma řeší slovenského obránce",
-   "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
-   "outlets": "Sport.cz, iSport",
-   "sources": 2,
-   "score": 55,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Liberec",
-   "pub": "2026-12-27T20:54:00+01:00",
-   "found": "2026-12-27T20:00:37.826628+00:00",
-   "age_found": 7,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Liberec má první zimní posilu, Sigma řeší slovenského obránce\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
-  },
-  {
    "title": "Chelsea and Tottenham target €35m striker after remarkable 24-goal breakthrough season",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXhpOWFxNm9FVlZ5V3M1WlgwVUhXbmNEVHV4MkwyVHVDeFdDRm8tUlNLTDZ0THdlNjc4clBlWFA1OElTa3lkUFRNZUVKMUp1bGRQSmE0X0J4cm5TOWlVNjBkcGU3RE9WdVQwUzVlZ2l5bXdLWkJfczR3ZV96UHpLNGVvUTd0dmRibjFTdzVKVDBmQ2RIX0NfQS1JTmYzTU9leWhRNkhDdlJDX3BlX0lISldibzlsc3JnbEE3ZEktejBvWnVnTkdz0gHMAUFVX3lxTFBGQ21fVjRvM3ZUY1dWbi1sOHRSalFPNWZhdVE0dC1HbnJTemt4ZjMyamloWDNCcnk5UEFYVVAyUFltZ0U5Y0lBYW9PTjc1eXpWbUZReDI4RUktWHZDQ3Z1UzI5OGEwMm1yMUVlazByM0NySmEtd2hIYWNrQThyRGNYdHQzUHBtWi1yWC1mZGUtOUo1bUlxZ2xUY0tnaG4wWEI0TTh6Zk44cUFiczNHMWl3ZTVIaVJWSmlfVkNmdU1TUU1hSVpMU0gzQjBLZg?oc=5",
    "outlets": "CaughtOffside",
@@ -4705,13 +4689,21 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Šlágr kola pro Duklu. Domácí formu potvrdilo Dynamo. Baník míří za sestupem\nZdroj: https://news.google.com/rss/articles/CBMixwFBVV95cUxQRmJobHI1MlBGOTFjOTF4UDVoSGZKeURhR05ITTJSUnppR3ExNDkwbHN0WS1uUXRSTi14TENBYy1faDduR0ZTckJJRXRkR0Rfc05YTllIZXpadjRnc0lTRjlFeTR1bEtId1lwVm9BLXh0WGhwU3o3Y1pmMmkzZFlPX3ZKQU1hc3NId0dSV2tabFZ4MVJRNEFSdG9oVjRmVFl2YWtTVncxdXEtR09yc2FmZ2U2UUh0UzBUb0VKQlNCY1lKbWFGSkRN?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T19:57:24.783388+00:00",
+ "updated": "2026-12-29T20:00:59.419370+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 51,
-  "new": 4,
+  "items": 249,
+  "stories": 30,
+  "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)",
+   "GN: fotbalová reprezentace (HTTPError)",
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
