@@ -4703,13 +4703,29 @@
    "age_found": 16,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Antonín Kinský může vychytat osmou nulu. Čeká ho Brighton\nZdroj: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWm1zQ2toZHFIRUdFVUtTMjRxWUkyNUhVX0RTam5mY09Ja2V4cnJ6NnZnemxMeGxIQlktbW1ZVW9jeXFpdWhzTk5TT3lyNUhhV1FhMTZ2U0RuSGZ5TWgwRG9KTjR6ZkVyV0hSbm9NSktZcTI3T18xUEpUR1NRQWh6a2lGYk95UXFOWVNBT0lnbnEtdS0yTkdCSE1POHIxdFRvcFBiZkhFT0tOclEwTFlrWVp5S1FtTnQxWk4yQ0ZQbkZTcnhCbXRRcDZYUmx6VE9zckhJMk04bnBlU3dzNGxZNDZiLXAybFJwbGc?oc=5\nHáček: "
+  },
+  {
+   "title": "Vémola narazil. Soupeř mu nedal šanci",
+   "url": "https://www.sport.cz/clanek/bojove-sporty-mma-vemola-narazil-souper-mu-nedal-sanci-5603342",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-29T23:17:37+01:00",
+   "found": "2026-12-29T22:20:24.251468+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola narazil. Soupeř mu nedal šanci\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-vemola-narazil-souper-mu-nedal-sanci-5603342\nHáček: "
   }
  ],
- "updated": "2026-12-29T22:10:33.088453+00:00",
+ "updated": "2026-12-29T22:20:24.251468+00:00",
  "last_scan": {
-  "items": 268,
-  "stories": 49,
-  "new": 11,
+  "items": 273,
+  "stories": 54,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
