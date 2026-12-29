@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Manchester United, Man Utd, Simon Stone",
-   "pub": "2026-12-27T21:11:37+00:00",
-   "found": "2026-12-27T21:20:25.574803+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rashford ends two-year wait for Man Utd goal - but no corner turned yet\nZdroj: https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Tottenham willing to meet release clause to sign £29m striker with 10 goals this season",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV1pJblV6QjVKeUM0MEJzeUliVDMwcXNELXRoOUJsbXBfLTZLc0dNaWpZYm96Q2g0R1E3UE1PcFdrbVhQbktWOWF3Z3BJaUh1VnZNVXZLd1JYNHBqTGhBdjh3bUFXTXdpbVpIaTdXYWtXR2owZ2FOYUZScWVhMmx3V1FqUlFaMXdRZU5DX2pqdXZLVDgwbUZWUnRCZDRqUWs4di02Q1pGLXoycktxcnkwS3BjaEI0VGR6SllTMFFjdEdaZw?oc=5",
    "outlets": "Spurs Web",
@@ -4671,12 +4655,28 @@
    "age_found": 27,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Decathlon named Sparta Praha commercial partner, eyes Kipsta kit deal in Czech first league\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XWUx6eTNyWFRDLUthRG1YWmNIbFcwaElDQ0VNNkI5b2J5bEFBVFBlUnMtRGpSbkkzRHRnMzQtS2dQT1hNQ3ZHRTRZLUREVVk?oc=5\nHáček: "
+  },
+  {
+   "title": "Slavia - Sparta | ONLINE | 31.12.2026 11:00 | Silvestrovské derby 2026/2027 | ŽIVĚ",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlRpYjlzeFBYWk5oREpjMTVJZWU2Qko2WHZnb0VNMHJkMHl6VVViNC1aZ2xOMDA1LTNQZlVFNGhxWmRBZE5fNlAycWZXUFRaWFNfY1ctaHNrSVJsU2dVYlZRLXJCenE0WkxES0lwMDN3ZFd4TVhCNWFiQ0FNRHRfQ24tMVEwTnByaDBLNFI5V0txckMtZFdJQTJHV0I1Z1Qzc05R?oc=5",
+   "outlets": "iSport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-29T21:15:14+00:00",
+   "found": "2026-12-29T21:20:27.057880+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia - Sparta | ONLINE | 31.12.2026 11:00 | Silvestrovské derby 2026/2027 | ŽIVĚ\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlRpYjlzeFBYWk5oREpjMTVJZWU2Qko2WHZnb0VNMHJkMHl6VVViNC1aZ2xOMDA1LTNQZlVFNGhxWmRBZE5fNlAycWZXUFRaWFNfY1ctaHNrSVJsU2dVYlZRLXJCenE0WkxES0lwMDN3ZFd4TVhCNWFiQ0FNRHRfQ24tMVEwTnByaDBLNFI5V0txckMtZFdJQTJHV0I1Z1Qzc05R?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T21:10:28.832724+00:00",
+ "updated": "2026-12-29T21:20:27.057880+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 38,
+  "items": 259,
+  "stories": 34,
   "new": 5,
   "pushed": 0,
   "failed": [],
