@@ -4751,13 +4751,29 @@
    "age_found": 59,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: VAR: Matyáš Vojta\nZdroj: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid Willing To Sell Vinicius Jr For €130m In January",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX193dGNpUWNab3lFU2JnQ251WGI5bW1ZcTlIRFIzREFBTnRiMkJGSHE0NU8xaWt4N25iMmtHQTUwaUNfcXQxbmlwXzE0Sy1BcnRXNHh4V3huY3JKWUQzNXhQWHJicEpBdi1iRlU3VUtvUmhxMnNzdF9JbGNhMTA2UWI2TWJ6ZXBHZXZZ?oc=5",
+   "outlets": "LEADERSHIP Newspapers",
+   "sources": 1,
+   "score": 38,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, Real Madrid, Vinicius",
+   "pub": "2026-12-29T18:13:59+00:00",
+   "found": "2026-12-29T18:50:27.280484+00:00",
+   "age_found": 36,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid Willing To Sell Vinicius Jr For €130m In January\nZdroj: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX193dGNpUWNab3lFU2JnQ251WGI5bW1ZcTlIRFIzREFBTnRiMkJGSHE0NU8xaWt4N25iMmtHQTUwaUNfcXQxbmlwXzE0Sy1BcnRXNHh4V3huY3JKWUQzNXhQWHJicEpBdi1iRlU3VUtvUmhxMnNzdF9JbGNhMTA2UWI2TWJ6ZXBHZXZZ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T18:40:44.609902+00:00",
+ "updated": "2026-12-29T18:50:27.280484+00:00",
  "last_scan": {
-  "items": 274,
-  "stories": 47,
-  "new": 9,
+  "items": 273,
+  "stories": 44,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
