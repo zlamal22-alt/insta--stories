@@ -4703,13 +4703,29 @@
    "age_found": 49,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Jakub Krejčí, který je svěřencem Jana Vondry,... | iROZHLAS - spolehlivé zprávy\nZdroj: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTndBR2NCc1VZbTBSUUlGc3QtbVo2dXdHOFlWb2pmV2ZONGxpRWpEN0J3c0kyQUFWSzRCMDhFZVRGSVl6cE9iMnB1U0ZHTmJyS0ppUy1jUm9BTE5tX0l3YzYta3p5cmM?oc=5\nHáček: "
+  },
+  {
+   "title": "Bayern Munich News: Real Madrid getting serious on Olise, Haaland?",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUlZZ3pJTDJOYndHUU5fUzhkdWlMNUdDR3FHNGwtXy1rZk9FSndVYU5XX3pfdHhXbmxoQzduaFBxM2tzNndHRlNrUktWOVZoTDFCOUFYM0dDMDhXdVdZbHVtd0FlSWVZN0kzdERMN2lDNkp6WEJ3MHktUmo5THZtUWVNdG5WNTVDWGRweWNUMk5pSHFnVm1TWnpUX005cHR2bjJoMU52cjViVjVqS1BYbVhzY0Y1T2R0Q1A0OUhUT1VDQWxhdzRPTW0tYmZWVEFxV1BOcnRwTWdkTnJodHBnUGFzTjBkakNuWHZhTzBSYVp6Tk9ObWF5ZjVkUklma2g3N2JvdEdsWQ?oc=5",
+   "outlets": "Bavarian Football Works",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Bayern",
+   "pub": "2026-12-29T05:00:00+00:00",
+   "found": "2026-12-29T05:10:30.362063+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich News: Real Madrid getting serious on Olise, Haaland?\nZdroj: https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUlZZ3pJTDJOYndHUU5fUzhkdWlMNUdDR3FHNGwtXy1rZk9FSndVYU5XX3pfdHhXbmxoQzduaFBxM2tzNndHRlNrUktWOVZoTDFCOUFYM0dDMDhXdVdZbHVtd0FlSWVZN0kzdERMN2lDNkp6WEJ3MHktUmo5THZtUWVNdG5WNTVDWGRweWNUMk5pSHFnVm1TWnpUX005cHR2bjJoMU52cjViVjVqS1BYbVhzY0Y1T2R0Q1A0OUhUT1VDQWxhdzRPTW0tYmZWVEFxV1BOcnRwTWdkTnJodHBnUGFzTjBkakNuWHZhTzBSYVp6Tk9ObWF5ZjVkUklma2g3N2JvdEdsWQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T05:00:42.241835+00:00",
+ "updated": "2026-12-29T05:10:30.362063+00:00",
  "last_scan": {
-  "items": 248,
-  "stories": 14,
-  "new": 1,
+  "items": 256,
+  "stories": 20,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
