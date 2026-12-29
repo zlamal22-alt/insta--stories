@@ -4767,13 +4767,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Famózní Souček: Jubileum oslavil dvěma góly. Přišlo i srovnání s Messim\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxQaEp6NG95a2oxYnk4N2ZTWEEzQWZOTnRwN1hPcU40czBBVjVZYnpjREg1b2FxYlVISk1JejJhQnYwZTRURTNGVHlzSFlDMGdZWHI4d0UxQUhyUUdXcl8yM0ZsaGxraktaWWM3R1NqcTQ5T0RYWXgwUnZoM04xWHhRZkVJRG1FSU1LS2xnUGMyZXVSLUpWWHRoN3dmSFE4dw?oc=5\nHáček: "
+  },
+  {
+   "title": "Parádní Součkův výkon. Dvakrát skóroval",
+   "url": "https://www.sport.cz/clanek/fotbal-premier-league-paradni-souckuv-vykon-dvakrat-skoroval-5603343",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Souček",
+   "pub": "2026-12-29T23:42:31+01:00",
+   "found": "2026-12-29T22:50:28.154359+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Parádní Součkův výkon. Dvakrát skóroval\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-paradni-souckuv-vykon-dvakrat-skoroval-5603343\nHáček: "
   }
  ],
- "updated": "2026-12-29T22:40:32.039217+00:00",
+ "updated": "2026-12-29T22:50:28.154359+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 55,
-  "new": 11,
+  "items": 260,
+  "stories": 56,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
