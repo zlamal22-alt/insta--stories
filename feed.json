@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool make decision on signing £25m former Arsenal star in January",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhNbmpGSVBEdHk3OFI0R3dJVk54ZVR6a3h1NE9zdllqRUZWS2NpZUtfVXVMbXZvY2ZoZ1RZTlR4VUloMTBXeUhoQmhpMzhCb0oyaEdIWW5lRExuQ2c5TUYtQjM4OWg3TDJTOHl2YnZvMnB3NkVTZEowbmpoUElmemQ1M1Via3NkWUV3dXRYWnJHRVN3NThBN21uT3h6U1FNWHhtOFg0Y1Y?oc=5",
-   "outlets": "Liverpool FC",
-   "sources": 1,
-   "score": 48,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Liverpool, Arsenal",
-   "pub": "2026-12-27T15:57:17+00:00",
-   "found": "2026-12-27T16:00:42.017634+00:00",
-   "age_found": 3,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool make decision on signing £25m former Arsenal star in January\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGhNbmpGSVBEdHk3OFI0R3dJVk54ZVR6a3h1NE9zdllqRUZWS2NpZUtfVXVMbXZvY2ZoZ1RZTlR4VUloMTBXeUhoQmhpMzhCb0oyaEdIWW5lRExuQ2c5TUYtQjM4OWg3TDJTOHl2YnZvMnB3NkVTZEowbmpoUElmemQ1M1Via3NkWUV3dXRYWnJHRVN3NThBN21uT3h6U1FNWHhtOFg0Y1Y?oc=5\nHáček: "
-  },
-  {
-   "title": "Fulham Rule Out January Exit for Calvin Bassey",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUlpQl9OZUlnY1dSWllJN2FEaGJxRkFKajRab3c3cGZfYng5djVUY1hPYTEtQ1lya2I1X0VQczZ5S1BJMFNDTF9XTDVjWFJzLTBRaHoxLTBSVUdnZVJrRnR4TmRPZzR4Nkhxb1hPR1dKbXVBclgxX0hRZmtRN3JHb2RtaGF5TEpvcjFxeDI0RQ?oc=5",
-   "outlets": "Head Topics, LEADERSHIP Newspapers",
-   "sources": 2,
-   "score": 36,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Inter, Milan",
-   "pub": "2026-12-27T15:31:48+00:00",
-   "found": "2026-12-27T16:00:42.017634+00:00",
-   "age_found": 28,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fulham Rule Out January Exit for Calvin Bassey\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxNZUlpQl9OZUlnY1dSWllJN2FEaGJxRkFKajRab3c3cGZfYng5djVUY1hPYTEtQ1lya2I1X0VQczZ5S1BJMFNDTF9XTDVjWFJzLTBRaHoxLTBSVUdnZVJrRnR4TmRPZzR4Nkhxb1hPR1dKbXVBclgxX0hRZmtRN3JHb2RtaGF5TEpvcjFxeDI0RQ?oc=5\nHáček: "
-  },
-  {
    "title": "Útočník Pedro při návratu do sestavy Chelsea nasázel nováčkovi hattrick",
    "url": "https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172",
    "outlets": "Sport.cz",
@@ -4577,11 +4545,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liberec má první zimní posilu. Koho přivedl ze Slovenska?\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXl0eE53aTMza0JQTFdTR1Y2aFk1TWxwdmp0RWdTSzh6LVVmdlA4UUpxbklQY1ZSVkVfUTc2VkNCQ1AweTczRnE1MEZFTFBrSXM0WnJGM0RDS1VoWkl0NTBUbVM4N1V5eFZ0eXB4eVh1Q1VjcGZPZGN2dEpaNzJjSFBkQ2R0c0tUQUVpQnlGSDVyM2xFWmNHY2J3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T15:50:26.525708+00:00",
+ "updated": "2026-12-29T16:00:41.954944+00:00",
  "last_scan": {
-  "items": 292,
-  "stories": 49,
-  "new": 9,
+  "items": 284,
+  "stories": 41,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
