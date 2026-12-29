@@ -4751,13 +4751,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ronald Araujo: Liverpool future and Barcelona buyout option\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTVJmZHZZMTEzNlo4YTd0OTk0WWpYRnBScXZHclJMTmNXUmlHbE9waEtMT1Q3Z1ZOdC1ESUlyVEhIUDEyUjVZUXItWW5GblNWUG1WUWlZVHF0WmhaRHR0bTRyYXZnSjFXUWRWcVNDU0dlSUJyTUUwOURsZm4xM1c3a0l4RkZJY0hnZ2VIbWhrTl9OZGVHYm0yQUxmdV9TUkV4YTQ2X1EwblZEbzdBaWh1UHBMX1EzWU1Y?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano Confirms 26 Goal Striker Has Been “Offered” To Man Utd But There’s An Issue",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2ZrWU15OHVZSXh1Y1BGQnQtUG1jVFN4SXV5U0N6YmdYTkMzX20tVk5sWElMZkJjTlE5M1hzQV92OUY4VE1QeDRrQWtVUUdDQlFtYkZlbTBGUVNPUDRya0wyeURhSlVjSXljdm11eC1NRmhGM01sUmgzaWRiQjRRajB5djU5ZjFRMHUzMWxrTG9iOTlXZ2JCVUVlTzN3QU1HajdJZk9kRUVXelhuYzl0Mksxb1hKTTI5ejVHRUxNT0MwVUo2RmxfZXBqaw?oc=5",
+   "outlets": "ManUNews.com",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Romano",
+   "pub": "2026-12-29T03:10:04+00:00",
+   "found": "2026-12-29T03:20:26.787694+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano Confirms 26 Goal Striker Has Been “Offered” To Man Utd But There’s An Issue\nZdroj: https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2ZrWU15OHVZSXh1Y1BGQnQtUG1jVFN4SXV5U0N6YmdYTkMzX20tVk5sWElMZkJjTlE5M1hzQV92OUY4VE1QeDRrQWtVUUdDQlFtYkZlbTBGUVNPUDRya0wyeURhSlVjSXljdm11eC1NRmhGM01sUmgzaWRiQjRRajB5djU5ZjFRMHUzMWxrTG9iOTlXZ2JCVUVlTzN3QU1HajdJZk9kRUVXelhuYzl0Mksxb1hKTTI5ejVHRUxNT0MwVUo2RmxfZXBqaw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T03:00:45.162796+00:00",
+ "updated": "2026-12-29T03:20:26.787694+00:00",
  "last_scan": {
-  "items": 267,
-  "stories": 22,
-  "new": 4,
+  "items": 261,
+  "stories": 20,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
