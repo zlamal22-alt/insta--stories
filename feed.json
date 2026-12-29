@@ -4719,13 +4719,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich News: Real Madrid getting serious on Olise, Haaland?\nZdroj: https://news.google.com/rss/articles/CBMihwJBVV95cUxPNUlZZ3pJTDJOYndHUU5fUzhkdWlMNUdDR3FHNGwtXy1rZk9FSndVYU5XX3pfdHhXbmxoQzduaFBxM2tzNndHRlNrUktWOVZoTDFCOUFYM0dDMDhXdVdZbHVtd0FlSWVZN0kzdERMN2lDNkp6WEJ3MHktUmo5THZtUWVNdG5WNTVDWGRweWNUMk5pSHFnVm1TWnpUX005cHR2bjJoMU52cjViVjVqS1BYbVhzY0Y1T2R0Q1A0OUhUT1VDQWxhdzRPTW0tYmZWVEFxV1BOcnRwTWdkTnJodHBnUGFzTjBkakNuWHZhTzBSYVp6Tk9ObWF5ZjVkUklma2g3N2JvdEdsWQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Detroit s Postavou v bráně ukončil sérii Buffala",
+   "url": "https://www.sport.cz/clanek/hokej-nhl-detroit-s-postavou-v-brane-ukoncil-serii-buffala-5603178",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-29T06:12:46+01:00",
+   "found": "2026-12-29T05:20:25.863052+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Detroit s Postavou v bráně ukončil sérii Buffala\nZdroj: https://www.sport.cz/clanek/hokej-nhl-detroit-s-postavou-v-brane-ukoncil-serii-buffala-5603178\nHáček: "
   }
  ],
- "updated": "2026-12-29T05:10:30.362063+00:00",
+ "updated": "2026-12-29T05:20:25.863052+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 20,
-  "new": 3,
+  "items": 260,
+  "stories": 25,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
