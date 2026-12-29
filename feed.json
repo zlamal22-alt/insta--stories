@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Zabystřan byl ve druhém tréninku na sjezd SP lyžařů v Bormiu padesátý",
-   "url": "https://www.sport.cz/clanek/zimni-sporty-lyzovani-zabystran-byl-ve-druhem-treninku-na-sjezd-sp-lyzaru-v-bormiu-padesaty-5602151",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: český",
-   "pub": "2026-12-27T12:52:21+01:00",
-   "found": "2026-12-27T12:00:41.010949+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zabystřan byl ve druhém tréninku na sjezd SP lyžařů v Bormiu padesátý\nZdroj: https://www.sport.cz/clanek/zimni-sporty-lyzovani-zabystran-byl-ve-druhem-treninku-na-sjezd-sp-lyzaru-v-bormiu-padesaty-5602151\nHáček: "
-  },
-  {
    "title": "Inter president Marotta reveals Barcelona's summer approach for 'great captain' Martinez",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlR6czFpYjVSQzRkbFNYYWtXc0RHTUVfM2dWeEVwMkJZbjFnYmo2UV9hNnJ0MVEwSTVncHZaWlN1RjdjUWhmaTM3RXo2LWUyQkxwTFhLOHZJbW5KQXhsUWstaHVObzVza05URy13YmgtUldrYXNfSVZ4YzB2YXN2MzBWRUloVFpEQUM1ZTA3bVVYUjhELXBGWW9HQmFPdw?oc=5",
    "outlets": "AllFootball",
@@ -4799,13 +4783,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Gwangju FC Manager Sacked Just a Day After Disbandment Threat; Winter Camp Canceled and Audit Launched\nZdroj: https://news.google.com/rss/articles/CBMibkFVX3lxTFBhR0JMNnZWQjU4UzZhX1ItYm9keGd4WEhqWkhPZlRfSFZCOVA2WHpNWGIzaG1wTUd5amVNLWVHZGxXV0xPckRBbHB4RUZtMUgwaFR4aHFlZTRWRVBYY3h3a1NxR0llbFlFQWRwc013?oc=5\nHáček: "
+  },
+  {
+   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2026-12-29T11:39:58+00:00",
+   "found": "2026-12-29T11:50:26.374416+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pogba urges legends to stop 'killing' Man Utd in media\nZdroj: https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-29T11:40:26.899398+00:00",
+ "updated": "2026-12-29T11:50:26.374416+00:00",
  "last_scan": {
-  "items": 299,
-  "stories": 54,
-  "new": 9,
+  "items": 301,
+  "stories": 55,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
