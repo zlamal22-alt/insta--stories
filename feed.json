@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5",
-   "outlets": "FotbalPortal.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Plzeň",
-   "pub": "2026-12-27T18:08:00+00:00",
-   "found": "2026-12-27T18:20:29.273798+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5\nHáček: "
-  },
-  {
    "title": "Rashford scores as Man Utd win to move out of drop zone",
    "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
    "outlets": "Sky Sports",
@@ -4703,13 +4687,45 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Další rána pro Montreal, přišel už o třetího útočníka\nZdroj: https://www.sport.cz/clanek/hokej-nhl-dalsi-rana-pro-montreal-prisel-uz-o-tretiho-utocnika-5603217\nHáček: "
+  },
+  {
+   "title": "Man Utd react to ex-Chelsea star being 'offered' to Mauricio Pochettino as shock January signing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUhiLWI0WUVrUFBNSUNzRFlTOTFrWmZEZU9IVlB3Y1l5c0MwcG5reDZHMVFBN0hrbFRvQWNOeE5NcXI2QXdmMHdHLTV3MDhXRDVPZTFvWjR4QXN5cFY3WFNEVDZ1Y09YTFhwb2F2LXh4VElIS0xObGRUanAya1lILXA5X0pLSmZ4QWlYT0RXc210YUc3WGMwc2l6NHMxM3M3Wlk5b3Zn?oc=5",
+   "outlets": "Football365",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Chelsea",
+   "pub": "2026-12-29T18:09:15+00:00",
+   "found": "2026-12-29T18:20:38.540131+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd react to ex-Chelsea star being 'offered' to Mauricio Pochettino as shock January signing\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUhiLWI0WUVrUFBNSUNzRFlTOTFrWmZEZU9IVlB3Y1l5c0MwcG5reDZHMVFBN0hrbFRvQWNOeE5NcXI2QXdmMHdHLTV3MDhXRDVPZTFvWjR4QXN5cFY3WFNEVDZ1Y09YTFhwb2F2LXh4VElIS0xObGRUanAya1lILXA5X0pLSmZ4QWlYT0RXc210YUc3WGMwc2l6NHMxM3M3Wlk5b3Zn?oc=5\nHáček: "
+  },
+  {
+   "title": "PSG Reach Vinicius Junior Decision Entering January Transfer Window—Report",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMk9WX29fN0dXSHFHb3BDM19EQ0l5bzJHUV93emsxQ2NCd0JWTk5QTXF5bjA1NnExaFp1Qlc3TmZGQVZtREFObkJWb3J1REhRcDJWTWU0M1d0VGxrLU4tNzJVY3VISG5IZWN0eThrN2JEZ2xXSDRTNHhNUjN5ZE43TURieG12QzlabVZLOHZn?oc=5",
+   "outlets": "Sports Illustrated",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, PSG, Vinicius",
+   "pub": "2026-12-29T18:15:00+00:00",
+   "found": "2026-12-29T18:20:38.540131+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG Reach Vinicius Junior Decision Entering January Transfer Window—Report\nZdroj: https://news.google.com/rss/articles/CBMijgFBVV95cUxPMk9WX29fN0dXSHFHb3BDM19EQ0l5bzJHUV93emsxQ2NCd0JWTk5QTXF5bjA1NnExaFp1Qlc3TmZGQVZtREFObkJWb3J1REhRcDJWTWU0M1d0VGxrLU4tNzJVY3VISG5IZWN0eThrN2JEZ2xXSDRTNHhNUjN5ZE43TURieG12QzlabVZLOHZn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T18:10:26.759084+00:00",
+ "updated": "2026-12-29T18:20:38.540131+00:00",
  "last_scan": {
-  "items": 287,
-  "stories": 50,
-  "new": 6,
+  "items": 290,
+  "stories": 54,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
