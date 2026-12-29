@@ -4783,13 +4783,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ben Jacobs: Espanyol buy out Roberto Fernández's rights as Everton hold talks\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nT3d4OUJJa1VRYTZRcjc0M0xFS1oyWUdYbi1yMzU3VHBGQkxOcXEtbnNlQ1hjRzNuekVUVHBJVW56YVBuR3VGV3FQYjhsZ0pVNHVod0hrRQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool want to sign Real Madrid's Carreras — is it the end for Kerkez?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjJyZUd4bWk5emtwRDZzNmpCbXVRQlgtX3JHQ1hZU1NraUdEaWNlUlpNSk9yS0Flbm5iRW5QOTlIS3ZFd3VqcGNKc2ZHWmFzQXd5ZVg0MFdCNHQ4YkJwZ09xaXBZclNNTENFUWdhSVlJZktBdy1XVWRjOXJoYTExZGVDTjhZcEJra0lnUXJmNDFHZ3lwNVNGT0FsZ2RMejNNTUZDQUh1eklTRTBSVjBBenJwQW5IRS1ZNk5tOU1RQTdSdw?oc=5",
+   "outlets": "Rousing The Kop",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Liverpool",
+   "pub": "2026-12-29T13:00:00+00:00",
+   "found": "2026-12-29T13:10:25.295579+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool want to sign Real Madrid's Carreras — is it the end for Kerkez?\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRjJyZUd4bWk5emtwRDZzNmpCbXVRQlgtX3JHQ1hZU1NraUdEaWNlUlpNSk9yS0Flbm5iRW5QOTlIS3ZFd3VqcGNKc2ZHWmFzQXd5ZVg0MFdCNHQ4YkJwZ09xaXBZclNNTENFUWdhSVlJZktBdy1XVWRjOXJoYTExZGVDTjhZcEJra0lnUXJmNDFHZ3lwNVNGT0FsZ2RMejNNTUZDQUh1eklTRTBSVjBBenJwQW5IRS1ZNk5tOU1RQTdSdw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T13:00:45.245264+00:00",
+ "updated": "2026-12-29T13:10:25.295579+00:00",
  "last_scan": {
   "items": 286,
-  "stories": 49,
-  "new": 4,
+  "stories": 47,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
