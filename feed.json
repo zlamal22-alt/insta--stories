@@ -4575,13 +4575,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Maděrová jako zimní královna. Česká reprezentantka zazářila a triumfovala na olympiádě\nZdroj: https://news.google.com/rss/articles/CBMizgFBVV95cUxQaHV1UFR4MGZvWWE3dkpVdGpZdllydGNmRDd5eGlObUkxMEo4UGRWMklxYVRPdHh3RWlQOG1MYmZMZ0NHLWo1RkxVbkhBWlRRLWFZd3lDak5TX1FjZklNbnNENUF6QzdZQ21qRF80MTJIVEdBTEt2bXZBZjhSc2F3Znp5bWFPTnIxcURjQkY4eUZjU1hLM3NtcnQ0eUdCSnRPZm5waE81WXEzVG1TWEVaUk5FNU82Qm5VcDhRdGFYcnZsQTA5aHFBcldtaVpWZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Here we go! Napoli seal €13 million deal for Brazilian midfield talent",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFlaNm1pVUNuRDJFOFkzNkZDTDJqVHpnOGpDVllQQnQyZURaZTVMcV9jLXpnTU51Z2RyVU5BVnF3YUIzOXdaaWV5d09BQ1A1T05tZThZX2hGZjdsNFp6SVRsaUlZWjVvbnp1TVdpUEY0T2dUd0FvTXBzX2YyNHAyWDFQc1BiYkFlTDJvbUIxNXNOeElWRnllMkZVdHRrRms?oc=5",
+   "outlets": "Dailysports",
+   "sources": 1,
+   "score": 67,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, here we go, velká částka",
+   "pub": "2026-12-29T16:51:14+00:00",
+   "found": "2026-12-29T17:00:45.360079+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Here we go! Napoli seal €13 million deal for Brazilian midfield talent\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFlaNm1pVUNuRDJFOFkzNkZDTDJqVHpnOGpDVllQQnQyZURaZTVMcV9jLXpnTU51Z2RyVU5BVnF3YUIzOXdaaWV5d09BQ1A1T05tZThZX2hGZjdsNFp6SVRsaUlZWjVvbnp1TVdpUEY0T2dUd0FvTXBzX2YyNHAyWDFQc1BiYkFlTDJvbUIxNXNOeElWRnllMkZVdHRrRms?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T16:50:26.949741+00:00",
+ "updated": "2026-12-29T17:00:45.360079+00:00",
  "last_scan": {
-  "items": 280,
-  "stories": 46,
-  "new": 4,
+  "items": 276,
+  "stories": 41,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
