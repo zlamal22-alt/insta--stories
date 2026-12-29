@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Inter weigh up Donnarumma move  - Monday's gossip",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC, BBC Sport",
-   "sources": 2,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Liverpool, Arsenal",
-   "pub": "2026-12-27T20:48:13+00:00",
-   "found": "2026-12-27T21:00:40.151219+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Inter weigh up Donnarumma move  - Monday's gossip\nZdroj: https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "SESTŘIHY: Čisté konto Kinského, Horníček proti City. United vyhráli, Arsenal ztratil",
    "url": "https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html",
    "outlets": "iSport",
@@ -4735,13 +4719,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool can sign an even better star than Wirtz in deal for £84m talent\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2E1RGFoSkhsc1FVc2xDOUN2NXVmdGg0TW96UHZsTFdqQVljOVJzZXNyUnQ4amdUTzBDT3VlN1ZQSXRYWjBMaGwwMUlSaGJGUG81c2d4Ml9iOTJZNTFyR0xyZGxtbk5lanRtSHByLWo3dWZxR2FuNWVLWE91aXVXbXZWTVJxa2Q2VlpLV3BJZjVlanU0Mmo2MmFzUQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Decathlon named Sparta Praha commercial partner, eyes Kipsta kit deal in Czech first league",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XWUx6eTNyWFRDLUthRG1YWmNIbFcwaElDQ0VNNkI5b2J5bEFBVFBlUnMtRGpSbkkzRHRnMzQtS2dQT1hNQ3ZHRTRZLUREVVk?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Sparta",
+   "pub": "2026-12-29T20:34:00+00:00",
+   "found": "2026-12-29T21:00:42.756880+00:00",
+   "age_found": 27,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Decathlon named Sparta Praha commercial partner, eyes Kipsta kit deal in Czech first league\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XWUx6eTNyWFRDLUthRG1YWmNIbFcwaElDQ0VNNkI5b2J5bEFBVFBlUnMtRGpSbkkzRHRnMzQtS2dQT1hNQ3ZHRTRZLUREVVk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T20:50:30.646889+00:00",
+ "updated": "2026-12-29T21:00:42.756880+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 49,
-  "new": 7,
+  "items": 275,
+  "stories": 43,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
