@@ -4687,13 +4687,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dojemný vzkaz posily Sparty. Málem neudržela slzy\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-dojemny-vzkaz-posily-sparty-malem-neudrzela-slzy-5603167\nHáček: "
+  },
+  {
+   "title": "HERE WE GO! Pitarch OUT! REAL MADRID Want Mac Allister! Mastantuono to NAPOLI?!",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2RCRWliU0V1NXk0T2FDUjRpNzlNX3pIRXJNQkN1c0QwMXE1QTRnc1UtSVF1ZTl3Z19jSHBlenZmZG5iOF9KUkQtUDZmU281TzkzRFhBMWVuWmlDeTNhNVVDcXFQUUJFNTZmMkpVT1pZcFgwR2wxbURiVWEwOVYzN3JiblFDX0wxZFM0M05FMU1tRXN2Y05MRVg4ZkJDc0l4MjI0czJYWjk1SW5LeUY3TGJjVDB1ZVU?oc=5",
+   "outlets": "OneFootball",
+   "sources": 1,
+   "score": 65,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, here we go, Real Madrid",
+   "pub": "2026-12-29T06:08:26+00:00",
+   "found": "2026-12-29T06:20:25.940722+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: HERE WE GO! Pitarch OUT! REAL MADRID Want Mac Allister! Mastantuono to NAPOLI?!\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2RCRWliU0V1NXk0T2FDUjRpNzlNX3pIRXJNQkN1c0QwMXE1QTRnc1UtSVF1ZTl3Z19jSHBlenZmZG5iOF9KUkQtUDZmU281TzkzRFhBMWVuWmlDeTNhNVVDcXFQUUJFNTZmMkpVT1pZcFgwR2wxbURiVWEwOVYzN3JiblFDX0wxZFM0M05FMU1tRXN2Y05MRVg4ZkJDc0l4MjI0czJYWjk1SW5LeUY3TGJjVDB1ZVU?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T06:10:26.649008+00:00",
+ "updated": "2026-12-29T06:20:25.940722+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 33,
-  "new": 5,
+  "items": 279,
+  "stories": 34,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
