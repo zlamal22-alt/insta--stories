@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Česko – Lotyšsko 4:1. Drtivá střelecká převaha juniorů a souboj se skvělým brankářem",
-   "url": "https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483630/online-cesko-lotyssko-juniory-ceka-druhy-zapas-na-ms-zustanou-stoprocentni.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: česká",
-   "pub": "2026-12-27T21:35:00+01:00",
-   "found": "2026-12-27T20:50:29.065577+00:00",
-   "age_found": 15,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Česko – Lotyšsko 4:1. Drtivá střelecká převaha juniorů a souboj se skvělým brankářem\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483630/online-cesko-lotyssko-juniory-ceka-druhy-zapas-na-ms-zustanou-stoprocentni.html\nHáček: "
-  },
-  {
    "title": "Inter weigh up Donnarumma move  - Monday's gossip",
    "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC, BBC Sport",
@@ -4735,13 +4719,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: English Club Share Statement as Player Sacked Immediately After 2 Horror Red Cards in 3 Games\nZdroj: https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDQxMWVtX2ZiazV6RUpybnJfWDNUbWRJVWhxdk9oVmItendXV25MMHVuU2JzUF9QZWhsR0NsWWVOME9OWm4tVW5XYVVZYmw0YXpzLTBqTmczQWJMV3MxTmVocGp6MV93SVc1WEh4Z2JLUGdpeGhjTmpITGlCZXhFS2Vxb2pObFlfVFRHVWJqbw?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool can sign an even better star than Wirtz in deal for £84m talent",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2E1RGFoSkhsc1FVc2xDOUN2NXVmdGg0TW96UHZsTFdqQVljOVJzZXNyUnQ4amdUTzBDT3VlN1ZQSXRYWjBMaGwwMUlSaGJGUG81c2d4Ml9iOTJZNTFyR0xyZGxtbk5lanRtSHByLWo3dWZxR2FuNWVLWE91aXVXbXZWTVJxa2Q2VlpLV3BJZjVlanU0Mmo2MmFzUQ?oc=5",
+   "outlets": "Football FanCast",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Liverpool",
+   "pub": "2026-12-29T20:46:19+00:00",
+   "found": "2026-12-29T20:50:30.646889+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool can sign an even better star than Wirtz in deal for £84m talent\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2E1RGFoSkhsc1FVc2xDOUN2NXVmdGg0TW96UHZsTFdqQVljOVJzZXNyUnQ4amdUTzBDT3VlN1ZQSXRYWjBMaGwwMUlSaGJGUG81c2d4Ml9iOTJZNTFyR0xyZGxtbk5lanRtSHByLWo3dWZxR2FuNWVLWE91aXVXbXZWTVJxa2Q2VlpLV3BJZjVlanU0Mmo2MmFzUQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T20:40:28.502340+00:00",
+ "updated": "2026-12-29T20:50:30.646889+00:00",
  "last_scan": {
-  "items": 280,
-  "stories": 48,
-  "new": 10,
+  "items": 279,
+  "stories": 49,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
