@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Slavia si vyhlédla náhradu za Chorého. Gruzínský střelec je však také v hledáčku jiných",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG5ySWhCODF1Ung1WEl0dnlCMVFjYkhjN1ZHUHAxVmgxVks5X0p3dmI4MmZDdDhUczktZkJmTl9nTmZQYUs5UWttQXRETF9DVXVRV1RHVHBzdDl5NDh5aUwwYXZvVGtDRlg4NWxtdEI0Z0lneDBSZFdiR29GZzVLeDFhUGM2QnhVWVZJRm82RzRCTGpSb2l1YUNzRnNvSElpUHJ0eWh4VkQ5Mm4tajVVcnllTDMyeWJweHNuVTFIVWs0Zw?oc=5",
-   "outlets": "Sportwin.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Slavia",
-   "pub": "2026-12-27T15:19:00+00:00",
-   "found": "2026-12-27T15:20:30.281203+00:00",
-   "age_found": 2,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia si vyhlédla náhradu za Chorého. Gruzínský střelec je však také v hledáčku jiných\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeG5ySWhCODF1Ung1WEl0dnlCMVFjYkhjN1ZHUHAxVmgxVks5X0p3dmI4MmZDdDhUczktZkJmTl9nTmZQYUs5UWttQXRETF9DVXVRV1RHVHBzdDl5NDh5aUwwYXZvVGtDRlg4NWxtdEI0Z0lneDBSZFdiR29GZzVLeDFhUGM2QnhVWVZJRm82RzRCTGpSb2l1YUNzRnNvSElpUHJ0eWh4VkQ5Mm4tajVVcnllTDMyeWJweHNuVTFIVWs0Zw?oc=5\nHáček: "
-  },
-  {
-   "title": "Bakrar: Rijeka director says no official bid for Ahly forward",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSUhkYTFsakdSSVZCVmE2YTVZbnJ4amZzSXV4Q0N3czhERzBMUTlJU2g3NW9tUm11cUhENjFmM3VBSVJrTk5DM1U0Tms?oc=5",
-   "outlets": "jadwallive.com",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně",
-   "pub": "2026-12-27T14:57:25+00:00",
-   "found": "2026-12-27T15:20:30.281203+00:00",
-   "age_found": 23,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bakrar: Rijeka director says no official bid for Ahly forward\nZdroj: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUSUhkYTFsakdSSVZCVmE2YTVZbnJ4amZzSXV4Q0N3czhERzBMUTlJU2g3NW9tUm11cUhENjFmM3VBSVJrTk5DM1U0Tms?oc=5\nHáček: "
-  },
-  {
    "title": "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
    "url": "https://www.skysports.com/watch/video/13627866/goal-j-pedro-62-coventry-0-3-chelsea",
    "outlets": "Sky Sports",
@@ -4703,13 +4671,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta získala Nemanju Tekijaškiho. Proč potřebovala stopera?\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxOdHBmOWJRNVMwQ3llWmhDM0pfMU5rbThtdjNYMi1ZaGVtS2luOXZnZHNFUlhuV2VZVzJUak9KSFdLckN0UXJZdXUtMUV5M2hpdE43ZEt4N3pwR1lhNGo1aVhqZ1VUalNoNWs0ZHZxVl9xTzVkT2Y0SHFZTmZoRVktYkYzMWhBMnN0VEM3dDUxUFpFckd6MmZFVk8wcDVuVkFUWGZDMGZ3?oc=5\nHáček: "
+  },
+  {
+   "title": "Liberec má první zimní posilu. Koho přivedl ze Slovenska?",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXl0eE53aTMza0JQTFdTR1Y2aFk1TWxwdmp0RWdTSzh6LVVmdlA4UUpxbklQY1ZSVkVfUTc2VkNCQ1AweTczRnE1MEZFTFBrSXM0WnJGM0RDS1VoWkl0NTBUbVM4N1V5eFZ0eXB4eVh1Q1VjcGZPZGN2dEpaNzJjSFBkQ2R0c0tUQUVpQnlGSDVyM2xFWmNHY2J3?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Liberec",
+   "pub": "2026-12-29T15:11:22+00:00",
+   "found": "2026-12-29T15:20:26.677721+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liberec má první zimní posilu. Koho přivedl ze Slovenska?\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxQSXl0eE53aTMza0JQTFdTR1Y2aFk1TWxwdmp0RWdTSzh6LVVmdlA4UUpxbklQY1ZSVkVfUTc2VkNCQ1AweTczRnE1MEZFTFBrSXM0WnJGM0RDS1VoWkl0NTBUbVM4N1V5eFZ0eXB4eVh1Q1VjcGZPZGN2dEpaNzJjSFBkQ2R0c0tUQUVpQnlGSDVyM2xFWmNHY2J3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T15:10:29.548862+00:00",
+ "updated": "2026-12-29T15:20:26.677721+00:00",
  "last_scan": {
-  "items": 288,
-  "stories": 48,
-  "new": 13,
+  "items": 292,
+  "stories": 49,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
