@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Rashford scores as Man Utd win to move out of drop zone",
-   "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Manchester United, Man Utd, Sky Sports",
-   "pub": "2026-12-27T18:30:00+00:00",
-   "found": "2026-12-27T18:40:29.282287+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rashford scores as Man Utd win to move out of drop zone\nZdroj: https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611\nHáček: "
-  },
-  {
-   "title": "SESTŘIHY: Kinský má sedmé čisté konto, Horníček inkasoval. United už nejsou poslední",
-   "url": "https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 45,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Kinský, Liverpool",
-   "pub": "2026-12-27T19:25:00+01:00",
-   "found": "2026-12-27T18:40:29.282287+00:00",
-   "age_found": 15,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: SESTŘIHY: Kinský má sedmé čisté konto, Horníček inkasoval. United už nejsou poslední\nZdroj: https://isport.blesk.cz/clanek/fotbal-zahranici-anglie-premier-league/483609/online-kinsky-hraje-proti-bournemouthu-hornicek-se-postavi-haalandovi-v-akci-i-liverpool.html\nHáček: "
-  },
-  {
    "title": "Schick mezi nejlepšími střelci Evropy. Kolikátý je a co umí Hložek?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pHRUp0TG5BRDBjajVQUTNYT3FWbVF4dUFVMkF4NFhVeERYY1hvOUdlLW5BOVFVUDZtWHBCd3BjMU44WVhJYUlwejdTUmItSnZzYkV1d29pSmxxalItQXZiRUZVeGhJMmZkeXRuWUFqdTlHM0NBMjhsSXo4UnJCekVScl9jQmhSZGNIbXYyT2pfRlhXQzhMVm9vWjlmMlVYWUpwY3FVZWQtOWc?oc=5",
    "outlets": "FotbalPortal.cz",
@@ -4767,13 +4735,29 @@
    "age_found": 49,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ferrari hold talks with Horner and other candidates\nZdroj: https://www.skysports.com/f1/news/12040/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates\nHáček: "
+  },
+  {
+   "title": "VAR: Matyáš Vojta",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5",
+   "outlets": "AC Sparta Praha",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Sparta",
+   "pub": "2026-12-29T17:41:32+00:00",
+   "found": "2026-12-29T18:40:44.609902+00:00",
+   "age_found": 59,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: VAR: Matyáš Vojta\nZdroj: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T18:30:39.527733+00:00",
+ "updated": "2026-12-29T18:40:44.609902+00:00",
  "last_scan": {
-  "items": 283,
-  "stories": 50,
-  "new": 7,
+  "items": 274,
+  "stories": 47,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
