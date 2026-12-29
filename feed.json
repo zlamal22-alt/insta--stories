@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Češi řídili výhru Bostonu, Zacha se dvakrát trefil. Dobeš slaví s Montrealem",
-   "url": "https://isport.blesk.cz/clanek/hokej-nhl/483615/nhl-online-hokej-je-zpatky-boston-hraje-proti-islanders-v-akci-take-vancouver-ci-vegas.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: český",
-   "pub": "2026-12-27T06:35:00+01:00",
-   "found": "2026-12-27T06:00:41.871556+00:00",
-   "age_found": 26,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Češi řídili výhru Bostonu, Zacha se dvakrát trefil. Dobeš slaví s Montrealem\nZdroj: https://isport.blesk.cz/clanek/hokej-nhl/483615/nhl-online-hokej-je-zpatky-boston-hraje-proti-islanders-v-akci-take-vancouver-ci-vegas.html\nHáček: "
-  },
-  {
    "title": "Co to dělá? Gólman anglického giganta vyrobil další minelu, čeká ho lavička",
    "url": "https://www.sport.cz/clanek/fotbal-premier-league-co-to-dela-golman-anglickeho-giganta-vyrobil-dalsi-minelu-ceka-ho-lavicka-5602129",
    "outlets": "Sport.cz",
@@ -4705,11 +4689,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dojemný vzkaz posily Sparty. Málem neudržela slzy\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-dojemny-vzkaz-posily-sparty-malem-neudrzela-slzy-5603167\nHáček: "
   }
  ],
- "updated": "2026-12-29T05:50:25.639549+00:00",
+ "updated": "2026-12-29T06:00:41.895200+00:00",
  "last_scan": {
-  "items": 274,
-  "stories": 34,
-  "new": 10,
+  "items": 272,
+  "stories": 32,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
