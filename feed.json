@@ -4705,11 +4705,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Jakub Krejčí, který je svěřencem Jana Vondry,... | iROZHLAS - spolehlivé zprávy\nZdroj: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTndBR2NCc1VZbTBSUUlGc3QtbVo2dXdHOFlWb2pmV2ZONGxpRWpEN0J3c0kyQUFWSzRCMDhFZVRGSVl6cE9iMnB1U0ZHTmJyS0ppUy1jUm9BTE5tX0l3YzYta3p5cmM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T04:40:27.582371+00:00",
+ "updated": "2026-12-29T04:50:28.415005+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 20,
-  "new": 3,
+  "items": 251,
+  "stories": 16,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
