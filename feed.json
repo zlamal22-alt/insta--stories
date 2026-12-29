@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
-   "url": "https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "injury, Chelsea, Sky Sports",
-   "pub": "2026-12-27T17:13:00+00:00",
-   "found": "2026-12-27T18:10:32.090697+00:00",
-   "age_found": 58,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Alonso says Joao Pedro among world's best strikers and gives injury update\nZdroj: https://www.skysports.com/football/news/12040/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution\nHáček: "
-  },
-  {
-   "title": "Český útočník si podmaňuje Skotsko. Řeší se nová smlouva, ve hře je ale i bouře v kabině",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmxMRzJJbk5IMDJSaUowNUw4NGtNMXg4Y09UNDd5OFhIdzFNUi1wZWg3RVdJZ25JY3BlSW5mS2Uybk8zS1hJN0lYMjlvUGhOSG8xV21VVEQ3cmRDUm1LWldqcTVRQXF0YVliNkh5Q1o0RXRyRVJ4ZHJ0X3AxdVowZ1E2YWFQZHJlUE1QQzhTa2JhcUtpa3ZOUldXWldLSmotUmd1QnAtV0xHVUR0bDlKaDVrUkx2V1FwcWcyMFU1ZDZ2QQ?oc=5",
-   "outlets": "sportwin.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: český",
-   "pub": "2026-12-27T18:03:00+00:00",
-   "found": "2026-12-27T18:10:32.090697+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český útočník si podmaňuje Skotsko. Řeší se nová smlouva, ve hře je ale i bouře v kabině\nZdroj: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmxMRzJJbk5IMDJSaUowNUw4NGtNMXg4Y09UNDd5OFhIdzFNUi1wZWg3RVdJZ25JY3BlSW5mS2Uybk8zS1hJN0lYMjlvUGhOSG8xV21VVEQ3cmRDUm1LWldqcTVRQXF0YVliNkh5Q1o0RXRyRVJ4ZHJ0X3AxdVowZ1E2YWFQZHJlUE1QQzhTa2JhcUtpa3ZOUldXWldLSmotUmd1QnAtV0xHVUR0bDlKaDVrUkx2V1FwcWcyMFU1ZDZ2QQ?oc=5\nHáček: "
-  },
-  {
    "title": "Plzeň pouští Souarého do Artisu. Na čem se přestup zasekl?",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXI0MUh4bHVGcU9maWdiajZvSUdmWEg2RFkwcGQ0cDZaUjZHdGRzWlpDOExzVEx3YXBvRWpPdnJiUGs0U3YyNnJVQ01ybFNYalY3QjlucmVfbFlBUUVzN0dzMDIzMkxxQXo1d2RPcEIyQko4SWY4cFJLdkhPVFhmbHo1LTRid2dZRVFyU25US2txMnQ2Z28zWkoyYkp5cmtndEE?oc=5",
    "outlets": "FotbalPortal.cz",
@@ -4737,11 +4705,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Další rána pro Montreal, přišel už o třetího útočníka\nZdroj: https://www.sport.cz/clanek/hokej-nhl-dalsi-rana-pro-montreal-prisel-uz-o-tretiho-utocnika-5603217\nHáček: "
   }
  ],
- "updated": "2026-12-29T18:00:42.701941+00:00",
+ "updated": "2026-12-29T18:10:26.759084+00:00",
  "last_scan": {
-  "items": 294,
-  "stories": 54,
-  "new": 5,
+  "items": 287,
+  "stories": 50,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
