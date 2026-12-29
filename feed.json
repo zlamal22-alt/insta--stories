@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Tohle není moje reprezentace. Pro ukrajinskou tenistku nastal zlom při českém triumfu",
-   "url": "https://www.sport.cz/clanek/tenis-tohle-neni-moje-reprezentace-pro-ukrajinskou-tenistku-nastal-zlom-pri-ceskem-triumfu-5601184",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: reprezentace",
-   "pub": "2026-12-27T11:06:34+01:00",
-   "found": "2026-12-27T10:10:26.305055+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tohle není moje reprezentace. Pro ukrajinskou tenistku nastal zlom při českém triumfu\nZdroj: https://www.sport.cz/clanek/tenis-tohle-neni-moje-reprezentace-pro-ukrajinskou-tenistku-nastal-zlom-pri-ceskem-triumfu-5601184\nHáček: "
-  },
-  {
-   "title": "Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXhqeXJuRVZycjA5Smp0ZUJCZzNyd0U5bmpWOTVZdHduZFZDZFFpWHV0aFpnd1V0dGNmMGRzVkVCR04ybWJiaVlyM2VxQ25fTVdCR2wwLUdtZTlvenpYQ0hRcmg1dXpGSlpaTFdsUjVFbkZvWUJFVUxwZXFNRzQxMUY3Q0hVQ2M0d2c?oc=5",
-   "outlets": "Football365",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Romano",
-   "pub": "2026-12-27T10:03:08+00:00",
-   "found": "2026-12-27T10:10:26.305055+00:00",
-   "age_found": 7,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano gives huge Schlotterbeck to Man Utd transfer update: ‘It’s true’\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXhqeXJuRVZycjA5Smp0ZUJCZzNyd0U5bmpWOTVZdHduZFZDZFFpWHV0aFpnd1V0dGNmMGRzVkVCR04ybWJiaVlyM2VxQ25fTVdCR2wwLUdtZTlvenpYQ0hRcmg1dXpGSlpaTFdsUjVFbkZvWUJFVUxwZXFNRzQxMUY3Q0hVQ2M0d2c?oc=5\nHáček: "
-  },
-  {
    "title": "Man Utd given green light to pursue €30m Calvin Bassey alternative",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNa2FFc1l5YU1rYmVIbEFwVHVOdVhPVmM5V0xaSXJ6d2lCLXRCdzJHWUhmTjg3WVdiODY5aERKS182LVJ6b3ZLYWhLcE5KY0xhUU1JS1hCNHlybWxnd2c4QkFGOUtGQmVlcFhXc2dLbE9GSkhDTWI0S1VIczZUMFZlaVkxczZCTHBoUXE1MXhkNEhiZ1FkX0ZpY1d1WC1aaFRyY3drWEFmUHpVNVJZbjROcUpURzBjS0NYc2xiVU1YRVZVcjEzWE81OGU1eVJjN1lnNXdXUlJJNmNoeFI0OGc?oc=5",
    "outlets": "FootballTransfers.com",
@@ -4769,15 +4737,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T10:00:54.326911+00:00",
+ "updated": "2026-12-29T10:10:32.684593+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 37,
-  "new": 8,
+  "items": 289,
+  "stories": 47,
+  "new": 10,
   "pushed": 0,
-  "failed": [
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
