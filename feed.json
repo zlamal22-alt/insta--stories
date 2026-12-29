@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Vémola chce zlomit prokletí. Rival už ale ví, jak na něj",
-   "url": "https://www.sport.cz/clanek/bojove-sporty-mma-vemola-chce-zlomit-prokleti-rival-uz-ale-vi-jak-na-nej-5602149",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: český",
-   "pub": "2026-12-27T12:14:27+01:00",
-   "found": "2026-12-27T11:20:29.483387+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola chce zlomit prokletí. Rival už ale ví, jak na něj\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-vemola-chce-zlomit-prokleti-rival-uz-ale-vi-jak-na-nej-5602149\nHáček: "
-  },
-  {
    "title": "Kinský má další nulu a sklidil chválu De Zerbiho. Trenér vyzdvihl jeho rozehrávku, trápí ho ale jiná věc",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVk03Y1ZnYnpLTFBUTWVVcUNQQ3d5UW82RTBibFFuck9hSmtpaVYwcDE2aXNqQTdlZGN0cmpFdlNINHUwZHhOWUprak9HT0xNZ3NtNGROMHMyZWpraFpvR185ejlzbndHdVp0ZGxjMzZ5dkdsZ2dOZGJoNWRKNUVKVVYxeUFqS3pPTjRiU0lKYjRBRTlPdVcyOEFoQlB5MXhQSXdmUnU3T2gycmtkSVRFNGs2U2I2Q0ozVVhJbDQ4QXI?oc=5",
    "outlets": "inFOTBAL",
@@ -4799,12 +4783,28 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Commute: Mizzou Football Officially Announces Mark Stoops as Defensive Coordinator\nZdroj: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd0NUbjM0LUdrYlZHYlhCaTlVMFRFRmN4Z1pWRnE0N2xtUWVhV3hKbk9XelJqZm9iMUhrRF9iak1Td3R5NDhYWjF4LTZKWUNEd2tRLXNzX2EtcmJCN1hZaTRDMTZqRC01bzVSWVNqSmgyZlIzMkgzMUhNN19UQVEtek5la0ktd0N3ZXJpT3ZoVkxmWkhPdGJQUllnN2VYMF8zeC1pTWxMLUFqeUJsdVRUcHI3ZFBXY1hmd05Da1VoRUhNOThvX2FPMWxBRGd4QjNh?oc=5\nHáček: "
+  },
+  {
+   "title": "Vzdala Slavia boj o Fayeho? Do boje o liberecký klenot se vložil skotský gigant",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmlZbFBGNnBoei1EeDVGbG5xXzNoWFVQNkg4OVkzZTRPdFZpQW81ZXRlSlMweEJnel94aW1JR2NtRzJPNy1xUmp1MHVXVE51cWxNbHFKbERnQ1JJSTdYd0lKSXJMdk1LTGkxMmtVVGw4aUlzZ0tYWUthcjhYU29ULUozV0w3Nnlvd2hFTE93NmJ2YWxoeWR4X3JYc2RJaGZB?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2026-12-29T11:10:00+00:00",
+   "found": "2026-12-29T11:20:29.779841+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vzdala Slavia boj o Fayeho? Do boje o liberecký klenot se vložil skotský gigant\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmlZbFBGNnBoei1EeDVGbG5xXzNoWFVQNkg4OVkzZTRPdFZpQW81ZXRlSlMweEJnel94aW1JR2NtRzJPNy1xUmp1MHVXVE51cWxNbHFKbERnQ1JJSTdYd0lKSXJMdk1LTGkxMmtVVGw4aUlzZ0tYWUthcjhYU29ULUozV0w3Nnlvd2hFTE93NmJ2YWxoeWR4X3JYc2RJaGZB?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T11:10:25.992927+00:00",
+ "updated": "2026-12-29T11:20:29.779841+00:00",
  "last_scan": {
-  "items": 292,
-  "stories": 55,
+  "items": 294,
+  "stories": 56,
   "new": 11,
   "pushed": 0,
   "failed": [],
