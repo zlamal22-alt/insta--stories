@@ -4687,12 +4687,28 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano Confirms 26 Goal Striker Has Been “Offered” To Man Utd But There’s An Issue\nZdroj: https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2ZrWU15OHVZSXh1Y1BGQnQtUG1jVFN4SXV5U0N6YmdYTkMzX20tVk5sWElMZkJjTlE5M1hzQV92OUY4VE1QeDRrQWtVUUdDQlFtYkZlbTBGUVNPUDRya0wyeURhSlVjSXljdm11eC1NRmhGM01sUmgzaWRiQjRRajB5djU5ZjFRMHUzMWxrTG9iOTlXZ2JCVUVlTzN3QU1HajdJZk9kRUVXelhuYzl0Mksxb1hKTTI5ejVHRUxNT0MwVUo2RmxfZXBqaw?oc=5\nHáček: "
+  },
+  {
+   "title": "Jakub Krejčí, který je svěřencem Jana Vondry,... | iROZHLAS - spolehlivé zprávy",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTndBR2NCc1VZbTBSUUlGc3QtbVo2dXdHOFlWb2pmV2ZONGxpRWpEN0J3c0kyQUFWSzRCMDhFZVRGSVl6cE9iMnB1U0ZHTmJyS0ppUy1jUm9BTE5tX0l3YzYta3p5cmM?oc=5",
+   "outlets": "iROZHLAS",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Krejčí",
+   "pub": "2026-12-29T03:42:10+00:00",
+   "found": "2026-12-29T04:30:41.770700+00:00",
+   "age_found": 49,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Jakub Krejčí, který je svěřencem Jana Vondry,... | iROZHLAS - spolehlivé zprávy\nZdroj: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JTndBR2NCc1VZbTBSUUlGc3QtbVo2dXdHOFlWb2pmV2ZONGxpRWpEN0J3c0kyQUFWSzRCMDhFZVRGSVl6cE9iMnB1U0ZHTmJyS0ppUy1jUm9BTE5tX0l3YzYta3p5cmM?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T04:20:46.043651+00:00",
+ "updated": "2026-12-29T04:30:41.770700+00:00",
  "last_scan": {
-  "items": 251,
-  "stories": 16,
+  "items": 254,
+  "stories": 19,
   "new": 2,
   "pushed": 0,
   "failed": [],
