@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Poslední tým extraligy Olomouc posílil finský útočník Väisänen",
-   "url": "https://www.sport.cz/clanek/hokej-extraliga-posledni-tym-extraligy-olomouc-posilil-finsky-utocnik-vaisanen-5602173",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Olomouc",
-   "pub": "2026-12-27T17:12:01+01:00",
-   "found": "2026-12-27T16:20:36.554270+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poslední tým extraligy Olomouc posílil finský útočník Väisänen\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-posledni-tym-extraligy-olomouc-posilil-finsky-utocnik-vaisanen-5602173\nHáček: "
-  },
-  {
    "title": "Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil",
    "url": "https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172",
    "outlets": "Sport.cz",
@@ -4527,13 +4511,29 @@
    "age_found": 60,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Analýza zápasu: Mladá Boleslav vs Plzeň - 30.12. 17:30\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxPLXJUd25fNnVLMkJXU1BNLTRYN084Sm9pakZ1SDBIWUI4cUdxOVFlbGNzRGJrV0plb1dDdU5WWkJGZ3hMOEtBb0QtbjBvSDVmYmVzWnlIMFloLUthZXRSVGRHUzEwc1B0NjhoRVlTZzJSbUE2MjI0b3Z6WmNsNHJZcXIwQXdBLVk?oc=5\nHáček: "
+  },
+  {
+   "title": "Arsenal in shock move for Man Utd ace as €100m triple transfer battle heats up",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXIxMWxYcUJ1WVdrdGx5dzJPWFRjcVJrUjF0Z3FQUGRNVHFxTG9kc3JIYXQ5SkNiby1Qc0hKME1RWmQtZGVTdVZGNkI1TDFxVFZYY3lnYlBpbk1DaDNqY1VBczBrRTJOWmt2Y1ZuekM3Zl91V214YU84NGpoVkpFQ0tKMXV4eTRZbl9SQ0Q2dThDY3dPcGEtZjBLUmJZY21YM3p5YVB1V3lWTHpINnhiM2Eya0Z2cC1CZVpDMFc5VlpyLVhnd290MGxTYzc?oc=5",
+   "outlets": "FootballTransfers.com",
+   "sources": 1,
+   "score": 38,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, Man Utd, Arsenal",
+   "pub": "2026-12-29T16:03:00+00:00",
+   "found": "2026-12-29T16:20:33.383114+00:00",
+   "age_found": 18,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal in shock move for Man Utd ace as €100m triple transfer battle heats up\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXIxMWxYcUJ1WVdrdGx5dzJPWFRjcVJrUjF0Z3FQUGRNVHFxTG9kc3JIYXQ5SkNiby1Qc0hKME1RWmQtZGVTdVZGNkI1TDFxVFZYY3lnYlBpbk1DaDNqY1VBczBrRTJOWmt2Y1ZuekM3Zl91V214YU84NGpoVkpFQ0tKMXV4eTRZbl9SQ0Q2dThDY3dPcGEtZjBLUmJZY21YM3p5YVB1V3lWTHpINnhiM2Eya0Z2cC1CZVpDMFc5VlpyLVhnd290MGxTYzc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T16:10:32.755507+00:00",
+ "updated": "2026-12-29T16:20:33.383114+00:00",
  "last_scan": {
-  "items": 283,
-  "stories": 43,
-  "new": 9,
+  "items": 282,
+  "stories": 45,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
