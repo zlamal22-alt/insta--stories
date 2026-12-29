@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Inter president Marotta reveals Barcelona's summer approach for 'great captain' Martinez",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVlR6czFpYjVSQzRkbFNYYWtXc0RHTUVfM2dWeEVwMkJZbjFnYmo2UV9hNnJ0MVEwSTVncHZaWlN1RjdjUWhmaTM3RXo2LWUyQkxwTFhLOHZJbW5KQXhsUWstaHVObzVza05URy13YmgtUldrYXNfSVZ4YzB2YXN2MzBWRUloVFpEQUM1ZTA3bVVYUjhELXBGWW9HQmFPdw?oc=5",
-   "outlets": "AllFootball",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Barcelona, Inter",
-   "pub": "2026-12-27T11:51:51+00:00",
-   "found": "2026-12-27T12:00:41.010949+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Inter president Marotta reveals Barcelona's summer approach for 'great captain' Martinez\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNVlR6czFpYjVSQzRkbFNYYWtXc0RHTUVfM2dWeEVwMkJZbjFnYmo2UV9hNnJ0MVEwSTVncHZaWlN1RjdjUWhmaTM3RXo2LWUyQkxwTFhLOHZJbW5KQXhsUWstaHVObzVza05URy13YmgtUldrYXNfSVZ4YzB2YXN2MzBWRUloVFpEQUM1ZTA3bVVYUjhELXBGWW9HQmFPdw?oc=5\nHáček: "
-  },
-  {
    "title": "Plzeň zužuje kádr: Souaré míří do Brna, ale přestup má ještě háček. Co Vorlický?",
    "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483640/plzen-zuzuje-kadr-souare-miri-do-brna-ale-prestup-ma-jeste-hacek-co-vorlicky.html",
    "outlets": "iSport",
@@ -4801,11 +4785,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pogba urges legends to stop 'killing' Man Utd in media\nZdroj: https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-29T11:50:26.374416+00:00",
+ "updated": "2026-12-29T12:00:42.836999+00:00",
  "last_scan": {
-  "items": 301,
-  "stories": 55,
-  "new": 10,
+  "items": 296,
+  "stories": 49,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
