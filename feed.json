@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Endrick's agent confirms Milan bid over €70m, Real Madrid block move\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xZ1RWMGkweHJJUEhTdmtGRl84Q0FwM2NMWmxSZ20xNmdjM1gwamR5c0tyU0ZuLV9qUnFyV1NiZU9uTlhsZDdQeXU5Ukplb3EwVjkxU1BXdw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T00:00:42.159595+00:00",
+ "updated": "2026-12-29T00:10:25.143139+00:00",
  "last_scan": {
   "items": 253,
   "stories": 21,
-  "new": 3,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
