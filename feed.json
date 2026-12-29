@@ -4801,18 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: UP&DOWN: The Journey Continues #2\nZdroj: https://news.google.com/rss/articles/CBMiekFVX3lxTFBUSUhJR0xHX0QtNUQ4X1FwYlhZU085Z29rREtxeXVhNDAxeDllVElBUkE3ZkNyWmFjdUNJeEtkX215RUhTa2xQR0xuUXJydjVMSEFzeV9fRGsydDA1Z1Z1TDRTcVBFZl8zTGhpYnVzQm9DalZGM1NUUG5n?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T01:00:57.284530+00:00",
+ "updated": "2026-12-29T01:01:20.992717+00:00",
  "last_scan": {
-  "items": 260,
-  "stories": 25,
-  "new": 6,
+  "items": 259,
+  "stories": 23,
+  "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
