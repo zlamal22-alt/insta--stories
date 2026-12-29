@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Report: Liverpool on alert as agent prepares for crucial talks with Barcelona",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDFzNUxSaW9UcXhRN2NheUJsWmpTUjJzR1JqZlZzMlc5Sk9xNzFMMTc5WmE5RDh6YkZHSGlxelh1bEM1aFFFc1dQT19RSUd6OWZTR3hBUGd5bEtva3ZkeVNxa20tOFF0aDQwSHZNS05JNUJnd2hJXy1Xbzdma1RxN0QzT2llSUdJN3VaOE1ieWwzOU8zU2hSWllEMTRWbnVUZXfSAacBQVVfeXFMTmh6dEhVcVZscWxXTnpfbGxNRGxNTm13eGlGSmtxdUtBR2xXeFlydHpkdnZrZGxZOUVhbUpNeVkzZ2luZUVWeE5kd081clh0c2FCZmpsOUJJb0V4d0sydFZWRmJhLXBSZkZBR0hGYS1pVmtHUTFlZ1UtLVpTbVFDeGRGZUFaaE5Oemd5TWVLbjVheXhQR25XU1dGenJwRkNrckVnSzVzYm8?oc=5",
-   "outlets": "CaughtOffside",
-   "sources": 1,
-   "score": 40,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Barcelona, Liverpool",
-   "pub": "2026-12-27T06:29:06+00:00",
-   "found": "2026-12-27T06:50:26.466845+00:00",
-   "age_found": 21,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Report: Liverpool on alert as agent prepares for crucial talks with Barcelona\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDFzNUxSaW9UcXhRN2NheUJsWmpTUjJzR1JqZlZzMlc5Sk9xNzFMMTc5WmE5RDh6YkZHSGlxelh1bEM1aFFFc1dQT19RSUd6OWZTR3hBUGd5bEtva3ZkeVNxa20tOFF0aDQwSHZNS05JNUJnd2hJXy1Xbzdma1RxN0QzT2llSUdJN3VaOE1ieWwzOU8zU2hSWllEMTRWbnVUZXfSAacBQVVfeXFMTmh6dEhVcVZscWxXTnpfbGxNRGxNTm13eGlGSmtxdUtBR2xXeFlydHpkdnZrZGxZOUVhbUpNeVkzZ2luZUVWeE5kd081clh0c2FCZmpsOUJJb0V4d0sydFZWRmJhLXBSZkZBR0hGYS1pVmtHUTFlZ1UtLVpTbVFDeGRGZUFaaE5Oemd5TWVLbjVheXhQR25XU1dGenJwRkNrckVnSzVzYm8?oc=5\nHáček: "
-  },
-  {
    "title": "Kletbu zlomil šťastným odrazem. Že to byla šmudla? To mi je jedno, usmívá se český šikula",
    "url": "https://www.sport.cz/clanek/hokej-u20-ms-kletbu-zlomil-stastnym-odrazem-ze-to-byla-smudla-to-mi-je-jedno-usmiva-se-cesky-sikula-5602130",
    "outlets": "Sport.cz",
@@ -4689,11 +4673,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ALEX SCOTT INTEREST CONFIRMED! CAMARA MOVE UPDATE + BALDE MOVE OFF! Liverpool Latest Transfer News\nZdroj: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMURXam9EajRxdjFpMFFrTXZNbEdpNjFoT0dZTE1ZQUY5SW9oYjd2VDdwa0pSZy1FQ1dfaWM3cWo2VklKX1BVdjVVNXNpNW5ONFhPZUZQSlU2dEl0cUp6alp1azd3eWlWR0ZEUWhCZExMRTNDd2JQWkg1T1BhRWhqaFpGWXBLSW52eXd4c0gzR21DbGFOYWxFUVdOVWVoRVlYRmhMdUNjNHp1TVJyeFpyLTRzUUctREl2YmtMa1RSNmFmVnZlZFJhbF9XUmRvRFhudmc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T06:40:26.528953+00:00",
+ "updated": "2026-12-29T06:50:28.261095+00:00",
  "last_scan": {
-  "items": 281,
-  "stories": 42,
-  "new": 6,
+  "items": 276,
+  "stories": 38,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
