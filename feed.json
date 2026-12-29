@@ -4801,18 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Gwangju FC Manager Sacked Just a Day After Disbandment Threat; Winter Camp Canceled and Audit Launched\nZdroj: https://news.google.com/rss/articles/CBMibkFVX3lxTFBhR0JMNnZWQjU4UzZhX1ItYm9keGd4WEhqWkhPZlRfSFZCOVA2WHpNWGIzaG1wTUd5amVNLWVHZGxXV0xPckRBbHB4RUZtMUgwaFR4aHFlZTRWRVBYY3h3a1NxR0llbFlFQWRwc013?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T11:30:54.127812+00:00",
+ "updated": "2026-12-29T11:40:26.899398+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 38,
-  "new": 4,
+  "items": 299,
+  "stories": 54,
+  "new": 9,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)",
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
