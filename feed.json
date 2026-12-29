@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Schick mezi nejlepšími střelci Evropy. Kolikátý je a co umí Hložek?",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pHRUp0TG5BRDBjajVQUTNYT3FWbVF4dUFVMkF4NFhVeERYY1hvOUdlLW5BOVFVUDZtWHBCd3BjMU44WVhJYUlwejdTUmItSnZzYkV1d29pSmxxalItQXZiRUZVeGhJMmZkeXRuWUFqdTlHM0NBMjhsSXo4UnJCekVScl9jQmhSZGNIbXYyT2pfRlhXQzhMVm9vWjlmMlVYWUpwY3FVZWQtOWc?oc=5",
-   "outlets": "FotbalPortal.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Schick",
-   "pub": "2026-12-27T18:31:00+00:00",
-   "found": "2026-12-27T19:00:40.201105+00:00",
-   "age_found": 30,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Schick mezi nejlepšími střelci Evropy. Kolikátý je a co umí Hložek?\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0pHRUp0TG5BRDBjajVQUTNYT3FWbVF4dUFVMkF4NFhVeERYY1hvOUdlLW5BOVFVUDZtWHBCd3BjMU44WVhJYUlwejdTUmItSnZzYkV1d29pSmxxalItQXZiRUZVeGhJMmZkeXRuWUFqdTlHM0NBMjhsSXo4UnJCekVScl9jQmhSZGNIbXYyT2pfRlhXQzhMVm9vWjlmMlVYWUpwY3FVZWQtOWc?oc=5\nHáček: "
-  },
-  {
    "title": "Slovan Liberec vítá první zimní posilu. Pětiletou smlouvu podepsal Chymynec",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDN5MlZkZjNyQjlvQ0EzVzhVeENic28tR0txVXc1VllxS1gxaEtZTmJzSkpGWEFpLWpGN2wwUmU3UWFRSVlYMDRfcHcxZDZwd3lza2cyZm5CUUZDOTlkNl95REU0WjZuUWZud195dTRsQU1Gbm1TS2tHaDUyaTA0NW9zN0otTFgyc0M3ZjA4Nk0xY1ZaUEgtWllHWQ?oc=5",
    "outlets": "inFOTBAL",
@@ -4769,13 +4753,17 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid Willing To Sell Vinicius Jr For €130m In January\nZdroj: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX193dGNpUWNab3lFU2JnQ251WGI5bW1ZcTlIRFIzREFBTnRiMkJGSHE0NU8xaWt4N25iMmtHQTUwaUNfcXQxbmlwXzE0Sy1BcnRXNHh4V3huY3JKWUQzNXhQWHJicEpBdi1iRlU3VUtvUmhxMnNzdF9JbGNhMTA2UWI2TWJ6ZXBHZXZZ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T18:50:27.280484+00:00",
+ "updated": "2026-12-29T19:01:01.189938+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 44,
-  "new": 4,
+  "items": 266,
+  "stories": 40,
+  "new": 6,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)"
+  ],
   "gemini": true
  }
 }
