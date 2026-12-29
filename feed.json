@@ -4735,13 +4735,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin\nZdroj: https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca\nHáček: "
+  },
+  {
+   "title": "Dvacítka si může pojistit druhou příčku. Na Švýcary vyrukuje i s Mrtkou",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-si-muze-pojistit-druhou-pricku-na-svycary-vyrukuje-i-s-mrtkou-5603175",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, zranění",
+   "pub": "2026-12-29T09:39:00+01:00",
+   "found": "2026-12-29T08:40:26.143657+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dvacítka si může pojistit druhou příčku. Na Švýcary vyrukuje i s Mrtkou\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-dvacitka-si-muze-pojistit-druhou-pricku-na-svycary-vyrukuje-i-s-mrtkou-5603175\nHáček: "
   }
  ],
- "updated": "2026-12-29T08:30:36.165195+00:00",
+ "updated": "2026-12-29T08:40:26.143657+00:00",
  "last_scan": {
   "items": 274,
-  "stories": 36,
-  "new": 4,
+  "stories": 37,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
