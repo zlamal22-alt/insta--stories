@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Chaluš může v zimě opustit Baník",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xTHBmQ3ZhcHJoNEEzYmlKZU9RRW9RS3NTbkZVYVhwaVFjVi1EWDdsMW02QjRjYjZYVnNnWG83NTlfUENVV0tLNExCWjZubTRaYllYRnN1R2h5dENwSHpYUC1JTURFdlFoS2k4OTZoTXE1LUZ5ajlzWUdSUU51Zw?oc=5",
-   "outlets": "Eurofotbal",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Baník",
-   "pub": "2026-12-27T08:24:16+00:00",
-   "found": "2026-12-27T08:30:38.035731+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chaluš může v zimě opustit Baník\nZdroj: https://news.google.com/rss/articles/CBMifkFVX3lxTE5xTHBmQ3ZhcHJoNEEzYmlKZU9RRW9RS3NTbkZVYVhwaVFjVi1EWDdsMW02QjRjYjZYVnNnWG83NTlfUENVV0tLNExCWjZubTRaYllYRnN1R2h5dENwSHpYUC1JTURFdlFoS2k4OTZoTXE1LUZ5ajlzWUdSUU51Zw?oc=5\nHáček: "
-  },
-  {
    "title": "Čaroděj Kinský! Anglická média pějí ódy na českého brankáře",
    "url": "https://www.sport.cz/clanek/fotbal-premier-league-carodej-kinsky-anglicka-media-peji-ody-na-ceskeho-brankare-5602124",
    "outlets": "Sport.cz",
@@ -4753,15 +4737,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin\nZdroj: https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca\nHáček: "
   }
  ],
- "updated": "2026-12-29T08:20:43.417053+00:00",
+ "updated": "2026-12-29T08:30:36.165195+00:00",
  "last_scan": {
-  "items": 284,
-  "stories": 47,
-  "new": 7,
+  "items": 274,
+  "stories": 36,
+  "new": 4,
   "pushed": 0,
-  "failed": [
-   "GN: fotbalová reprezentace (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
