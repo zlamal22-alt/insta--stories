@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "CONFIRMED: Kieran Tierney signs for Arsenal FC",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORGw5OGNGZDNyZ1FZLWNCSnNjMTJCS2pScFF5aEVHcXJueUxmcS1lekdPS0s4ZndteUFCZG5tclBBTVo4OW1GY2pORndVTmZVTzVVZXRORks2d3RycFNlV1dRbkFlajZFZHdiQ0ItRDNaTGkzX3NiVHFGWWdJbWJyNWRLMWRlWGZDMDdDeVpkTVZpZHROSHdnNWFCVGhOMk5zdWpkTVdR?oc=5",
-   "outlets": "www.footballtransfers.com",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, Arsenal",
-   "pub": "2026-12-27T05:42:25+00:00",
-   "found": "2026-12-27T06:40:27.617732+00:00",
-   "age_found": 58,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Kieran Tierney signs for Arsenal FC\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxORGw5OGNGZDNyZ1FZLWNCSnNjMTJCS2pScFF5aEVHcXJueUxmcS1lekdPS0s4ZndteUFCZG5tclBBTVo4OW1GY2pORndVTmZVTzVVZXRORks2d3RycFNlV1dRbkFlajZFZHdiQ0ItRDNaTGkzX3NiVHFGWWdJbWJyNWRLMWRlWGZDMDdDeVpkTVZpZHROSHdnNWFCVGhOMk5zdWpkTVdR?oc=5\nHáček: "
-  },
-  {
    "title": "Report: Liverpool on alert as agent prepares for crucial talks with Barcelona",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDFzNUxSaW9UcXhRN2NheUJsWmpTUjJzR1JqZlZzMlc5Sk9xNzFMMTc5WmE5RDh6YkZHSGlxelh1bEM1aFFFc1dQT19RSUd6OWZTR3hBUGd5bEtva3ZkeVNxa20tOFF0aDQwSHZNS05JNUJnd2hJXy1Xbzdma1RxN0QzT2llSUdJN3VaOE1ieWwzOU8zU2hSWllEMTRWbnVUZXfSAacBQVVfeXFMTmh6dEhVcVZscWxXTnpfbGxNRGxNTm13eGlGSmtxdUtBR2xXeFlydHpkdnZrZGxZOUVhbUpNeVkzZ2luZUVWeE5kd081clh0c2FCZmpsOUJJb0V4d0sydFZWRmJhLXBSZkZBR0hGYS1pVmtHUTFlZ1UtLVpTbVFDeGRGZUFaaE5Oemd5TWVLbjVheXhQR25XU1dGenJwRkNrckVnSzVzYm8?oc=5",
    "outlets": "CaughtOffside",
@@ -4705,15 +4689,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ALEX SCOTT INTEREST CONFIRMED! CAMARA MOVE UPDATE + BALDE MOVE OFF! Liverpool Latest Transfer News\nZdroj: https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMURXam9EajRxdjFpMFFrTXZNbEdpNjFoT0dZTE1ZQUY5SW9oYjd2VDdwa0pSZy1FQ1dfaWM3cWo2VklKX1BVdjVVNXNpNW5ONFhPZUZQSlU2dEl0cUp6alp1azd3eWlWR0ZEUWhCZExMRTNDd2JQWkg1T1BhRWhqaFpGWXBLSW52eXd4c0gzR21DbGFOYWxFUVdOVWVoRVlYRmhMdUNjNHp1TVJyeFpyLTRzUUctREl2YmtMa1RSNmFmVnZlZFJhbF9XUmRvRFhudmc?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T06:30:50.033090+00:00",
+ "updated": "2026-12-29T06:40:26.528953+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 35,
-  "new": 4,
+  "items": 281,
+  "stories": 42,
+  "new": 6,
   "pushed": 0,
-  "failed": [
-   "GN: Chance liga (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
