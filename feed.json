@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Sadílek ovládl anketu o hráče podzimu Chance Ligy: sedm hlasů z jedenácti",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOYVNEcEZNbFpkM1FDY1ZESThVNzRhVUd4ZVNscVdySTNlZmI4OWVfaThSS1ZLaDU1YlBrVm03NFd6S25sU2d3Z2xDbWlhZ00?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sadílek",
-   "pub": "2026-12-27T09:35:00+00:00",
-   "found": "2026-12-27T10:00:38.051757+00:00",
-   "age_found": 26,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sadílek ovládl anketu o hráče podzimu Chance Ligy: sedm hlasů z jedenácti\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBOYVNEcEZNbFpkM1FDY1ZESThVNzRhVUd4ZVNscVdySTNlZmI4OWVfaThSS1ZLaDU1YlBrVm03NFd6S25sU2d3Z2xDbWlhZ00?oc=5\nHáček: "
-  },
-  {
    "title": "Tohle není moje reprezentace. Pro ukrajinskou tenistku nastal zlom při českém triumfu",
    "url": "https://www.sport.cz/clanek/tenis-tohle-neni-moje-reprezentace-pro-ukrajinskou-tenistku-nastal-zlom-pri-ceskem-triumfu-5601184",
    "outlets": "Sport.cz",
@@ -4767,15 +4751,33 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nová posila Sparty Tekijaški. O přestupu nic netušil, oznámil mu ho majitel\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjRqVmZhSXd0VmVZZlJ1aFFyZ3pENVV4UFNqbUdNUDV6RHNWdHdwNVpkWnNqQUh1aTc2dWtvRDRwNENjYjBrQTVGLW9rdnZxaW1ZQ0NycWtrbldPeFQyWWZxazk4ME00Q3owa3ZkZ0lGVFdDRGtIQ2NJNUtNeFgtX05iM2h2QTVsR3VXdTlkbXdYN2NvUVNoV1U4UDZkTUtMNUF1RFVB?oc=5\nHáček: "
+  },
+  {
+   "title": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5",
+   "outlets": "Football365",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Bayern",
+   "pub": "2026-12-29T09:58:38+00:00",
+   "found": "2026-12-29T10:00:54.326911+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T09:50:29.080601+00:00",
+ "updated": "2026-12-29T10:00:54.326911+00:00",
  "last_scan": {
-  "items": 283,
-  "stories": 39,
-  "new": 6,
+  "items": 275,
+  "stories": 37,
+  "new": 8,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Chance liga (HTTPError)"
+  ],
   "gemini": true
  }
 }
