@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil",
-   "url": "https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "zranění, Chelsea",
-   "pub": "2026-12-27T17:08:31+01:00",
-   "found": "2026-12-27T16:30:32.681376+00:00",
-   "age_found": 22,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea vyhrála, Pedro zazářil hattrickem, ale znovu se zranil\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-utocnik-pedro-pri-navratu-do-sestavy-chelsea-nasazel-novackovi-hattrick-5602172\nHáček: "
-  },
-  {
    "title": "João Pedro hat-trick sends Chelsea past Coventry 3-1",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamNKWVRuMmNxQmdsdnkyUnJDSmdzbGJKeVA2MUUzNURVb0ZueUxua3dkYWZ0YmtZSXc3QnZXSEg3cGlxbFg5N1Vxb2lqVFNDU1l3bXA4V290Sll5NGdaSnJqUEVDb25TemxSZmNmcUxoNktJV3JDaVJXdVJOcGZFODM3eUFsc3QyZlc5a1dRN3pNdld4UVVKQ2VjZw?oc=5",
    "outlets": "Sky Sports, The Guardian, Tu Futbolero",
@@ -4527,13 +4511,61 @@
    "age_found": 18,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal in shock move for Man Utd ace as €100m triple transfer battle heats up\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXIxMWxYcUJ1WVdrdGx5dzJPWFRjcVJrUjF0Z3FQUGRNVHFxTG9kc3JIYXQ5SkNiby1Qc0hKME1RWmQtZGVTdVZGNkI1TDFxVFZYY3lnYlBpbk1DaDNqY1VBczBrRTJOWmt2Y1ZuekM3Zl91V214YU84NGpoVkpFQ0tKMXV4eTRZbl9SQ0Q2dThDY3dPcGEtZjBLUmJZY21YM3p5YVB1V3lWTHpINnhiM2Eya0Z2cC1CZVpDMFc5VlpyLVhnd290MGxTYzc?oc=5\nHáček: "
+  },
+  {
+   "title": "Sparta už zná program na část zimní přípravy. Hned odletí do Španělska",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPay1pOTdKOVdwVXJMWHdwYXN2SnQtd2R6QnpxVzdWMHJldlEyeV9sYlJTX3E4NC1nZWpJN19qa2F6V1JOWGpzZHJ5cWpQam15RDNFMUNnTk5ORTc4cWl4amdCQW1taHZHdmFuMzlDYUxWQ2ZXMVd6Z3NWMXFYQ3QwdXUxbkFwZzVkQVJGanI2NlA4QURiR3g4TmJFLXZWaGVmT1ZMbQ?oc=5",
+   "outlets": "Pražský deník",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2026-12-29T16:25:20+00:00",
+   "found": "2026-12-29T16:30:37.661376+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta už zná program na část zimní přípravy. Hned odletí do Španělska\nZdroj: https://news.google.com/rss/articles/CBMipAFBVV95cUxPay1pOTdKOVdwVXJMWHdwYXN2SnQtd2R6QnpxVzdWMHJldlEyeV9sYlJTX3E4NC1nZWpJN19qa2F6V1JOWGpzZHJ5cWpQam15RDNFMUNnTk5ORTc4cWl4amdCQW1taHZHdmFuMzlDYUxWQ2ZXMVd6Z3NWMXFYQ3QwdXUxbkFwZzVkQVJGanI2NlA4QURiR3g4TmJFLXZWaGVmT1ZMbQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Arsenal must use 'special talent' Dowman - Arteta",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Arsenal",
+   "pub": "2026-12-29T16:20:29+00:00",
+   "found": "2026-12-29T16:30:37.661376+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal must use 'special talent' Dowman - Arteta\nZdroj: https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Man Utd reach decision on signing John Stones from Inter Milan in January",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2MyTkpCSTQxbDFiVXVBUVNmUlBZcEJrV0dUdTY1VXNjN0pFRVlnNXBfRE1TMENKbHBSWjZ6NG9DU3Y3X2ZBalZwRDVoeENnd3l0U3U3dkZBWk56OXhBTkN4QXp2eERqYXhkbEpLOVNqdW1wbnZ6MERBQmtMOHpzMmlTMjB4Tm1EQ19ZNE1IUDlZV2pvT1g0aWJjNjlUMlNxaXpPRl9UNnI?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Inter",
+   "pub": "2026-12-29T16:20:51+00:00",
+   "found": "2026-12-29T16:30:37.661376+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach decision on signing John Stones from Inter Milan in January\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2MyTkpCSTQxbDFiVXVBUVNmUlBZcEJrV0dUdTY1VXNjN0pFRVlnNXBfRE1TMENKbHBSWjZ6NG9DU3Y3X2ZBalZwRDVoeENnd3l0U3U3dkZBWk56OXhBTkN4QXp2eERqYXhkbEpLOVNqdW1wbnZ6MERBQmtMOHpzMmlTMjB4Tm1EQ19ZNE1IUDlZV2pvT1g0aWJjNjlUMlNxaXpPRl9UNnI?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T16:20:33.383114+00:00",
+ "updated": "2026-12-29T16:30:37.661376+00:00",
  "last_scan": {
   "items": 282,
-  "stories": 45,
-  "new": 5,
+  "stories": 46,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
