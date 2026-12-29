@@ -4753,13 +4753,17 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano Confirms 26 Goal Striker Has Been “Offered” To Man Utd But There’s An Issue\nZdroj: https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2ZrWU15OHVZSXh1Y1BGQnQtUG1jVFN4SXV5U0N6YmdYTkMzX20tVk5sWElMZkJjTlE5M1hzQV92OUY4VE1QeDRrQWtVUUdDQlFtYkZlbTBGUVNPUDRya0wyeURhSlVjSXljdm11eC1NRmhGM01sUmgzaWRiQjRRajB5djU5ZjFRMHUzMWxrTG9iOTlXZ2JCVUVlTzN3QU1HajdJZk9kRUVXelhuYzl0Mksxb1hKTTI5ejVHRUxNT0MwVUo2RmxfZXBqaw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T04:00:45.513179+00:00",
+ "updated": "2026-12-29T04:01:50.961012+00:00",
  "last_scan": {
-  "items": 247,
-  "stories": 10,
-  "new": 1,
+  "items": 241,
+  "stories": 4,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
+  ],
   "gemini": true
  }
 }
