@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Transfer: Rashford open to Bayern Munich move as Man Utd make two demands",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHcyZXNWcUMwbHhVNXN3NEhlcEphUDB5QUZlX1RYYjBwNUNFdVZNLXdkekEyYXVJMUJIdnE1VW16dFZpOUk1bG1tV3NzeVFsYU1MWjk2Ylg3WmtvSnBFTzg4VVRheVhPT3Bjb2Y3Y0pHR29qWE5mYVVYbWFSU2xPT0xXOW9yX1k3RnpJeEJNcHdlazlnWjlfWkJwbEdkTVpqdVp5bEEya3E?oc=5",
-   "outlets": "Daily Post Nigeria",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Bayern",
-   "pub": "2026-12-27T05:25:40+00:00",
-   "found": "2026-12-27T05:30:34.782005+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer: Rashford open to Bayern Munich move as Man Utd make two demands\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWHcyZXNWcUMwbHhVNXN3NEhlcEphUDB5QUZlX1RYYjBwNUNFdVZNLXdkekEyYXVJMUJIdnE1VW16dFZpOUk1bG1tV3NzeVFsYU1MWjk2Ylg3WmtvSnBFTzg4VVRheVhPT3Bjb2Y3Y0pHR29qWE5mYVVYbWFSU2xPT0xXOW9yX1k3RnpJeEJNcHdlazlnWjlfWkJwbEdkTVpqdVp5bEEya3E?oc=5\nHáček: "
-  },
-  {
    "title": "Vikings Fans Call for Kevin O’Connell to Be Fired After Home Crowd Boos Him in Loss to Commanders",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXdXOWZ1eWtycTRQTEo2d3Z1R3Z1T2twNlNIWnREWGVEdjdNRDJPcHNoNTBZZkR5UHctdTYwRDVacFpta3NuVnRFdEt1RG5TWU9lQmZFMU9fSWVfOTg1cHE3T3hvMkNSczNBZWw5NVVPMjdHSkpON0xNc2ZRTUNSRnVyeFF1VkFFR0hNOTRiTE9RYUdWbEE?oc=5",
    "outlets": "Pro Football Network",
@@ -4735,13 +4719,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Detroit s Postavou v bráně ukončil sérii Buffala\nZdroj: https://www.sport.cz/clanek/hokej-nhl-detroit-s-postavou-v-brane-ukoncil-serii-buffala-5603178\nHáček: "
+  },
+  {
+   "title": "Transfer rumours: Man Utd eye John Stones, Real Madrid see Barcelona as favourites for Erling Haaland",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5GdXpiamY3UDhDMHZleHMwb3FzVkFYalp5MVp2VlppZ1BhckxRY000c3pzOUZMbXgwUHd2eFVpRTlLT05ndWlDUTFqN2hTRzJwWjZVa3FvajU4RFdWN1hjSGd5Ui1RS19CbUYtNzM2SzNaWE1kaTltX2FNTFMxeFY0VFF3M3dnT0FGbi1zUF9ndw?oc=5",
+   "outlets": "AllFootball",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Barcelona",
+   "pub": "2026-12-29T05:24:58+00:00",
+   "found": "2026-12-29T05:30:36.199298+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer rumours: Man Utd eye John Stones, Real Madrid see Barcelona as favourites for Erling Haaland\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxPNW5GdXpiamY3UDhDMHZleHMwb3FzVkFYalp5MVp2VlppZ1BhckxRY000c3pzOUZMbXgwUHd2eFVpRTlLT05ndWlDUTFqN2hTRzJwWjZVa3FvajU4RFdWN1hjSGd5Ui1RS19CbUYtNzM2SzNaWE1kaTltX2FNTFMxeFY0VFF3M3dnT0FGbi1zUF9ndw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T05:20:25.863052+00:00",
+ "updated": "2026-12-29T05:30:36.199298+00:00",
  "last_scan": {
-  "items": 260,
-  "stories": 25,
-  "new": 6,
+  "items": 264,
+  "stories": 23,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
