@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "CONFIRMED: Piotr Zieliński signs for Inter Milan",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWFFYlg3cEtSdWh6ZUJNU0t1cjdweXlqcWRwd2lBZGFMRkZDMkR4WFRadXBSd2NQMWx0ODVyTHhpdlpDQ0h1UF95MnNDekNRbTJGdzY0V0psRDhKODdGd1R6WmozWjE2TTRyN0JIZ1QyaHF6LUx2cXFfc3RDNkM3bGhRNy05Z2hqYVRwRGlRcjVxSDFvU0lXNTNja2Q4WnV3?oc=5",
-   "outlets": "www.footballtransfers.com",
-   "sources": 1,
-   "score": 48,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, Inter, Milan",
-   "pub": "2026-12-27T01:28:27+00:00",
-   "found": "2026-12-27T02:10:25.852984+00:00",
-   "age_found": 42,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Piotr Zieliński signs for Inter Milan\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWFFYlg3cEtSdWh6ZUJNU0t1cjdweXlqcWRwd2lBZGFMRkZDMkR4WFRadXBSd2NQMWx0ODVyTHhpdlpDQ0h1UF95MnNDekNRbTJGdzY0V0psRDhKODdGd1R6WmozWjE2TTRyN0JIZ1QyaHF6LUx2cXFfc3RDNkM3bGhRNy05Z2hqYVRwRGlRcjVxSDFvU0lXNTNja2Q4WnV3?oc=5\nHáček: "
-  },
-  {
    "title": "Oregon Running Back Dierre Hill Jr. Drops Insight Into Injury Recovery",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb2hNSThoOEtISktqZVFxelRhYnNibHhoUkdiRjlpNElTdnJXZGJxdktzT1loUjVoOEl0Vl9vVlVzSzNBNzJ0T3Q4Vzg4VlVjeHEyZEJLZlBpTGo5aHVIYktnVW9rZTZfdWhveWRIS3ptbTVBYzMwZGx5Vk5zWGlzcmZWQ3JxekhIVTBWYUh5ZDRfOWFSUFRzOElRbi03d0Ntei1zWmlCZ2ZXNGc?oc=5",
    "outlets": "Sports Illustrated",
@@ -4799,13 +4783,29 @@
    "age_found": 37,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: UP&DOWN: The Journey Continues #2\nZdroj: https://news.google.com/rss/articles/CBMiekFVX3lxTFBUSUhJR0xHX0QtNUQ4X1FwYlhZU085Z29rREtxeXVhNDAxeDllVElBUkE3ZkNyWmFjdUNJeEtkX215RUhTa2xQR0xuUXJydjVMSEFzeV9fRGsydDA1Z1Z1TDRTcVBFZl8zTGhpYnVzQm9DalZGM1NUUG5n?oc=5\nHáček: "
+  },
+  {
+   "title": "Alkorta says Vinícius is no longer among the world's best and is not worth €100m now",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZblJDN0RlUzNUUXg1dHE5V3A0akotdExVOG5TYTAtWTRHSmg5b2hwWThxZGthTUhVLUlmYVN2WGNHcE8wOE1vUkxGQ1pmdEk?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Vinícius",
+   "pub": "2026-12-29T01:47:00+00:00",
+   "found": "2026-12-29T02:00:38.631979+00:00",
+   "age_found": 14,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Alkorta says Vinícius is no longer among the world's best and is not worth €100m now\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZblJDN0RlUzNUUXg1dHE5V3A0akotdExVOG5TYTAtWTRHSmg5b2hwWThxZGthTUhVLUlmYVN2WGNHcE8wOE1vUkxGQ1pmdEk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T01:50:25.188975+00:00",
+ "updated": "2026-12-29T02:00:38.631979+00:00",
  "last_scan": {
-  "items": 257,
-  "stories": 18,
-  "new": 4,
+  "items": 261,
+  "stories": 21,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
