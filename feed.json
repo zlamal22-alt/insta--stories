@@ -4785,16 +4785,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Everton prepared to pay Roberto Fernández's €35m release clause, Romano reports\nZdroj: https://news.google.com/rss/articles/CBMiR0FVX3lxTE85UVg2TFhWX3Rzb010LUJjMko3Sm9lcEVOVTRCMnlTRUlUaUt1REN6amxKR19MUzlIb3QwdDNFcDAxUU52TTU0?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T00:20:28.798382+00:00",
+ "updated": "2026-12-29T00:30:33.700040+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 21,
-  "new": 3,
+  "items": 258,
+  "stories": 25,
+  "new": 4,
   "pushed": 0,
-  "failed": [
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
