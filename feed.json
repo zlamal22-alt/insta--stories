@@ -4703,15 +4703,34 @@
    "age_found": 16,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool receive official Balde message amid €50m alternative\nZdroj: https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWUNtaHU0Ty0xY3E3SERSQ2hJbE1uLTQxQzJqMVFfQW1yc1ozNkJtbTJHekZEczVPTm1OVm8tSlVGUjRZbXFqSkZvbnpHNmtPQko3dGptOGNsbVRmbU5aOGpVd3cxUmI1MVFLNzhTUlpPVVdSc2lVYWtTU0FFMjBDZGNnR0lRTzljRENmY09mM0xWODYxeTBwS3hBN2V0SEFESnBsYmhORlhRNVdPaXJ5cEtaTmtlOUhtT001ZUV4a0l5bHlzTE1DNnFud0I0b0gwcUlGanRhaUhlNFNCZ2ppOS13?oc=5\nHáček: "
+  },
+  {
+   "title": "€40m Liverpool player linked with surprise January loan move",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXY1R2hTcGVmMUlNQ2RTTVNrMVFSOWJlY09ZaW1DMFBBeWgyVnFSY1JDSzlZNkNZQWUxZGlrTl9CdTJVc1Q4M3VQdnRUR2lFY2NiRnNwdzZUOHhPUU02T3d5Y3VCZ1I4T0hVUjFOaVlMXzkwYXBWdDh2R0J2Wm51LUN2cGVhV1pDMzNwYkN4M2w4RGZQaUg0cW5BdmpMcldE?oc=5",
+   "outlets": "readliverpoolfc.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Liverpool",
+   "pub": "2026-12-29T10:38:41+00:00",
+   "found": "2026-12-29T10:41:11.859318+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €40m Liverpool player linked with surprise January loan move\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXY1R2hTcGVmMUlNQ2RTTVNrMVFSOWJlY09ZaW1DMFBBeWgyVnFSY1JDSzlZNkNZQWUxZGlrTl9CdTJVc1Q4M3VQdnRUR2lFY2NiRnNwdzZUOHhPUU02T3d5Y3VCZ1I4T0hVUjFOaVlMXzkwYXBWdDh2R0J2Wm51LUN2cGVhV1pDMzNwYkN4M2w4RGZQaUg0cW5BdmpMcldE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-29T10:30:35.857131+00:00",
+ "updated": "2026-12-29T10:41:11.859318+00:00",
  "last_scan": {
-  "items": 285,
-  "stories": 47,
+  "items": 277,
+  "stories": 41,
   "new": 5,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Chance liga (HTTPError)",
+   "GN: fotbalová reprezentace (HTTPError)"
+  ],
   "gemini": true
  }
 }
