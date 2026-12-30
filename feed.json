@@ -4783,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool closing in on crucial Rio Ngumoha deal as Bayern Munich switch focus to Man Utd star\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNSVBUYVkxM2xOa0JEdEZJSHFOc0Y0VDVoN1VuZm9JX0gyNWdqZW0tblRnM1dVOXlDNGZ5OEJZc1lxbkVyWHQ3SExVSDJNU2JOOTFYVzR1VDJmeTIwelYxNlhYaF9VN3ZyZUZYT21uUjdkLW5ZUEVZVFl5S3JpdlBzblhpUWIyOUNjSU1oSVdkRDM0T3lpeXVZN1ozQlBydw?oc=5\nHáček: "
+  },
+  {
+   "title": "Souček dal ve 300. zápase dva góly. Dostane West Ham k postupu?",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS05ScUFKNFRvSzJ0dC1vVVFzZmp6QVpIbzJ6RFA0ZlFiRkc3VWVkd1hWc0tzSHFYRFFSQi0xVXN6dUJuNFQ2VURNc09yVE9DZmlmcGFrNW5xOTlGYlhjdnlDTHp2M19qbjJ0ZkRMWG00NklxOGVaQnNiLWEzczExMldjT1hWbFY1X0VTSjdSNXNsTG9IVmkwbmk4dWhFWWFqSF85aWw4b3djd1BuNnZTNjNfN2pYUEZ1?oc=5",
+   "outlets": "FotbalPortal.cz",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Souček",
+   "pub": "2026-12-30T09:12:00+00:00",
+   "found": "2026-12-30T10:00:48.063736+00:00",
+   "age_found": 49,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Souček dal ve 300. zápase dva góly. Dostane West Ham k postupu?\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS05ScUFKNFRvSzJ0dC1vVVFzZmp6QVpIbzJ6RFA0ZlFiRkc3VWVkd1hWc0tzSHFYRFFSQi0xVXN6dUJuNFQ2VURNc09yVE9DZmlmcGFrNW5xOTlGYlhjdnlDTHp2M19qbjJ0ZkRMWG00NklxOGVaQnNiLWEzczExMldjT1hWbFY1X0VTSjdSNXNsTG9IVmkwbmk4dWhFWWFqSF85aWw4b3djd1BuNnZTNjNfN2pYUEZ1?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T09:50:27.492698+00:00",
+ "updated": "2026-12-30T10:00:48.063736+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 37,
-  "new": 4,
+  "items": 272,
+  "stories": 41,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
