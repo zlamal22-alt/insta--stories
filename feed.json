@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Petrov má v zimě opustit Heerenveen, láká ho český klub. Za nizozemský tým má 43 zápasů a 1 gól\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE41QUs0VXpRLTFNQkZUbDhfV0QyaHp0aXpWcFc0c01RVzBjRWlobHlzcDZnM0ZrMUNKQ1daa2d4TXBsRW92RjFOT3REMUtweTA?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T14:40:25.537235+00:00",
+ "updated": "2026-12-30T14:50:30.557332+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 45,
-  "new": 10,
+  "items": 277,
+  "stories": 46,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
