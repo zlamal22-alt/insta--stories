@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'I'm so happy' - Pochettino praises Man Utd after Sunderland win\nZdroj: https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-30T23:10:25.882516+00:00",
+ "updated": "2026-12-30T23:20:25.740613+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 49,
-  "new": 14,
+  "items": 254,
+  "stories": 46,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
