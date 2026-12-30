@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdzNvNXFBN1NMUEVyLV9hTWh3bVY4N0JZTndSRl9mUk5SNGVrd3BVMmZwUy0wZTJqZEN4N1NseFpzd1ZFWDE1Y0hZSGxteFE?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Liverpool, Fabrizio Romano",
-   "pub": "2026-12-28T03:17:00+00:00",
-   "found": "2026-12-28T03:30:34.613507+00:00",
-   "age_found": 14,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lamine Camara 'enthusiastic' about joining Liverpool in January, says Fabrizio Romano\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RdzNvNXFBN1NMUEVyLV9hTWh3bVY4N0JZTndSRl9mUk5SNGVrd3BVMmZwUy0wZTJqZEN4N1NseFpzd1ZFWDE1Y0hZSGxteFE?oc=5\nHáček: "
-  },
-  {
    "title": "Miroslav Koubek předal žezlo. Reprezentace nabídla řadu hlášek",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYXhlNUI4aTJoZXVKV21aY3BUaDRWUVNZd21KendObzdnUlpNeWEyOWI5d0RteGMySVRrZ2Nyc3lpLWxyOUg1NjNXaFYzNXItWE5CemtzWmdHZnZIVFBlcXp3NzZ3QnNhc2VMb0ZmSHdjamVwQmdfVUNvSGJHcy1nS1d0cndxeFBtSDlJckVQdG9ZNlJXeFJtVjgyeEZibnJSaG1heVF0VUhCT09HTURzV3pwclJiM0pPYTY1TW8wV1NKUktPTGhnclpMZ01LdEpj?oc=5",
    "outlets": "iSport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 1,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola po tvrdém debaklu: Moc si toho nepamatuji\nZdroj: https://www.sport.cz/clanek/bojove-sporty-mma-vemola-po-tvrdem-debaklu-moc-si-toho-nepamatuji-5603347\nHáček: "
+  },
+  {
+   "title": "Real Madrid hold off on Olise as Bayern refuse to sell even for €200m",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YR3hRTjRuRk00WUtkS2s4aGpodThRUUNnZlI3QmlqN1k4N1Z3Nnh6OXh3OVlXT3lsRHJES29razFJbVAwT0NyOUl2MXMySFk?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 38,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "velká částka, Real Madrid, Bayern",
+   "pub": "2026-12-30T01:17:00+00:00",
+   "found": "2026-12-30T01:40:38.774135+00:00",
+   "age_found": 24,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid hold off on Olise as Bayern refuse to sell even for €200m\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YR3hRTjRuRk00WUtkS2s4aGpodThRUUNnZlI3QmlqN1k4N1Z3Nnh6OXh3OVlXT3lsRHJES29razFJbVAwT0NyOUl2MXMySFk?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T01:30:37.243786+00:00",
+ "updated": "2026-12-30T01:40:38.774135+00:00",
  "last_scan": {
-  "items": 243,
-  "stories": 11,
-  "new": 1,
+  "items": 248,
+  "stories": 15,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
