@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal beat Fulham to go six points clear as pressure heaps on Arbeloa\nZdroj: https://www.skysports.com/football/fulham-vs-arsenal/report/559618\nHáček: MÍŘÍ TITUL KONEČNĚ DO ARSENALU?"
   }
  ],
- "updated": "2026-12-30T21:40:26.389008+00:00",
+ "updated": "2026-12-30T21:50:27.196255+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 47,
-  "new": 14,
+  "items": 262,
+  "stories": 48,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
