@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal transfer destroyed by rival offer with verdict reached as top candidates to finalise deal revealed\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUR1RWZwOFpybk5rMDk5ZFNpbVJsbEZvMnNZcVBUMUR1aEotQkFNcHpYbFhiTzIwVTNpaWZRbE5DZm5leENYaU5ac2pUamdQcl9MbS1fcXR4ckx0MUl0QWU0eVQ5S2VHc3dRZGxDMHBvcUtzRWh6TTlCa0V0bnlLOTZQQlZqYkR1TTViRm9kY09WTVR6Y3dJdWtqNmdDNUphbkU0dmFTUFdabEFXR2xhWml0YjJoTE0?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T08:40:28.175584+00:00",
+ "updated": "2026-12-30T08:50:25.878361+00:00",
  "last_scan": {
-  "items": 263,
-  "stories": 38,
-  "new": 5,
+  "items": 260,
+  "stories": 36,
+  "new": 4,
   "pushed": 0,
-  "failed": [
-   "GN: fotbalová reprezentace (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
