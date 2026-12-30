@@ -4801,13 +4801,19 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid’s £17m Defender Admits He Wants More Football: Should Mourinho Let Him Leave In January?\nZdroj: https://news.google.com/rss/articles/CBMikAFBVV95cUxNXzdrUUlpb0ZUTGJYTExNeS1SQm9JRnpoeFV5ZzR1cUF2TkotdWpDMFJ6TWhrTjFGeGtLNm1lalNUNHhGX0hBRERHNmhSUGVSUFVnNVlEd0V2dzZORVVHZWVyQzZ2TmthQXhlb1N1cXBPdFRsSURzc3pjWmNLYzJmSDZqc1Z0Q0JfeW9icjV3U2Y?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T22:50:36.329204+00:00",
+ "updated": "2026-12-30T23:00:57.354579+00:00",
  "last_scan": {
-  "items": 260,
-  "stories": 59,
-  "new": 10,
+  "items": 236,
+  "stories": 33,
+  "new": 4,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)"
+  ],
   "gemini": true
  }
 }
