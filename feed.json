@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Should players be sent off for feigning injury?",
-   "url": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "injury, Manchester United, Sky Sports",
-   "pub": "2026-12-28T17:48:00+00:00",
-   "found": "2026-12-28T18:30:54.217670+00:00",
-   "age_found": 43,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Should players be sent off for feigning injury?\nZdroj: https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest\nHáček: "
-  },
-  {
    "title": "Umím pracovat s lidmi | sparta.cz",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VLUZIUzh5RVNhTjBqRDFjcTg3Nk04YnVOWWYzYWZVbkFsWGRMWnlVSEFHTVBldWgydUx3?oc=5",
    "outlets": "Howl.Link",
@@ -4799,13 +4783,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Petrov má v zimě opustit Heerenveen, láká ho český klub. Za nizozemský tým má 43 zápasů a 1 gól\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE41QUs0VXpRLTFNQkZUbDhfV0QyaHp0aXpWcFc0c01RVzBjRWlobHlzcDZnM0ZrMUNKQ1daa2d4TXBsRW92RjFOT3REMUtweTA?oc=5\nHáček: "
+  },
+  {
+   "title": "PSG accelerate stunning move for £100m-rated Arsenal target with talks underway",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTZqUEJjV1QxSUM4cDBMSmkzcjhUNUZra0kyQTN0OU5WbHhjRklGdHQ4S211TV9XS0pCWmp3VGxaWE92d2JOMW5nZmV6N1kyWHA4VnU5NTN3MUFTODRrZ3lSakRCcXNZY1lpNUI3WVRUOTFKUUoyOHZTb29NMzJmV2V5ZTdrajlEMGtCamZOdkl5QQ?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 60,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Arsenal, PSG",
+   "pub": "2026-12-30T14:57:27+00:00",
+   "found": "2026-12-30T15:00:43.208058+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG accelerate stunning move for £100m-rated Arsenal target with talks underway\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTZqUEJjV1QxSUM4cDBMSmkzcjhUNUZra0kyQTN0OU5WbHhjRklGdHQ4S211TV9XS0pCWmp3VGxaWE92d2JOMW5nZmV6N1kyWHA4VnU5NTN3MUFTODRrZ3lSakRCcXNZY1lpNUI3WVRUOTFKUUoyOHZTb29NMzJmV2V5ZTdrajlEMGtCamZOdkl5QQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T14:50:30.557332+00:00",
+ "updated": "2026-12-30T15:00:43.208058+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 46,
-  "new": 6,
+  "items": 279,
+  "stories": 52,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
