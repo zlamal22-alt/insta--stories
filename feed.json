@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Pochettino ready to let Amad Diallo leave Man Utd as PSG, Milan and Atletico circle",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hVW5MWFZrNkRsemp2Ri1ReWxlMDR6My1nSW5aaUZJN3NjNkNydTBfbWJPZFhRcnpuNDhyQ1U3dXJ4cWY1MVZBWllNd2Z0RGs?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, PSG",
-   "pub": "2026-12-29T00:32:00+00:00",
-   "found": "2026-12-29T00:40:26.847641+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino ready to let Amad Diallo leave Man Utd as PSG, Milan and Atletico circle\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hVW5MWFZrNkRsemp2Ri1ReWxlMDR6My1nSW5aaUZJN3NjNkNydTBfbWJPZFhRcnpuNDhyQ1U3dXJ4cWY1MVZBWllNd2Z0RGs?oc=5\nHáček: "
-  },
-  {
    "title": "UP&DOWN: The Journey Continues #2",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUSUhJR0xHX0QtNUQ4X1FwYlhZU085Z29rREtxeXVhNDAxeDllVElBUkE3ZkNyWmFjdUNJeEtkX215RUhTa2xQR0xuUXJydjVMSEFzeV9fRGsydDA1Z1Z1TDRTcVBFZl8zTGhpYnVzQm9DalZGM1NUUG5n?oc=5",
    "outlets": "AC Sparta Praha",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Man Utd Hold 'Surprise' Talks With Real Madrid About Signing Two Stars\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWhOUHNKSFg4NUMwTWJCdl9SREhURWtOSFNPck55MVVfTlhxd0VkM2ZUZzlNNXpoSTFUUVJsZ2szeElibE8xZ0xhbXJuQXpDbXN3SEVjTTRqTE9ES1d0TXZtUGFGSVFPMzVJYXVKNm05cVQzU0dCcUJNQzFicXNzclRZZzZzcWhRTHg0UVBMbUtyUQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Frölunda vyřadila ve Spengler Cupu Ilves s triem českých hokejistů v sestavě",
+   "url": "https://www.sport.cz/clanek/hokej-frolunda-vyradila-ve-spengler-cupu-ilves-s-triem-ceskych-hokejistu-v-sestave-5603742",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: česká",
+   "pub": "2026-12-30T18:26:52+01:00",
+   "found": "2026-12-30T17:30:35.182997+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Frölunda vyřadila ve Spengler Cupu Ilves s triem českých hokejistů v sestavě\nZdroj: https://www.sport.cz/clanek/hokej-frolunda-vyradila-ve-spengler-cupu-ilves-s-triem-ceskych-hokejistu-v-sestave-5603742\nHáček: "
   }
  ],
- "updated": "2026-12-30T17:20:27.311089+00:00",
+ "updated": "2026-12-30T17:30:35.182997+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 50,
-  "new": 7,
+  "items": 286,
+  "stories": 53,
+  "new": 13,
   "pushed": 0,
   "failed": [],
   "gemini": true
