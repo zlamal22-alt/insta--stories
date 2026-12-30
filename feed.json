@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Zlatý míč má po podzimu jasného lídra",
-   "url": "https://www.sport.cz/clanek/fotbal-zlaty-mic-ma-po-podzimu-jasneho-lidra-5603191",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Schick",
-   "pub": "2026-12-29T12:03:12+01:00",
-   "found": "2026-12-29T11:10:25.992927+00:00",
-   "age_found": 7,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zlatý míč má po podzimu jasného lídra\nZdroj: https://www.sport.cz/clanek/fotbal-zlaty-mic-ma-po-podzimu-jasneho-lidra-5603191\nHáček: "
-  },
-  {
-   "title": "Nejlepším českým fotbalistou za podzim 2026 je Patrik Schick, ovládl anketu Zlatý míč",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0VZWW5Tb0stQVBUNnYwREo0cHMtUVNmMVFoTVhkdTJudEhRY1BCSXRmTmlac0UzcmtsZzFjLXFxMDdFNlltLVlCc3hERFBSRTlmUjlFQ1JUaUs0ZXN1RWF6RVN6Z21mVTlzZFRzWEdkOGZpa2IxNVZaaEZ0VFhMc2JUWWpSTGgyZ1JMSFZnVHJGMWxEWFQxTUJGaTdla015YTBIWG9vclhISjRoa25RdXJPQXE4bG9yYmFuNnE1RFg4OVczUXc?oc=5",
-   "outlets": "iDNES.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Schick",
-   "pub": "2026-12-29T11:07:00+00:00",
-   "found": "2026-12-29T11:10:25.992927+00:00",
-   "age_found": 3,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nejlepším českým fotbalistou za podzim 2026 je Patrik Schick, ovládl anketu Zlatý míč\nZdroj: https://news.google.com/rss/articles/CBMixgFBVV95cUxON0VZWW5Tb0stQVBUNnYwREo0cHMtUVNmMVFoTVhkdTJudEhRY1BCSXRmTmlac0UzcmtsZzFjLXFxMDdFNlltLVlCc3hERFBSRTlmUjlFQ1JUaUs0ZXN1RWF6RVN6Z21mVTlzZFRzWEdkOGZpa2IxNVZaaEZ0VFhMc2JUWWpSTGgyZ1JMSFZnVHJGMWxEWFQxTUJGaTdla015YTBIWG9vclhISjRoa25RdXJPQXE4bG9yYmFuNnE1RFg4OVczUXc?oc=5\nHáček: "
-  },
-  {
    "title": "Romano discloses fresh development concerning Man United and Liverpool-linked midfielder",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZndTWHgwZDVvRnlxQV8wOFNhOUM5SllLcDV1eEN3amxwb3dyOGNjQmFMZjNhT1BEQkExYVRkOWZPNWRERFJRUzNnTHA5VWFJRkNGSVpmX2F3eTh1WnloYUtKaEhXMUQwOVJKaFF5OUlPZTRHUF96RXRFaWdLbGdCMExrTkxSLUtqemU1WUtRR0FXU0pEaU1JclBBVUZqS3pLdFdwRGR3ZjjSAa4BQVVfeXFMUGpqMFdkZ2JHLWFCbl94SXNvb0JyOV9UVGdDeFlKSm9LamIwMjBzdVJscWwzSTFwSndxVWl5dVUwVWVFSzhKNjQzZHhWZWVIQjRzWTcybTUwa0h6UkRxcWlPNmFRUDNnSmVxbDVnMEVXTjk2cHJ0VFVZOTlvUFlSd2pIRDlpWHhIZnphYWJ1ZGZGVkJBZXJfTUp6anYtNnRhZF9CVVNoWnJiV004SU9R?oc=5",
    "outlets": "CaughtOffside",
@@ -4799,13 +4767,45 @@
    "age_found": 2,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'I'm so happy' - Pochettino praises Man Utd after Sunderland win\nZdroj: https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "'I was furious' - Jaissle criticises fourth official over Burn red card",
+   "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 54,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, red card",
+   "pub": "2026-12-30T23:15:21+00:00",
+   "found": "2026-12-30T23:30:33.236149+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'I was furious' - Jaissle criticises fourth official over Burn red card\nZdroj: https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+   "url": "https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+   "outlets": "Sky Sports",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Arsenal, Sky Sports",
+   "pub": "2026-12-30T23:20:00+00:00",
+   "found": "2026-12-30T23:30:33.236149+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa\nZdroj: https://www.skysports.com/football/news/12040/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk\nHáček: "
   }
  ],
- "updated": "2026-12-30T23:20:25.740613+00:00",
+ "updated": "2026-12-30T23:30:33.236149+00:00",
  "last_scan": {
-  "items": 254,
-  "stories": 46,
-  "new": 5,
+  "items": 250,
+  "stories": 44,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
