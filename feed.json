@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: David Strelec se dohodl na přestupu do Viktorie Plzeň\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LTUQ2dVRHbzRSaVJrTWxNYTJKb1V3MzJLanNoZEczTURWQnpjbUdLdXZ4VUJJbFhMay1aajViNTRjeGE5UlF6NjU3QnpmZTg?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T16:00:08.509460+00:00",
+ "updated": "2026-12-30T16:00:41.575940+00:00",
  "last_scan": {
-  "items": 280,
+  "items": 277,
   "stories": 53,
-  "new": 9,
+  "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: \"here we go\" football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
