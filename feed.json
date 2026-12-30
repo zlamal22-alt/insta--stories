@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Třinec hraje s Kladnem, Pardubice v Budějovicích. Sparta jde do akce v Hradci\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483738/online-trinec-hraje-s-kladnem-pardubice-v-budejovicich-sparta-jde-do-akce-v-hradci.html\nHáček: "
   }
  ],
- "updated": "2026-12-30T09:20:28.714037+00:00",
+ "updated": "2026-12-30T09:30:35.678424+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 46,
-  "new": 10,
+  "items": 270,
+  "stories": 40,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
