@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Trenér Viktorie Plzeň promluvil o posilách. Co tým čeká v zimě?",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGdlWmlHOUdCY2RxT3d4bHVXa09HY0JFbDJwcEhfRXRUMWY2bnlJbkduTmpOMGgtNklMOWdDaHpnaXRDY25pMnNzMWF3SlNSSVhBNGJodzQ0QTdOX083OXA2ekFqMERsWVZQcjVlbFdtN1dSeHdGQ3FrMlF0UjQtbE0xdmlpcl9JSE1pVk9UbDNXWFRXOHZWdW5TbXA1MEt5ZVNfMmJjcGN5WHVpaTlN?oc=5",
-   "outlets": "Plzeňský deník",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Plzeň",
-   "pub": "2026-12-28T04:10:45+00:00",
-   "found": "2026-12-28T04:20:39.685772+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Trenér Viktorie Plzeň promluvil o posilách. Co tým čeká v zimě?\nZdroj: https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGdlWmlHOUdCY2RxT3d4bHVXa09HY0JFbDJwcEhfRXRUMWY2bnlJbkduTmpOMGgtNklMOWdDaHpnaXRDY25pMnNzMWF3SlNSSVhBNGJodzQ0QTdOX083OXA2ekFqMERsWVZQcjVlbFdtN1dSeHdGQ3FrMlF0UjQtbE0xdmlpcl9JSE1pVk9UbDNXWFRXOHZWdW5TbXA1MEt5ZVNfMmJjcGN5WHVpaTlN?oc=5\nHáček: "
-  },
-  {
    "title": "TOP 50 hlášek českého fotbalu: Řepkův fén i Kaniův surrealismus. Oni Modriče, my Coufala!",
    "url": "https://isport.blesk.cz/clanek/fotbal/483644/top-50-hlasek-ceskeho-fotbalu-repkuv-fen-i-kaniuv-surrealismus-oni-modrice-my-coufala.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How PSG's January transfer plan affects Arsenal and Man United\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmhJakxucTdJdmhOLVJhZHJNQmlwZVJuWGtpa2RrMnlycEFhd0JDMkZ5VFpBckJvZVQ2N2VndHNIUE95ZEhIOWsyOHdLRS1ZbnVCTUFxbXJscWNSTkNCbU5VVXZKYzhrdTUycmVRMnZ1M1V2c0JaVENYcHZDdFVrYjRYMXQyWC1qQWp1YmJ1V2pmajNQQVVacWFFaw?oc=5\nHáček: "
+  },
+  {
+   "title": "Barcelona Pursues Haaland Ahead of Real Madrid for 2027 Move",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNmF2MkVYbnJYY0ZGeUxPN2drQk91cnEwdFZVT2ZINTdkS0ZOWDBadThCMVhXSFE4cDlCSXdtaUh0S0JjZmEySi1yWXB3ZmpZS2JDV3hnMnhyR0t3M2s1Zk55SzY5Qjg1ZGVOTV9kTVdjUQ?oc=5",
+   "outlets": "Demokratis.co.id, Peradaban.id, bsinews.id",
+   "sources": 3,
+   "score": 58,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Barcelona, 3 zdroje najednou",
+   "pub": "2026-12-30T03:43:49+00:00",
+   "found": "2026-12-30T04:00:43.521805+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Barcelona Pursues Haaland Ahead of Real Madrid for 2027 Move\nZdroj: https://news.google.com/rss/articles/CBMickFVX3lxTE0wNmF2MkVYbnJYY0ZGeUxPN2drQk91cnEwdFZVT2ZINTdkS0ZOWDBadThCMVhXSFE4cDlCSXdtaUh0S0JjZmEySi1yWXB3ZmpZS2JDV3hnMnhyR0t3M2s1Zk55SzY5Qjg1ZGVOTV9kTVdjUQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T03:50:27.674147+00:00",
+ "updated": "2026-12-30T04:00:43.521805+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 16,
-  "new": 6,
+  "items": 257,
+  "stories": 18,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
