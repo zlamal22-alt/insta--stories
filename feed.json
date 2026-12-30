@@ -4801,13 +4801,19 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: The end of an era is near. Cristiano Ronaldo speaks about his and Messi's retirement\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRLejR5SGl3SGtWbzdfZUkxX1YtUkxRYjZtNy1UUGh2d1ZManlzdHBUMnVGQ2ZJVzA4dEVRTHUwS0ZiLVNsYlZqM01kMDU2SEV3S3J5dTJwcjBacm53V3ctYlU4dTZFbHB4UU9hUzBFRlNNekNJOXdLSER0QWQ1VFloR0szTTBMbEVBMkxKMFdsUGxIYWJWMHAwX1Y4bzRzLTVlMHFLZ3JUWjBmelFvcFZR?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T08:00:42.206155+00:00",
+ "updated": "2026-12-30T08:01:56.418586+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 28,
-  "new": 7,
+  "items": 247,
+  "stories": 23,
+  "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
