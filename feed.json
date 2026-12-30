@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5",
-   "outlets": "Football365",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, Bayern",
-   "pub": "2026-12-29T09:58:38+00:00",
-   "found": "2026-12-29T10:00:54.326911+00:00",
-   "age_found": 2,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5\nHáček: "
-  },
-  {
    "title": "Konate on Liverpool exit and wanting to become best in the world",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport",
@@ -4799,13 +4783,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Branka à la Barcelona. Hrachovina uznal: Nekopl to, nastavil nožky. Centr do vápna, souboj, gól…\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483769/branka-a-la-barcelona-hrachovina-uznal-nekopl-to-nastavil-nozky-centr-do-vapna-souboj-gol.html\nHáček: "
+  },
+  {
+   "title": "Man Utd reach decision on moving for Endrick as Romano gives quadruple update",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOW9FU0V5TC1MOHNJLTFlZW4zVEpLSnRzUDQybGNkeG96QUpFNnA1eUNVS0RZaGVBakljWXkzaGdQUFlzUkdjZDFSWWVHTDJ0Yk1MQ3R4Z2t4QXF5NUU5dlkzUnpLTDNzalhTY2pzZ3JncllPak1OZjZOby1WazAzN1ZZQ3dlSmZUUFhHYWNkVlZYTlIzM1R6MjVxc0dKa05kZnFNdlI4WjFKeVowVUZTNw?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Romano",
+   "pub": "2026-12-30T21:20:52+00:00",
+   "found": "2026-12-30T21:30:34.437321+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd reach decision on moving for Endrick as Romano gives quadruple update\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxOOW9FU0V5TC1MOHNJLTFlZW4zVEpLSnRzUDQybGNkeG96QUpFNnA1eUNVS0RZaGVBakljWXkzaGdQUFlzUkdjZDFSWWVHTDJ0Yk1MQ3R4Z2t4QXF5NUU5dlkzUnpLTDNzalhTY2pzZ3JncllPak1OZjZOby1WazAzN1ZZQ3dlSmZUUFhHYWNkVlZYTlIzM1R6MjVxc0dKa05kZnFNdlI4WjFKeVowVUZTNw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T21:20:44.754810+00:00",
+ "updated": "2026-12-30T21:30:34.437321+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 44,
-  "new": 7,
+  "items": 271,
+  "stories": 43,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
