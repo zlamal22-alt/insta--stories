@@ -4801,13 +4801,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Inter Miami CF sign 22-year-old left-back Elías Báez for $1.5m\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oWnBjSzlncVVCVi16eTFNUHRySVdtQWRRMGtGTDVuREx5bF9oNTlSQTdRaTZYVjFPZGJTNU0wb0g3SklfbWZuc0ZYWlQwUjExTnhIMWREQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T19:00:44.160628+00:00",
+ "updated": "2026-12-30T19:10:25.194750+00:00",
  "last_scan": {
-  "items": 290,
-  "stories": 65,
-  "new": 17,
+  "items": 271,
+  "stories": 46,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)"
+  ],
   "gemini": true
  }
 }
