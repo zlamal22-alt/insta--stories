@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Nová posila Sparty Tekijaški. O přestupu nic netušil, oznámil mu ho majitel",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjRqVmZhSXd0VmVZZlJ1aFFyZ3pENVV4UFNqbUdNUDV6RHNWdHdwNVpkWnNqQUh1aTc2dWtvRDRwNENjYjBrQTVGLW9rdnZxaW1ZQ0NycWtrbldPeFQyWWZxazk4ME00Q3owa3ZkZ0lGVFdDRGtIQ2NJNUtNeFgtX05iM2h2QTVsR3VXdTlkbXdYN2NvUVNoV1U4UDZkTUtMNUF1RFVB?oc=5",
-   "outlets": "SportyŽivě",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně",
-   "pub": "2026-12-29T09:39:30+00:00",
-   "found": "2026-12-29T09:50:29.080601+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nová posila Sparty Tekijaški. O přestupu nic netušil, oznámil mu ho majitel\nZdroj: https://news.google.com/rss/articles/CBMipgFBVV95cUxQMjRqVmZhSXd0VmVZZlJ1aFFyZ3pENVV4UFNqbUdNUDV6RHNWdHdwNVpkWnNqQUh1aTc2dWtvRDRwNENjYjBrQTVGLW9rdnZxaW1ZQ0NycWtrbldPeFQyWWZxazk4ME00Q3owa3ZkZ0lGVFdDRGtIQ2NJNUtNeFgtX05iM2h2QTVsR3VXdTlkbXdYN2NvUVNoV1U4UDZkTUtMNUF1RFVB?oc=5\nHáček: "
-  },
-  {
    "title": "Man Utd reach final decision on selling Marcus Rashford to Bayern Munich in January",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnd6OEpvUUgwUE0xWDFUSDhTVG9udi13dk81QVMtMktsUEVLbGc5cUJ3SFZ1WjREQ3hZdkJEb1BPcEVOYjJJUC1rMXJIZVpaQjZCU25sam4wVjBob1p5MmJ5Z1lPMlFvVXdUejAxQ25RVlRmWE5ib3oxSFhmZ0NIZFphY3VEWmdPMm8wMUFoNWZtVnlYbFZTeHhNVnVnekNw?oc=5",
    "outlets": "Football365",
@@ -4799,13 +4783,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Šelmy zdolaly Liberec a prodloužily vítěznou sérii v extralize volejbalistek\nZdroj: https://www.sport.cz/clanek/volejbal-selmy-zdolaly-liberec-a-prodlouzily-viteznou-serii-v-extralize-volejbalistek-5604347\nHáček: "
+  },
+  {
+   "title": "Branka à la Barcelona. Hrachovina uznal: Nekopl to, nastavil nožky. Centr do vápna, souboj, gól…",
+   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483769/branka-a-la-barcelona-hrachovina-uznal-nekopl-to-nastavil-nozky-centr-do-vapna-souboj-gol.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Barcelona",
+   "pub": "2026-12-30T22:00:00+01:00",
+   "found": "2026-12-30T21:20:44.754810+00:00",
+   "age_found": 21,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Branka à la Barcelona. Hrachovina uznal: Nekopl to, nastavil nožky. Centr do vápna, souboj, gól…\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483769/branka-a-la-barcelona-hrachovina-uznal-nekopl-to-nastavil-nozky-centr-do-vapna-souboj-gol.html\nHáček: "
   }
  ],
- "updated": "2026-12-30T21:10:30.577776+00:00",
+ "updated": "2026-12-30T21:20:44.754810+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 43,
-  "new": 18,
+  "items": 277,
+  "stories": 44,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
