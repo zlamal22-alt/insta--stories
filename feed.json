@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Tvrdá rána pro Montreal. Minimálně na měsíc přišel o dvě opory",
-   "url": "https://www.sport.cz/clanek/hokej-nhl-tvrda-rana-pro-montreal-minimalne-na-mesic-prisel-o-dve-opory-5602341",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, zranění",
-   "pub": "2026-12-28T09:48:29+01:00",
-   "found": "2026-12-28T08:50:36.752519+00:00",
-   "age_found": 2,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tvrdá rána pro Montreal. Minimálně na měsíc přišel o dvě opory\nZdroj: https://www.sport.cz/clanek/hokej-nhl-tvrda-rana-pro-montreal-minimalne-na-mesic-prisel-o-dve-opory-5602341\nHáček: "
-  },
-  {
-   "title": "Zvláštní moment, český útočník nereagoval na podávanou ruku. Fanoušci se neshodnou",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-zvlastni-moment-po-vyhre-cechu-na-ms-dvacitek-fanousci-se-neshodnou-5602340",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: český",
-   "pub": "2026-12-28T09:32:55+01:00",
-   "found": "2026-12-28T08:50:36.752519+00:00",
-   "age_found": 18,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zvláštní moment, český útočník nereagoval na podávanou ruku. Fanoušci se neshodnou\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zvlastni-moment-po-vyhre-cechu-na-ms-dvacitek-fanousci-se-neshodnou-5602340\nHáček: "
-  },
-  {
    "title": "Trenér Popovic nečekaně skončil u australské fotbalové reprezentace",
    "url": "https://www.sport.cz/clanek/fotbal-trener-popovic-necekane-skoncil-u-australske-fotbalove-reprezentace-5602342",
    "outlets": "Sport.cz",
@@ -4799,17 +4767,47 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: The 'next Van Dijk' thriving after Barca & Chelsea setbacks\nZdroj: https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Real Madrid will make a move for €200m-rated French superstar if contract talks with current club fail - Romano",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmg0em00VTYxZTQyRmgxMzdCT1JPSlAxV2ZudkZ2bWNra2wteGtzYWV3YmRSTVlOSDgySEdidVQ3enlNTDBVRTlkdmpZTklLNXB3RDhraHhESW9lYjROTTJkMWZqWS0xbkhlekpPSGhsZWZadFVmSjAwVzJ2ZFdhRjM4R19iem9HOTNfUm9QU1VxRy04UXFWOHJZRjRrWWJRTHpOeFB4YWJqeWRFblZHcHp3M1hWUWRIb29HRE1QMEIzWS0wNkRlbHlLaHBjR3gwYzZTUA?oc=5",
+   "outlets": "Madrid Universal",
+   "sources": 1,
+   "score": 64,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Real Madrid, Romano",
+   "pub": "2026-12-30T07:50:26+00:00",
+   "found": "2026-12-30T08:00:42.206155+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid will make a move for €200m-rated French superstar if contract talks with current club fail - Romano\nZdroj: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmg0em00VTYxZTQyRmgxMzdCT1JPSlAxV2ZudkZ2bWNra2wteGtzYWV3YmRSTVlOSDgySEdidVQ3enlNTDBVRTlkdmpZTklLNXB3RDhraHhESW9lYjROTTJkMWZqWS0xbkhlekpPSGhsZWZadFVmSjAwVzJ2ZFdhRjM4R19iem9HOTNfUm9QU1VxRy04UXFWOHJZRjRrWWJRTHpOeFB4YWJqeWRFblZHcHp3M1hWUWRIb29HRE1QMEIzWS0wNkRlbHlLaHBjR3gwYzZTUA?oc=5\nHáček: "
+  },
+  {
+   "title": "The end of an era is near. Cristiano Ronaldo speaks about his and Messi's retirement",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRLejR5SGl3SGtWbzdfZUkxX1YtUkxRYjZtNy1UUGh2d1ZManlzdHBUMnVGQ2ZJVzA4dEVRTHUwS0ZiLVNsYlZqM01kMDU2SEV3S3J5dTJwcjBacm53V3ctYlU4dTZFbHB4UU9hUzBFRlNNekNJOXdLSER0QWQ1VFloR0szTTBMbEVBMkxKMFdsUGxIYWJWMHAwX1Y4bzRzLTVlMHFLZ3JUWjBmelFvcFZR?oc=5",
+   "outlets": "Dailysports",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Messi, Ronaldo",
+   "pub": "2026-12-30T07:56:31+00:00",
+   "found": "2026-12-30T08:00:42.206155+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: The end of an era is near. Cristiano Ronaldo speaks about his and Messi's retirement\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXRLejR5SGl3SGtWbzdfZUkxX1YtUkxRYjZtNy1UUGh2d1ZManlzdHBUMnVGQ2ZJVzA4dEVRTHUwS0ZiLVNsYlZqM01kMDU2SEV3S3J5dTJwcjBacm53V3ctYlU4dTZFbHB4UU9hUzBFRlNNekNJOXdLSER0QWQ1VFloR0szTTBMbEVBMkxKMFdsUGxIYWJWMHAwX1Y4bzRzLTVlMHFLZ3JUWjBmelFvcFZR?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T07:50:25.889531+00:00",
+ "updated": "2026-12-30T08:00:42.206155+00:00",
  "last_scan": {
-  "items": 258,
-  "stories": 31,
-  "new": 5,
+  "items": 255,
+  "stories": 28,
+  "new": 7,
   "pushed": 0,
-  "failed": [
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
