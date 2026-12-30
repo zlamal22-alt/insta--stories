@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'I don't agree' - VAR frustrates Emery after Mings red card\nZdroj: https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-30T23:40:25.659703+00:00",
+ "updated": "2026-12-30T23:50:26.560720+00:00",
  "last_scan": {
-  "items": 249,
+  "items": 250,
   "stories": 42,
-  "new": 3,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
