@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Sigma Olomouc chce slovenského pravého beka. Kdy by mohl přijít?",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXhKek1ZdzYzQy11V3BvMGdwZVFmOGFkVkdBMFdNRWI5S0xicERYRFFBV3VyYnM1TDN4dzd1TWpJYUVNZ09yYVptRjItNzVuakxOb1BfLU51VWNJMXFFSXcwYm9acjBkcjA1eDh0dHBVXzQyam9iLXdNTHFFTXpqVHNkUERVc2dxcGR6X3BYR19CWXFOLU53N0JR?oc=5",
-   "outlets": "FotbalPortal.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Olomouc",
-   "pub": "2026-12-28T09:02:00+00:00",
-   "found": "2026-12-28T09:50:31.452711+00:00",
-   "age_found": 49,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sigma Olomouc chce slovenského pravého beka. Kdy by mohl přijít?\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXhKek1ZdzYzQy11V3BvMGdwZVFmOGFkVkdBMFdNRWI5S0xicERYRFFBV3VyYnM1TDN4dzd1TWpJYUVNZ09yYVptRjItNzVuakxOb1BfLU51VWNJMXFFSXcwYm9acjBkcjA1eDh0dHBVXzQyam9iLXdNTHFFTXpqVHNkUERVc2dxcGR6X3BYR19CWXFOLU53N0JR?oc=5\nHáček: "
-  },
-  {
    "title": "Vémola ukázal formu. Šampionovi hrozí ztráta titulu",
    "url": "https://www.sport.cz/clanek/bojove-sporty-mma-problem-v-oktagonu-sampionovi-hrozi-ze-prijde-o-titul-5602344",
    "outlets": "Sport.cz",
@@ -4801,10 +4785,10 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool closing in on crucial Rio Ngumoha deal as Bayern Munich switch focus to Man Utd star\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNSVBUYVkxM2xOa0JEdEZJSHFOc0Y0VDVoN1VuZm9JX0gyNWdqZW0tblRnM1dVOXlDNGZ5OEJZc1lxbkVyWHQ3SExVSDJNU2JOOTFYVzR1VDJmeTIwelYxNlhYaF9VN3ZyZUZYT21uUjdkLW5ZUEVZVFl5S3JpdlBzblhpUWIyOUNjSU1oSVdkRDM0T3lpeXVZN1ozQlBydw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T09:40:33.170791+00:00",
+ "updated": "2026-12-30T09:50:27.492698+00:00",
  "last_scan": {
-  "items": 270,
-  "stories": 40,
+  "items": 269,
+  "stories": 37,
   "new": 4,
   "pushed": 0,
   "failed": [],
