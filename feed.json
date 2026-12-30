@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Zvláštní moment po výhře Čechů na MS dvacítek. Fanoušci se neshodnou",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-zvlastni-moment-po-vyhre-cechu-na-ms-dvacitek-fanousci-se-neshodnou-5602340",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: český",
-   "pub": "2026-12-28T09:32:55+01:00",
-   "found": "2026-12-28T08:40:25.205293+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Zvláštní moment po výhře Čechů na MS dvacítek. Fanoušci se neshodnou\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zvlastni-moment-po-vyhre-cechu-na-ms-dvacitek-fanousci-se-neshodnou-5602340\nHáček: "
-  },
-  {
    "title": "Arsenal eyeing Man Utd target in shock new January transfer twist",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUdhVFRaUkJOVmhMeThkbTd0M2FzQmNuUDhVRDUyVnA3cGYtNGJRNFJUQThJelR3ZDVBb1pVSXBZQ0VUNEQ5YjZDaXVidnc2dDlOcUxIalpzQkpyZEpRd214dEk1QjhoSmlDOU1RWWtLVzVwVjJBajVuWW5VeHNRSk5LTWR3Q2FxNnllWkNMRmc0SDJQdTZaN210YmtjTVU?oc=5",
    "outlets": "London Evening Standard",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dvěma góly oslavil jubileum a dočkal se velké poklony. Parker: Souček je skvělým lídrem\nZdroj: https://news.google.com/rss/articles/CBMixAFBVV95cUxQakVMUEE3eDVVTjgtZm0tSktBVF9VemNYVHJ5d2xKSWlrWjQxSGM1c0hHUXVPR3MxdDRhTUx3S1A4eGlEczZLYkMzdDZXVnNERG1sNlVBeGNRdWR2UnVTUzlhYV9EMmxsV0VFWGJFNXpvSHBOajhacVRvVnF0bkw3OXFKMktVWXRHNXhYWVp2MGxpT2tnM3hNOEl1UGIycVdyVk9MSjJ6ZlNYNUtJT0k0RWh2NWQ0MjVGQ282V293T2habElE?oc=5\nHáček: "
+  },
+  {
+   "title": "Kaizer Chiefs shocking deal with Monnapule Saleng here we go",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjB4WXpKcEcxclVRS1F2SXJxNWNxLWlKWWQ2RXg4Vko2NEdybU5GYnhYX2dFZ0R1NlRxeGhKZjNNMWo5VHpSRi12NHNjSnBSV2ZMOVVVeURKdmRRVjVJem5CdEFDcGtIbTc5WnZOcGdJVlc4UlZpYU1iT2RLRkVieVlncDdSNkhhM2pqWjd2TnJ6WGF1cmZNOHZRNVRxX3F4M01pTTIwbVFnQQ?oc=5",
+   "outlets": "sportswithdailynews.co.za",
+   "sources": 1,
+   "score": 57,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, here we go",
+   "pub": "2026-12-30T07:27:35+00:00",
+   "found": "2026-12-30T07:30:37.126485+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kaizer Chiefs shocking deal with Monnapule Saleng here we go\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjB4WXpKcEcxclVRS1F2SXJxNWNxLWlKWWQ2RXg4Vko2NEdybU5GYnhYX2dFZ0R1NlRxeGhKZjNNMWo5VHpSRi12NHNjSnBSV2ZMOVVVeURKdmRRVjVJem5CdEFDcGtIbTc5WnZOcGdJVlc4UlZpYU1iT2RLRkVieVlncDdSNkhhM2pqWjd2TnJ6WGF1cmZNOHZRNVRxX3F4M01pTTIwbVFnQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T07:20:26.740525+00:00",
+ "updated": "2026-12-30T07:30:37.126485+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 33,
-  "new": 6,
+  "items": 260,
+  "stories": 29,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
