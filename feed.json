@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Hiller skončil na střídačce Toronta, tým převzal jako prozatímní kouč Gallant",
-   "url": "https://www.sport.cz/clanek/hokej-nhl-hiller-skoncil-na-stridacce-toronta-tym-prevzal-jako-prozatimni-kouc-gallant-5602345",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, odvolán",
-   "pub": "2026-12-28T10:40:55+01:00",
-   "found": "2026-12-28T09:50:31.452711+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Hiller skončil na střídačce Toronta, tým převzal jako prozatímní kouč Gallant\nZdroj: https://www.sport.cz/clanek/hokej-nhl-hiller-skoncil-na-stridacce-toronta-tym-prevzal-jako-prozatimni-kouc-gallant-5602345\nHáček: "
-  },
-  {
    "title": "Sigma Olomouc chce slovenského pravého beka. Kdy by mohl přijít?",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXhKek1ZdzYzQy11V3BvMGdwZVFmOGFkVkdBMFdNRWI5S0xicERYRFFBV3VyYnM1TDN4dzd1TWpJYUVNZ09yYVptRjItNzVuakxOb1BfLU51VWNJMXFFSXcwYm9acjBkcjA1eDh0dHBVXzQyam9iLXdNTHFFTXpqVHNkUERVc2dxcGR6X3BYR19CWXFOLU53N0JR?oc=5",
    "outlets": "FotbalPortal.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ONLINE: Třinec hraje s Kladnem, Pardubice v Budějovicích. Sparta jde do akce v Hradci\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483738/online-trinec-hraje-s-kladnem-pardubice-v-budejovicich-sparta-jde-do-akce-v-hradci.html\nHáček: "
+  },
+  {
+   "title": "Liverpool closing in on crucial Rio Ngumoha deal as Bayern Munich switch focus to Man Utd star",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSVBUYVkxM2xOa0JEdEZJSHFOc0Y0VDVoN1VuZm9JX0gyNWdqZW0tblRnM1dVOXlDNGZ5OEJZc1lxbkVyWHQ3SExVSDJNU2JOOTFYVzR1VDJmeTIwelYxNlhYaF9VN3ZyZUZYT21uUjdkLW5ZUEVZVFl5S3JpdlBzblhpUWIyOUNjSU1oSVdkRDM0T3lpeXVZN1ozQlBydw?oc=5",
+   "outlets": "Football365",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Man Utd, Liverpool",
+   "pub": "2026-12-30T09:31:16+00:00",
+   "found": "2026-12-30T09:40:33.170791+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool closing in on crucial Rio Ngumoha deal as Bayern Munich switch focus to Man Utd star\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNSVBUYVkxM2xOa0JEdEZJSHFOc0Y0VDVoN1VuZm9JX0gyNWdqZW0tblRnM1dVOXlDNGZ5OEJZc1lxbkVyWHQ3SExVSDJNU2JOOTFYVzR1VDJmeTIwelYxNlhYaF9VN3ZyZUZYT21uUjdkLW5ZUEVZVFl5S3JpdlBzblhpUWIyOUNjSU1oSVdkRDM0T3lpeXVZN1ozQlBydw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T09:30:35.678424+00:00",
+ "updated": "2026-12-30T09:40:33.170791+00:00",
  "last_scan": {
   "items": 270,
   "stories": 40,
-  "new": 2,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
