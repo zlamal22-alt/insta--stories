@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official bid imminent: Tottenham open talks to beat Arsenal to €30m transfer\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHE2LXNSQ2xLUWUzOUg4eVJoREpWcGt3LVc4bUdCb0FJdllpVm9ITlRLRlNnLVB1UHhoQWxfZUw5ZUtDM3BwYXZESmNiQkUtWHdHcUFsVURvbjhwNU9QMVBVNnNId29nVWRpeGFhSl81RHc0ZHBkU3U4NGZxcjdOT2REQ1RqOHo1ekRyaVFMc0ZKY0hxbkp0UNIBngFBVV95cUxQQmVFbk9KMWNWZWlaaWk0Tjg0WnJfWWNqZ054aWhHNkEwb1doQ2lidVY5WXg1SXA5UkQ2MzR1Mmx1MVBWV0U4OWpiSGVSUzBCSGo3bVpPR1o0MUxhUmpzTmo4QUlkUkNfVEdLSUh0MjMzSnVNMzVvUmRWaHVWS3BRQ1JyREJKV2ZkcXJETklEWjMyNEF0TFJCNlFkQWIyQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T12:00:45.038145+00:00",
+ "updated": "2026-12-30T12:10:27.551098+00:00",
  "last_scan": {
-  "items": 266,
-  "stories": 49,
-  "new": 8,
+  "items": 270,
+  "stories": 51,
+  "new": 5,
   "pushed": 0,
-  "failed": [
-   "GN: manager sacked football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
