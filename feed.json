@@ -4801,13 +4801,16 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How PSG's January transfer plan affects Arsenal and Man United\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmhJakxucTdJdmhOLVJhZHJNQmlwZVJuWGtpa2RrMnlycEFhd0JDMkZ5VFpBckJvZVQ2N2VndHNIUE95ZEhIOWsyOHdLRS1ZbnVCTUFxbXJscWNSTkNCbU5VVXZKYzhrdTUycmVRMnZ1M1V2c0JaVENYcHZDdFVrYjRYMXQyWC1qQWp1YmJ1V2pmajNQQVVacWFFaw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-30T03:00:46.342133+00:00",
+ "updated": "2026-12-30T03:10:26.816715+00:00",
  "last_scan": {
-  "items": 245,
-  "stories": 12,
+  "items": 244,
+  "stories": 11,
   "new": 1,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
