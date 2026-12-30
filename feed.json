@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liberec válec! Vyhrál bitvu, Třinec bude interně řešit Voženílka za hloupost v závěru",
-   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483694/liberec-valec-vyhral-bitvu-trinec-bude-interne-resit-vozenilka-za-hloupost-v-zaveru.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Liberec",
-   "pub": "2026-12-28T21:40:00+01:00",
-   "found": "2026-12-28T20:50:26.041959+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liberec válec! Vyhrál bitvu, Třinec bude interně řešit Voženílka za hloupost v závěru\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483694/liberec-valec-vyhral-bitvu-trinec-bude-interne-resit-vozenilka-za-hloupost-v-zaveru.html\nHáček: "
-  },
-  {
    "title": "Oživlá Sparta, pátá výhra v řadě! Patera: Jako bychom si šli zahrát hokejíček",
    "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483691/ozivla-sparta-pata-vyhra-v-rade-patera-jako-bychom-si-sli-zahrat-hokejicek.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Jose Mourinho sacrifices Real Madrid midfielder for Trent Alexander-Arnold\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3ZqelBhNUs5MDFSUGxqMV9NYVEyTk1qWm1mbndMeTVVUDl2Y3ZtUVYyNUdhMWJNZEJHQURpSDR5N1FOdUpGcHNhNG5CV0cxXzBScjFPX1NJcjczRnJQQ241eV9ETnVDWFB6SUZGaXZEaEd2U0YzOEljdnNfVUQwWFRCelJ0NVRMZEVBYWZpX3Aybjg0cDRNRlpZaF90N21CZEZ5alVwRktkWWUtVEYxaFZNdw?oc=5\nHáček: "
+  },
+  {
+   "title": "Ze Staňkova návratu do F2 sešlo, poslední volné místo obsadil Fittipaldi",
+   "url": "https://www.sport.cz/clanek/moto-ze-stankova-navratu-do-f2-seslo-posledni-volne-misto-obsadil-fittipaldi-5603418",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-30T17:13:03+01:00",
+   "found": "2026-12-30T16:20:40.632282+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ze Staňkova návratu do F2 sešlo, poslední volné místo obsadil Fittipaldi\nZdroj: https://www.sport.cz/clanek/moto-ze-stankova-navratu-do-f2-seslo-posledni-volne-misto-obsadil-fittipaldi-5603418\nHáček: "
   }
  ],
- "updated": "2026-12-30T16:10:26.848356+00:00",
+ "updated": "2026-12-30T16:20:40.632282+00:00",
  "last_scan": {
-  "items": 284,
-  "stories": 57,
-  "new": 16,
+  "items": 283,
+  "stories": 55,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
