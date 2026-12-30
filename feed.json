@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Official: Real Madrid announce first January departure",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTUxWUhMVFVpSnNvM3dPTjRtb0N6NmlTYTJJU2Z5ZXNKeUpOSjFpc21hTE83dEZENGZGR2M2Q1lrb1JiSl84WGdDc194bC1fMGFZSzlGX0RkZlFwdy1xbHhSUnVpVldhcDhYeHEweHRmeFpJUHZuRHZWNVVLQ0p3WFlRUGxWbVhYNUFfQ0JnRjBoWWhZWDd5M1Q1WXdwdU9JQ1hUYQ?oc=5",
-   "outlets": "Goal.com",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, Real Madrid",
-   "pub": "2026-12-29T10:12:23+00:00",
-   "found": "2026-12-29T11:00:45.711092+00:00",
-   "age_found": 48,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Real Madrid announce first January departure\nZdroj: https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTUxWUhMVFVpSnNvM3dPTjRtb0N6NmlTYTJJU2Z5ZXNKeUpOSjFpc21hTE83dEZENGZGR2M2Q1lrb1JiSl84WGdDc194bC1fMGFZSzlGX0RkZlFwdy1xbHhSUnVpVldhcDhYeHEweHRmeFpJUHZuRHZWNVVLQ0p3WFlRUGxWbVhYNUFfQ0JnRjBoWWhZWDd5M1Q1WXdwdU9JQ1hUYQ?oc=5\nHáček: "
-  },
-  {
    "title": "Zlatý míč má po podzimu jasného lídra",
    "url": "https://www.sport.cz/clanek/fotbal-zlaty-mic-ma-po-podzimu-jasneho-lidra-5603191",
    "outlets": "Sport.cz",
@@ -4799,21 +4783,31 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid’s £17m Defender Admits He Wants More Football: Should Mourinho Let Him Leave In January?\nZdroj: https://news.google.com/rss/articles/CBMikAFBVV95cUxNXzdrUUlpb0ZUTGJYTExNeS1SQm9JRnpoeFV5ZzR1cUF2TkotdWpDMFJ6TWhrTjFGeGtLNm1lalNUNHhGX0hBRERHNmhSUGVSUFVnNVlEd0V2dzZORVVHZWVyQzZ2TmthQXhlb1N1cXBPdFRsSURzc3pjWmNLYzJmSDZqc1Z0Q0JfeW9icjV3U2Y?oc=5\nHáček: "
+  },
+  {
+   "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2026-12-30T23:08:07+00:00",
+   "found": "2026-12-30T23:10:25.882516+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'I'm so happy' - Pochettino praises Man Utd after Sunderland win\nZdroj: https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-30T23:00:57.354579+00:00",
+ "updated": "2026-12-30T23:10:25.882516+00:00",
  "last_scan": {
-  "items": 236,
-  "stories": 33,
-  "new": 4,
+  "items": 256,
+  "stories": 49,
+  "new": 14,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
