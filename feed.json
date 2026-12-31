@@ -4801,18 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Valencia clear squad spot for Artem Dovbyk transfer\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEQ5Qmtlb1FxVVFKMW9BaHdlbHNUVVNYMFFDMDRaYUhNTjB1T3RqLVphUEVpYVl2VlBCZ3E2MWJ0ckR0bmdhTHl3Q0pMVGJFSWFsVFRlSTlPMXA2WHRNcW5MSHNPeGdSOVNoSUdqa1MyaVRpUnZCOEN5a0ZSc1cwNEJVZFpDRG9VNGlqTk5tQ3g1dVJGSnUxb1dtTi10UFZiWl82V0VreGpaSTJfbFZNaEYxMk8wM1lJ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T09:45:59.957173+00:00",
+ "updated": "2026-12-31T09:50:26.696965+00:00",
  "last_scan": {
-  "items": 255,
-  "stories": 36,
-  "new": 1,
+  "items": 262,
+  "stories": 39,
+  "new": 0,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
