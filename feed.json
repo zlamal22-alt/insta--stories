@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Manchester United, Man Utd",
-   "pub": "2026-12-29T11:39:58+00:00",
-   "found": "2026-12-29T11:50:26.374416+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pogba urges legends to stop 'killing' Man Utd in media\nZdroj: https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Unikátní Schick. Na anketních lístcích byl jen první a vykročil za obhajobou triumfu",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdURLam5mTHBKOWxpQUI1dV9PbmJXSkc4X1NCc1V5R2EzRFVhRmlvXzUxS01TLUZCU1ZMV2JjWWxwazBvVXRiZWhZWGlLWmFkSERaUzBaOVlYR2FLT1p0N3ZOMExXVXg4cUZnTXZYYlJnQXUxbWZteFhwcjdVYWotaXhhQWVJb3h1TVhhRXZhcy1zYXVTU3h4bw?oc=5",
    "outlets": "Rádio Impuls",
@@ -4799,17 +4783,31 @@
    "age_found": 56,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer Rumors: Van Dijk Agrees Liverpool Exit; Vinicius Jr’s New Saudi Arabia Offer\nZdroj: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFdsQUo4TXdzTWN3dExwb0p1aXdZbjB4RzMwSmVWS2R4dVFPemp5VDJfTG9UbTk4M2s2SEx6X3d1Ujd4RkFRRUxBQTQtM2ROcUwxX0ZZYUJSSGxfTkowbXQ5MkJvNkF2T3Y2emdmTlpFckpLSEtxTnBnNjdBRFVYTWQxRmVPODNHcWlXeU9kamtITjM2NU9KTkdwZjBnc1JvNFg2bm01NzE2T011OG15aGw2cENxc3J0UVNsc09CTU4?oc=5\nHáček: "
+  },
+  {
+   "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, red card, Liverpool",
+   "pub": "2026-12-31T00:58:09+00:00",
+   "found": "2026-12-31T01:10:33.446670+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: A sliding doors moment - so will the real Liverpool now stand up?\nZdroj: https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-31T01:00:43.053376+00:00",
+ "updated": "2026-12-31T01:10:33.446670+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 26,
-  "new": 2,
+  "items": 240,
+  "stories": 23,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: Schick OR Souček OR Coufal OR Krejčí OR Hložek OR Kinský (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
