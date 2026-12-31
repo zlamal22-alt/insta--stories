@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: A sliding doors moment - so will the real Liverpool now stand up?\nZdroj: https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2026-12-31T01:40:24.766944+00:00",
+ "updated": "2026-12-31T01:50:28.768757+00:00",
  "last_scan": {
-  "items": 235,
-  "stories": 8,
-  "new": 1,
+  "items": 234,
+  "stories": 7,
+  "new": 0,
   "pushed": 0,
   "failed": [],
   "gemini": true
