@@ -4801,13 +4801,24 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Everton submit €35m bid for Tottenham and Arsenal target, given permission to speak to player – David Ornstein\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlF1ZWtYcmRUTG1sMWg0R2lVYmY0WFE0Tjg3anRhNFRuQTU2MjBsRUU2U3FKcHhRR29nVHJ1NFJuanQwQ1pIYkR3VVJCaHBjbnNab3NwTTJNVVNRQ0oybVdLOC1naDBFSTlHeElqNUFTZFNMY2xfd3k0YUZsaFJpaUFSejdDX2Fid2IxdGtkQWNnaXJNYmdFVHJJY2tmcTZTMTYwd1FiUzjSAa4BQVVfeXFMUGhUR1l4eWhkQ29kOTJhZUl6S19xOF9aR2VwOEdUZGk4c2Zoa3NpbHo2MkQ4TldNbzFtTkpIa3JZdWNBekdMcTZSSXNYLWN6TGVCZE9CamZRUmVJSFQ4LTNYbnUzLVVuVFBGY2lJMjcxaFBrN1pZSkp5MERzR1ZLd1NHQlNVbUtvX0E3ckt0ekhnZHZfcmJQNzRXdDVJdEI0dHZZYzlFYlFNWk9LMDV3?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T21:30:28.312350+00:00",
+ "updated": "2026-12-31T21:40:35.546689+00:00",
  "last_scan": {
-  "items": 292,
-  "stories": 38,
-  "new": 3,
+  "items": 242,
+  "stories": 5,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
