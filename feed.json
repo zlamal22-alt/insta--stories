@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Mundo Deportivo: PSG target Amad Diallo to reinforce attack, Man Utd willing to sell",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXVPWmk1NU1iUXFqc0V1aEhrWEd1WENfdlFYTHlJQkJ1ZDNyMktJdDNOR19OZWJ2dnNQX2dtZ0lPbU11YUZQbjhYWUprZDdPWm1IS2g5Um5MRndqVno4XzhObmNsOHIwWUo2RGdVQ25weDdRalhhQ19tOWxTUjlJYzJqRDFwMUxNUDE3QnczU2QxYWR2UUlZTw?oc=5",
-   "outlets": "AllFootball",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Man Utd, PSG",
-   "pub": "2026-12-29T18:24:19+00:00",
-   "found": "2026-12-29T18:30:39.527733+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mundo Deportivo: PSG target Amad Diallo to reinforce attack, Man Utd willing to sell\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXVPWmk1NU1iUXFqc0V1aEhrWEd1WENfdlFYTHlJQkJ1ZDNyMktJdDNOR19OZWJ2dnNQX2dtZ0lPbU11YUZQbjhYWUprZDdPWm1IS2g5Um5MRndqVno4XzhObmNsOHIwWUo2RGdVQ25weDdRalhhQ19tOWxTUjlJYzJqRDFwMUxNUDE3QnczU2QxYWR2UUlZTw?oc=5\nHáček: "
-  },
-  {
    "title": "Ferrari hold talks with Horner and other candidates",
    "url": "https://www.skysports.com/f1/news/12040/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
    "outlets": "Sky Sports",
@@ -4799,12 +4783,28 @@
    "age_found": 6,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Done deal: Artem Dovbyk set to join Valencia on loan\nZdroj: https://news.google.com/rss/articles/CBMif0FVX3lxTE1hYnFNcWVPbXVBVFJFNGtqWXIyamNDeUFmbTZ0OGRCS0k0RzI0c1ZtTlEwSnBMYzNlLUFtN1dLb2xMTXdBRGVBQlh6MGphbmtqOXRVeF9vX0FhQk5pemJ1T3pneWdHTi1mZkVLSHlpX2hzM1k5bG1QSmJ5U2lIam8?oc=5\nHáček: "
+  },
+  {
+   "title": "OFFICIAL: Eredivisie top 1,000 stars: Cruyff 1st, Van Basten 2nd, Ronaldo 6th",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RDZSUkNvUDh0WDJ5eDRXMzVuZjR2X3cyeURYOHBtMlA4UTFLUUhqb3UyRTVta1lsdDRQRlgwZGtYZnAxanJqTmFKTFdwU0ROd09SMkU4dw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Ronaldo",
+   "pub": "2026-12-31T10:59:00+00:00",
+   "found": "2026-12-31T11:30:49.730788+00:00",
+   "age_found": 32,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Eredivisie top 1,000 stars: Cruyff 1st, Van Basten 2nd, Ronaldo 6th\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RDZSUkNvUDh0WDJ5eDRXMzVuZjR2X3cyeURYOHBtMlA4UTFLUUhqb3UyRTVta1lsdDRQRlgwZGtYZnAxanJqTmFKTFdwU0ROd09SMkU4dw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T11:20:35.800420+00:00",
+ "updated": "2026-12-31T11:30:49.730788+00:00",
  "last_scan": {
-  "items": 286,
-  "stories": 56,
+  "items": 278,
+  "stories": 50,
   "new": 5,
   "pushed": 0,
   "failed": [],
