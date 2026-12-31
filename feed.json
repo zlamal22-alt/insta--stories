@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Ferrari hold talks with Horner and other candidates",
-   "url": "https://www.skysports.com/f1/news/12040/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 36,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Sky Sports",
-   "pub": "2026-12-29T17:42:00+00:00",
-   "found": "2026-12-29T18:30:39.527733+00:00",
-   "age_found": 49,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ferrari hold talks with Horner and other candidates\nZdroj: https://www.skysports.com/f1/news/12040/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates\nHáček: "
-  },
-  {
    "title": "VAR: Matyáš Vojta",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5",
    "outlets": "AC Sparta Praha",
@@ -4799,13 +4783,29 @@
    "age_found": 32,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Eredivisie top 1,000 stars: Cruyff 1st, Van Basten 2nd, Ronaldo 6th\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE51RDZSUkNvUDh0WDJ5eDRXMzVuZjR2X3cyeURYOHBtMlA4UTFLUUhqb3UyRTVta1lsdDRQRlgwZGtYZnAxanJqTmFKTFdwU0ROd09SMkU4dw?oc=5\nHáček: "
+  },
+  {
+   "title": "Dukla je bez trenéra. Šustr potvrdil svůj konec. Klub zatím mlčí",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNekxaSFRuaVBuc2hRS1RMVGZPVVJjNkdqSjNmRHFUb0hkbFdtamptYmEzdVhWQlk5ODhuaEI1MThidHdMSFJzU2lzT19kME5wRXNMMkdTVmpFSndEZEMwQWJYMzg5Uk4zWXlmUmVwa0ZyQ2ltTER4TnFnbEVsNlh5RFlzX0lUUDJmckpEQjRjTExoRzRzSkh4X1VQdGVoZlQyN3ZHYlhFQ3NqN0Q1LWRN?oc=5",
+   "outlets": "Pražský deník",
+   "sources": 1,
+   "score": 58,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "TŘESK V CHANCE LIZE: ŠUSTR KONČÍ!",
+   "why": "Náhlý konec trenéra v nejvyšší české soutěži okamžitě vyvolá silné reakce a diskuze.",
+   "pub": "2026-12-31T11:29:40+00:00",
+   "found": "2026-12-31T11:40:25.805577+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dukla je bez trenéra. Šustr potvrdil svůj konec. Klub zatím mlčí\nZdroj: https://news.google.com/rss/articles/CBMirwFBVV95cUxNekxaSFRuaVBuc2hRS1RMVGZPVVJjNkdqSjNmRHFUb0hkbFdtamptYmEzdVhWQlk5ODhuaEI1MThidHdMSFJzU2lzT19kME5wRXNMMkdTVmpFSndEZEMwQWJYMzg5Uk4zWXlmUmVwa0ZyQ2ltTER4TnFnbEVsNlh5RFlzX0lUUDJmckpEQjRjTExoRzRzSkh4X1VQdGVoZlQyN3ZHYlhFQ3NqN0Q1LWRN?oc=5\nHáček: TŘESK V CHANCE LIZE: ŠUSTR KONČÍ!"
   }
  ],
- "updated": "2026-12-31T11:30:49.730788+00:00",
+ "updated": "2026-12-31T11:40:25.805577+00:00",
  "last_scan": {
-  "items": 278,
-  "stories": 50,
-  "new": 5,
+  "items": 266,
+  "stories": 37,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
