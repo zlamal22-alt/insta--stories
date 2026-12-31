@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "David Strelec podle anglických médií v lednu posílí Viktorii Plzeň",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zM1FmOVNwLUpMWk9aZ191YTJ2aS04aUlQb3ZtSnB1cm12TDNzUHo3eGw1UWFFdTBNXzBDUmtWWVR5LWh1RElPMHpjOGVVQTA?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Plzeň",
-   "pub": "2026-12-30T12:19:00+00:00",
-   "found": "2026-12-30T12:50:27.010439+00:00",
-   "age_found": 31,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: David Strelec podle anglických médií v lednu posílí Viktorii Plzeň\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zM1FmOVNwLUpMWk9aZ191YTJ2aS04aUlQb3ZtSnB1cm12TDNzUHo3eGw1UWFFdTBNXzBDUmtWWVR5LWh1RElPMHpjOGVVQTA?oc=5\nHáček: "
-  },
-  {
    "title": "Moretto: Valencia reopen talks to loan Artem Dovbyk, willing to cover part of fee",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oVTVjQWNLbFkyb1dVVkYyM2R5Sl9LOTdJTW9GVUhhNmVJVUtLdy1vU01NaTkzZGd2QVlzdVRsSmpsZ2FGdGlzNTdBMHRicHc4amNVUHV0MA?oc=5",
    "outlets": "懂球帝",
@@ -4799,26 +4783,31 @@
    "age_found": 14,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Everton submit €35m bid for Tottenham and Arsenal target, given permission to speak to player – David Ornstein\nZdroj: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTlF1ZWtYcmRUTG1sMWg0R2lVYmY0WFE0Tjg3anRhNFRuQTU2MjBsRUU2U3FKcHhRR29nVHJ1NFJuanQwQ1pIYkR3VVJCaHBjbnNab3NwTTJNVVNRQ0oybVdLOC1naDBFSTlHeElqNUFTZFNMY2xfd3k0YUZsaFJpaUFSejdDX2Fid2IxdGtkQWNnaXJNYmdFVHJJY2tmcTZTMTYwd1FiUzjSAa4BQVVfeXFMUGhUR1l4eWhkQ29kOTJhZUl6S19xOF9aR2VwOEdUZGk4c2Zoa3NpbHo2MkQ4TldNbzFtTkpIa3JZdWNBekdMcTZSSXNYLWN6TGVCZE9CamZRUmVJSFQ4LTNYbnUzLVVuVFBGY2lJMjcxaFBrN1pZSkp5MERzR1ZLd1NHQlNVbUtvX0E3ckt0ekhnZHZfcmJQNzRXdDVJdEI0dHZZYzlFYlFNWk9LMDV3?oc=5\nHáček: "
+  },
+  {
+   "title": "Brankář Postava prožil v NHL třetinu hrůzy",
+   "url": "https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2026-12-31T22:46:00+01:00",
+   "found": "2026-12-31T21:50:23.752051+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Brankář Postava prožil v NHL třetinu hrůzy\nZdroj: https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398\nHáček: "
   }
  ],
- "updated": "2026-12-31T21:40:35.546689+00:00",
+ "updated": "2026-12-31T21:50:23.752051+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 5,
-  "new": 0,
+  "items": 286,
+  "stories": 36,
+  "new": 9,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
