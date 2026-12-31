@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kulich v NHL skóroval\nZdroj: https://www.sport.cz/clanek/hokej-nhl-kulich-v-nhl-skoroval-5604354\nHáček: "
   }
  ],
- "updated": "2026-12-31T05:20:25.563692+00:00",
+ "updated": "2026-12-31T05:30:32.152906+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 26,
-  "new": 6,
+  "items": 254,
+  "stories": 24,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
