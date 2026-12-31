@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid weigh recalling Mastantuono after Endrick's 3-5 month injury\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xc0NTQVlTWUI4YTZPMGpBcTU4bnhmOVNXZ3NyQmlIY3dVSGZnckhTR1dHLXJsMXRtOEFleEdFc1o0Q2oxLXQ3T3U2MFpxTEE?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T22:50:27.777777+00:00",
+ "updated": "2026-12-31T22:50:49.326862+00:00",
  "last_scan": {
-  "items": 286,
+  "items": 287,
   "stories": 40,
-  "new": 7,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
