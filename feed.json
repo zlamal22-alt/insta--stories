@@ -4801,24 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kulich skóroval, na výhru to ale nestačilo. Ivan si proti Oilers zapsal další bod\nZdroj: https://isport.blesk.cz/clanek/hokej-nhl/483749/nhl-online-cesi-v-bostonu-proti-hvezdam-edmontonu-hronek-hosti-seattle.html\nHáček: "
   }
  ],
- "updated": "2026-12-31T06:40:41.671626+00:00",
+ "updated": "2026-12-31T06:50:26.892099+00:00",
  "last_scan": {
-  "items": 229,
-  "stories": 4,
-  "new": 0,
+  "items": 268,
+  "stories": 34,
+  "new": 11,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
