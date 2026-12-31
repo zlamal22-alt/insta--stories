@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia deklasovala Spartu 10:4, Škoda dal čtyři góly a Mazuch se střetl s Vyhnalem\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSaTJiNFlSbGgzV1JEYjdRcGVmcjYyQWdHMDl3RFpwd0xieVVvNWtRUHZicG5IZzVVZldreXl5RHl4V0V1RTZhZVo1RXZqM3M?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T20:10:22.449692+00:00",
+ "updated": "2026-12-31T20:20:25.334867+00:00",
  "last_scan": {
-  "items": 298,
-  "stories": 49,
-  "new": 10,
+  "items": 296,
+  "stories": 50,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
