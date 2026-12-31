@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: What unmissable sporting moments are coming up in 2027?\nZdroj: https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more\nHáček: "
   }
  ],
- "updated": "2026-12-31T07:10:35.962884+00:00",
+ "updated": "2026-12-31T07:20:26.592170+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 34,
-  "new": 8,
+  "items": 266,
+  "stories": 39,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
