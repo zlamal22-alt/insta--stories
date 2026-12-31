@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Arsenal must use 'special talent' Dowman - Arteta",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Arsenal",
-   "pub": "2026-12-29T16:20:29+00:00",
-   "found": "2026-12-29T16:30:37.661376+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal must use 'special talent' Dowman - Arteta\nZdroj: https://www.bbc.co.uk/sport/football/articles/cmreew502yqqo?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Man Utd reach decision on signing John Stones from Inter Milan in January",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV2MyTkpCSTQxbDFiVXVBUVNmUlBZcEJrV0dUdTY1VXNjN0pFRVlnNXBfRE1TMENKbHBSWjZ6NG9DU3Y3X2ZBalZwRDVoeENnd3l0U3U3dkZBWk56OXhBTkN4QXp2eERqYXhkbEpLOVNqdW1wbnZ6MERBQmtMOHpzMmlTMjB4Tm1EQ19ZNE1IUDlZV2pvT1g0aWJjNjlUMlNxaXpPRl9UNnI?oc=5",
    "outlets": "TEAMtalk",
@@ -4799,13 +4783,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tomáš Souček odehrál už 300 zápasů za West Ham. A zazářil\nZdroj: https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3FPX0RXWmVibG90SWRqcGdsS3JqU0hVdDRUdXdydUk5UWZqVUxqemlJcUtKLUkxbUpfb0htc25OTE4zT0ttY0VhNDhHZ2tNcG5wOXdsVkZFYWRWMHZWTHFpQ1d6SndLQVkzX2lWYVRwa2lVdlNhSkV2RXJTVGQzM1Z2NDZBTHVxYUc4Y2wwWlNOZ2hsMWVPRE5wTnJ3YzdjNEtOTEJoelBGQkk2czFoZ3JtMk9od2YxbkpSSUlIaU82WDk3bFE?oc=5\nHáček: "
+  },
+  {
+   "title": "Valencia clear squad spot for Artem Dovbyk transfer",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEQ5Qmtlb1FxVVFKMW9BaHdlbHNUVVNYMFFDMDRaYUhNTjB1T3RqLVphUEVpYVl2VlBCZ3E2MWJ0ckR0bmdhTHl3Q0pMVGJFSWFsVFRlSTlPMXA2WHRNcW5MSHNPeGdSOVNoSUdqa1MyaVRpUnZCOEN5a0ZSc1cwNEJVZFpDRG9VNGlqTk5tQ3g1dVJGSnUxb1dtTi10UFZiWl82V0VreGpaSTJfbFZNaEYxMk8wM1lJ?oc=5",
+   "outlets": "KarloBag.eu, RomaPress, Yahoo Sports",
+   "sources": 3,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, 3 zdroje najednou",
+   "pub": "2026-12-31T08:59:00+00:00",
+   "found": "2026-12-31T09:40:32.066673+00:00",
+   "age_found": 12,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Valencia clear squad spot for Artem Dovbyk transfer\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEQ5Qmtlb1FxVVFKMW9BaHdlbHNUVVNYMFFDMDRaYUhNTjB1T3RqLVphUEVpYVl2VlBCZ3E2MWJ0ckR0bmdhTHl3Q0pMVGJFSWFsVFRlSTlPMXA2WHRNcW5MSHNPeGdSOVNoSUdqa1MyaVRpUnZCOEN5a0ZSc1cwNEJVZFpDRG9VNGlqTk5tQ3g1dVJGSnUxb1dtTi10UFZiWl82V0VreGpaSTJfbFZNaEYxMk8wM1lJ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T09:30:33.312080+00:00",
+ "updated": "2026-12-31T09:40:32.066673+00:00",
  "last_scan": {
-  "items": 264,
-  "stories": 44,
-  "new": 6,
+  "items": 271,
+  "stories": 47,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
