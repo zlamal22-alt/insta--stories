@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Moretto: Valencia reopen talks to loan Artem Dovbyk, willing to cover part of fee",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oVTVjQWNLbFkyb1dVVkYyM2R5Sl9LOTdJTW9GVUhhNmVJVUtLdy1vU01NaTkzZGd2QVlzdVRsSmpsZ2FGdGlzNTdBMHRicHc4amNVUHV0MA?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 36,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Moretto",
-   "pub": "2026-12-30T12:11:00+00:00",
-   "found": "2026-12-30T12:50:27.010439+00:00",
-   "age_found": 39,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Moretto: Valencia reopen talks to loan Artem Dovbyk, willing to cover part of fee\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oVTVjQWNLbFkyb1dVVkYyM2R5Sl9LOTdJTW9GVUhhNmVJVUtLdy1vU01NaTkzZGd2QVlzdVRsSmpsZ2FGdGlzNTdBMHRicHc4amNVUHV0MA?oc=5\nHáček: "
-  },
-  {
    "title": "Český reprezentant je blízko změně dresu. Čekat ho může hned Bayern",
    "url": "https://www.sport.cz/clanek/fotbal-bundesliga-cesky-reprezentant-je-blizko-zmene-dresu-cekat-ho-muze-hned-bayern-5603377",
    "outlets": "Sport.cz",
@@ -4799,15 +4783,33 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Brankář Postava prožil v NHL třetinu hrůzy\nZdroj: https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398\nHáček: "
+  },
+  {
+   "title": "Real Madrid star could miss 5 months through injury",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGZOSVpGb0dwZTRPazJPUTM1a2hyOFZjWnFveHRwU1ZZdjhJMmppUkNSYmd3RXFxczF0T2J4b3J6RGNOaEctSVBUcGxzS3JmMFpDUXhlVUI5c0RPeFBqcUs4MDJFemZhYktqSUJlZ3M1QV9WWF9JVE1KZ21ZaXJHZGVmVGpybnlsZXMwcFNn?oc=5",
+   "outlets": "Get Spanish Football News",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Real Madrid",
+   "pub": "2026-12-31T21:50:00+00:00",
+   "found": "2026-12-31T22:10:38.009845+00:00",
+   "age_found": 21,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid star could miss 5 months through injury\nZdroj: https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGZOSVpGb0dwZTRPazJPUTM1a2hyOFZjWnFveHRwU1ZZdjhJMmppUkNSYmd3RXFxczF0T2J4b3J6RGNOaEctSVBUcGxzS3JmMFpDUXhlVUI5c0RPeFBqcUs4MDJFemZhYktqSUJlZ3M1QV9WWF9JVE1KZ21ZaXJHZGVmVGpybnlsZXMwcFNn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T22:00:39.842748+00:00",
+ "updated": "2026-12-31T22:10:38.009845+00:00",
  "last_scan": {
-  "items": 284,
-  "stories": 42,
-  "new": 14,
+  "items": 275,
+  "stories": 33,
+  "new": 9,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
