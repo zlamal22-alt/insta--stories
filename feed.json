@@ -4801,24 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mazuch jako Řepka! Jiskřivé derby a strkanice, slávisty klidnil Kadlec. Bednář: Jsme rozumnější\nZdroj: https://isport.blesk.cz/clanek/fotbal/483784/mazuch-jako-repka-jiskrive-derby-a-strkanice-slavisty-klidnil-kadlec-bednar-jsme-rozumnejsi.html\nHáček: MAZUCH JAKO NOVÝ TOMÁŠ ŘEPKA?"
   }
  ],
- "updated": "2026-12-31T19:10:30.788610+00:00",
+ "updated": "2026-12-31T19:20:25.324571+00:00",
  "last_scan": {
-  "items": 239,
-  "stories": 11,
-  "new": 2,
+  "items": 296,
+  "stories": 47,
+  "new": 14,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
