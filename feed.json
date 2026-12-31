@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "VAR: Matyáš Vojta",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5",
-   "outlets": "AC Sparta Praha",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sparta",
-   "pub": "2026-12-29T17:41:32+00:00",
-   "found": "2026-12-29T18:40:44.609902+00:00",
-   "age_found": 59,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: VAR: Matyáš Vojta\nZdroj: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uaTBIRWFoSUtBVVEtQl9PNnAtT3otZW5BOVpQUFNGakVOVEZvVVFsOXRFTUtRa0tOT0xOZ1g0cVo3czVzYmloZ2NIRDYwR0FNZ2l5elhvRnZ4S094UDJBU1FENA?oc=5\nHáček: "
-  },
-  {
-   "title": "Real Madrid Willing To Sell Vinicius Jr For €130m In January",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX193dGNpUWNab3lFU2JnQ251WGI5bW1ZcTlIRFIzREFBTnRiMkJGSHE0NU8xaWt4N25iMmtHQTUwaUNfcXQxbmlwXzE0Sy1BcnRXNHh4V3huY3JKWUQzNXhQWHJicEpBdi1iRlU3VUtvUmhxMnNzdF9JbGNhMTA2UWI2TWJ6ZXBHZXZZ?oc=5",
-   "outlets": "LEADERSHIP Newspapers",
-   "sources": 1,
-   "score": 38,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "velká částka, Real Madrid, Vinicius",
-   "pub": "2026-12-29T18:13:59+00:00",
-   "found": "2026-12-29T18:50:27.280484+00:00",
-   "age_found": 36,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid Willing To Sell Vinicius Jr For €130m In January\nZdroj: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX193dGNpUWNab3lFU2JnQ251WGI5bW1ZcTlIRFIzREFBTnRiMkJGSHE0NU8xaWt4N25iMmtHQTUwaUNfcXQxbmlwXzE0Sy1BcnRXNHh4V3huY3JKWUQzNXhQWHJicEpBdi1iRlU3VUtvUmhxMnNzdF9JbGNhMTA2UWI2TWJ6ZXBHZXZZ?oc=5\nHáček: "
-  },
-  {
    "title": "Manchester United star not a concrete target for Barcelona – Romano",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0MyRnVqZjZzRVBveExkOWdramtMWWU1ZG1pTDNkaThpZ3YwVThYaFk5MzlycEpYT3hBWnZ4OWszYWJxUkYyZTlEZERaTElSdzhSbWZmMWRnZEZ5MnFKOFN1UFZHaVlNeE12QjhNZmx6SnpEVVcyM2JUZ1V0YkdyZzNqX21va2FXT1hvSlM4bWh2c1Y4MGpZYQ?oc=5",
    "outlets": "Barca Universal",
@@ -4799,14 +4767,46 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dukla je bez trenéra. Šustr potvrdil svůj konec. Klub zatím mlčí\nZdroj: https://news.google.com/rss/articles/CBMirwFBVV95cUxNekxaSFRuaVBuc2hRS1RMVGZPVVJjNkdqSjNmRHFUb0hkbFdtamptYmEzdVhWQlk5ODhuaEI1MThidHdMSFJzU2lzT19kME5wRXNMMkdTVmpFSndEZEMwQWJYMzg5Uk4zWXlmUmVwa0ZyQ2ltTER4TnFnbEVsNlh5RFlzX0lUUDJmckpEQjRjTExoRzRzSkh4X1VQdGVoZlQyN3ZHYlhFQ3NqN0Q1LWRN?oc=5\nHáček: TŘESK V CHANCE LIZE: ŠUSTR KONČÍ!"
+  },
+  {
+   "title": "Plzeň hlásí velkou posilu do útoku",
+   "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-plzen-hlasi-velkou-posilu-do-utoku-5604367",
+   "outlets": "Plzen.cz, Sport.cz",
+   "sources": 2,
+   "score": 75,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, oficiálně, český úhel: Plzeň",
+   "pub": "2026-12-31T12:42:29+01:00",
+   "found": "2026-12-31T11:50:26.685035+00:00",
+   "age_found": 8,
+   "pushed": true,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň hlásí velkou posilu do útoku\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-plzen-hlasi-velkou-posilu-do-utoku-5604367\nHáček: "
+  },
+  {
+   "title": "Plzeň dotáhla rekordní transfer. Strelec podepsal na tři a půl roku: Měl jsem hned jasno. Kolik Viktoria zaplatila?",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbUJzSFEzTW9lRjdmNjdELTdfR214UnhldklfZW1yS3ZKcUhONGQ5R1kyYi1iWnF6UG1CTkFSZHZicUpxRFB2UTVsTGNlU2hscTZwWkxKeWRtWHlQaGk4Y2tUYmlhaGEtLVZZYWNERzNSbmdHNTR5V1FOX0l4WmI2TlowaWtYekQtbFp6YW1mRnpZTWdBakNPSzMybEV4VFVkYWU0NDlFUGx1MTR3NkNtN0hkV1Mzc04xbHl4VGkxM3BYbEI5bzc1N0l4bmw?oc=5",
+   "outlets": "inFOTBAL",
+   "sources": 1,
+   "score": 67,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, oficiálně, český úhel: Plzeň",
+   "pub": "2026-12-31T11:40:16+00:00",
+   "found": "2026-12-31T11:50:26.685035+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň dotáhla rekordní transfer. Strelec podepsal na tři a půl roku: Měl jsem hned jasno. Kolik Viktoria zaplatila?\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxPbUJzSFEzTW9lRjdmNjdELTdfR214UnhldklfZW1yS3ZKcUhONGQ5R1kyYi1iWnF6UG1CTkFSZHZicUpxRFB2UTVsTGNlU2hscTZwWkxKeWRtWHlQaGk4Y2tUYmlhaGEtLVZZYWNERzNSbmdHNTR5V1FOX0l4WmI2TlowaWtYekQtbFp6YW1mRnpZTWdBakNPSzMybEV4VFVkYWU0NDlFUGx1MTR3NkNtN0hkV1Mzc04xbHl4VGkxM3BYbEI5bzc1N0l4bmw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T11:40:25.805577+00:00",
+ "updated": "2026-12-31T11:50:26.685035+00:00",
  "last_scan": {
-  "items": 266,
-  "stories": 37,
-  "new": 7,
-  "pushed": 0,
+  "items": 269,
+  "stories": 33,
+  "new": 5,
+  "pushed": 1,
   "failed": [],
   "gemini": true
  }
