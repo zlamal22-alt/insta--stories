@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Lamine Yamal returns to team training after injury",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUk5QcWNSUklPSHBGb0JVY3piQ2dhZXdiUF92cDdVT2g2S19mSjRLdUViNmNlZmNKT3hfTWg1a2ZMdVJPQW5vY2k3Wl9jM0F6S0FGb2ZOS2tXYi1aVi1Ea2VpQkt1MGV1eFRfVHZMVW8wUzF4bGVRZDdvRV9yTlV2X2ZyMXBNQkl6VDRMNUtCUktReHZtcmNSUg?oc=5",
-   "outlets": "Tu Futbolero",
-   "sources": 1,
-   "score": 52,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury, Yamal",
-   "pub": "2026-12-29T13:19:26+00:00",
-   "found": "2026-12-29T13:30:38.198008+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Lamine Yamal returns to team training after injury\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxQUk5QcWNSUklPSHBGb0JVY3piQ2dhZXdiUF92cDdVT2g2S19mSjRLdUViNmNlZmNKT3hfTWg1a2ZMdVJPQW5vY2k3Wl9jM0F6S0FGb2ZOS2tXYi1aVi1Ea2VpQkt1MGV1eFRfVHZMVW8wUzF4bGVRZDdvRV9yTlV2X2ZyMXBNQkl6VDRMNUtCUktReHZtcmNSUg?oc=5\nHáček: "
-  },
-  {
    "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
    "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
    "outlets": "Sky Sports",
@@ -4799,13 +4783,29 @@
    "age_found": 3,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Better Than Rashford: Man Utd Star Proves He's Future £100m Player for Pochettino\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxQai1ybEFkRFBzZHB2UDBGckZ1d25Ma1pILTRYallQMHFIWnNYQmt0THVLbnJBS1BuazdZSTRnTzd0ZDFtcWppb2R4VEs1Vk1vbm1iLXZWSFgwdjNtWURfeHIyeENLUG9uRzBPTTdhR0x6S1lGX0s0b2I5N1RoZ1FyOWNZOFFrZG5YeVgtVjdDdTVwb0UtZVlz?oc=5\nHáček: "
+  },
+  {
+   "title": "Kulich skóroval, na výhru to ale nestačilo. Ivan si proti Oilers zapsal další bod",
+   "url": "https://isport.blesk.cz/clanek/hokej-nhl/483749/nhl-online-cesi-v-bostonu-proti-hvezdam-edmontonu-hronek-hosti-seattle.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: český",
+   "pub": "2026-12-31T06:50:00+01:00",
+   "found": "2026-12-31T06:30:35.825889+00:00",
+   "age_found": 41,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kulich skóroval, na výhru to ale nestačilo. Ivan si proti Oilers zapsal další bod\nZdroj: https://isport.blesk.cz/clanek/hokej-nhl/483749/nhl-online-cesi-v-bostonu-proti-hvezdam-edmontonu-hronek-hosti-seattle.html\nHáček: "
   }
  ],
- "updated": "2026-12-31T06:20:21.449096+00:00",
+ "updated": "2026-12-31T06:30:35.825889+00:00",
  "last_scan": {
-  "items": 246,
-  "stories": 21,
-  "new": 2,
+  "items": 255,
+  "stories": 25,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
