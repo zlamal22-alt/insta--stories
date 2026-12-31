@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Brankář Postava prožil v NHL třetinu hrůzy\nZdroj: https://www.sport.cz/clanek/hokej-nhl-brankar-postava-prozil-v-nhl-tretinu-hruzy-5604398\nHáček: "
   }
  ],
- "updated": "2026-12-31T21:50:23.752051+00:00",
+ "updated": "2026-12-31T22:00:39.842748+00:00",
  "last_scan": {
-  "items": 286,
-  "stories": 36,
-  "new": 9,
+  "items": 284,
+  "stories": 42,
+  "new": 14,
   "pushed": 0,
   "failed": [],
   "gemini": true
