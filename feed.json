@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Konec dlouhého čekání. Davidová se vrací mezi biatlonovou elitu",
-   "url": "https://www.sport.cz/clanek/zimni-sporty-biatlon-konec-dlouheho-cekani-davidova-se-vraci-mezi-biatlonovou-elitu-5603361",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 69,
-   "fmt": "reel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, konec, český úhel: česká",
-   "pub": "2026-12-30T11:53:17+01:00",
-   "found": "2026-12-30T11:00:58.561777+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Konec dlouhého čekání. Davidová se vrací mezi biatlonovou elitu\nZdroj: https://www.sport.cz/clanek/zimni-sporty-biatlon-konec-dlouheho-cekani-davidova-se-vraci-mezi-biatlonovou-elitu-5603361\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano confirms Alvaro Carreras blow amid Liverpool interest",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNDItREUwMGdLdEZ0UXRFcGQ5M0FXNjlETjJVeEZ3cWlEbzV2UjYtMGZaMTFGdHNyRWFsa043RTFkeGF4NG9jemNFRnI2OEpQdGE0N1l1NEpUd1UtVGtKRHFwRkpWWEphS3YydW94Uk40NFhDN2FrRlhHemwydWpWckRtMUF3N3RRcU9icDBCUTloQmd0ekVMZC1LbzZzbkg3SDZmUmxnRC1tbS1RYUp3?oc=5",
    "outlets": "DaveOCKOP",
@@ -4799,13 +4783,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick si zlomil nohu. Zranění ho vyřadí na několik měsíců a nejspíš mu překazí zimní přestup\nZdroj: https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjVhbDY4S3pNdWN5ZDlJMVNvQmVGVDh4X2tNTmVILWZVd1g1OC1ab2dheVhCeXRUWUl3bVdWazRscHRTRGlNSlZ2U3hFclFnTmV5VFUtNnpDMERrRDc4ODVtUDNRMXNfRk8wd0J3N2w4MUtPSTBGd2hEZmJpVXZRdGdaOGpFeG5CQWViYTN1U2xiN1lMeTA2MHlubnBacDJzVDloNFJOTVdISEJGemI0R01TUHA?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano & Moretto: Endrick injury pessimism complicates Milan's attack plans",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUVdtcU9HLXBLNDBQekdaLXh4ZWRPZkFPLWxudllFMTJYbWsxMURzSkxKVllIZUpUUjJQYW9xenpQbXhEeWJvMkpsV0JBWmZQWnYtUkNIWQ?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 54,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Milan, Romano",
+   "pub": "2026-12-31T17:34:00+00:00",
+   "found": "2026-12-31T18:30:33.015613+00:00",
+   "age_found": 57,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano & Moretto: Endrick injury pessimism complicates Milan's attack plans\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUVdtcU9HLXBLNDBQekdaLXh4ZWRPZkFPLWxudllFMTJYbWsxMURzSkxKVllIZUpUUjJQYW9xenpQbXhEeWJvMkpsV0JBWmZQWnYtUkNIWQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T18:20:26.782073+00:00",
+ "updated": "2026-12-31T18:30:33.015613+00:00",
  "last_scan": {
-  "items": 290,
-  "stories": 49,
-  "new": 8,
+  "items": 300,
+  "stories": 54,
+  "new": 15,
   "pushed": 0,
   "failed": [],
   "gemini": true
