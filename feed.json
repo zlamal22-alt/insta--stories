@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Manchester United star not a concrete target for Barcelona – Romano",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0MyRnVqZjZzRVBveExkOWdramtMWWU1ZG1pTDNkaThpZ3YwVThYaFk5MzlycEpYT3hBWnZ4OWszYWJxUkYyZTlEZERaTElSdzhSbWZmMWRnZEZ5MnFKOFN1UFZHaVlNeE12QjhNZmx6SnpEVVcyM2JUZ1V0YkdyZzNqX21va2FXT1hvSlM4bWh2c1Y4MGpZYQ?oc=5",
-   "outlets": "Barca Universal",
-   "sources": 1,
-   "score": 40,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Barcelona, Manchester United, Romano",
-   "pub": "2026-12-29T18:51:34+00:00",
-   "found": "2026-12-29T19:10:25.504619+00:00",
-   "age_found": 19,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United star not a concrete target for Barcelona – Romano\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0MyRnVqZjZzRVBveExkOWdramtMWWU1ZG1pTDNkaThpZ3YwVThYaFk5MzlycEpYT3hBWnZ4OWszYWJxUkYyZTlEZERaTElSdzhSbWZmMWRnZEZ5MnFKOFN1UFZHaVlNeE12QjhNZmx6SnpEVVcyM2JUZ1V0YkdyZzNqX21va2FXT1hvSlM4bWh2c1Y4MGpZYQ?oc=5\nHáček: "
-  },
-  {
-   "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Manchester United, Chelsea",
-   "pub": "2026-12-29T19:21:32+00:00",
-   "found": "2026-12-29T19:30:47.377484+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea open to selling Fofana - Wednesday's gossip\nZdroj: https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Už třetí trenér v sezoně! Zvládne Adrián Guľa pozvednout sedmou Sigmu Olomouc?",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUU5obmlHRnM0WWJZT01QYmlLWnItalRkaE5ZeTdtTGtEYi1HeWZWdk50Qzh3eDRtUVA1ZDl0cjAzYVlaUHhkck8wcTVudmJpSXVMRWNOTG9YX1pRNTFha2ZYd1RXZ2dsOG1zTzllVjFpUGpqVzFQeG9mVkpVVDc5dTgwN18yMUdXR0puM0h2NmN4QUpPNF9zNjZhTVF1RHBVQXJoLVBhMlpZc3h2aDJZbnZxVzJxc05BNTZGdA?oc=5",
    "outlets": "FotbalZpravy.cz",
@@ -4799,15 +4767,49 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň dotáhla rekordní transfer. Strelec podepsal na tři a půl roku: Měl jsem hned jasno. Kolik Viktoria zaplatila?\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxPbUJzSFEzTW9lRjdmNjdELTdfR214UnhldklfZW1yS3ZKcUhONGQ5R1kyYi1iWnF6UG1CTkFSZHZicUpxRFB2UTVsTGNlU2hscTZwWkxKeWRtWHlQaGk4Y2tUYmlhaGEtLVZZYWNERzNSbmdHNTR5V1FOX0l4WmI2TlowaWtYekQtbFp6YW1mRnpZTWdBakNPSzMybEV4VFVkYWU0NDlFUGx1MTR3NkNtN0hkV1Mzc04xbHl4VGkxM3BYbEI5bzc1N0l4bmw?oc=5\nHáček: "
+  },
+  {
+   "title": "Silvestrovské derby ovládla Slavia. Čtyřmi góly se blýskl Škoda",
+   "url": "https://www.sport.cz/clanek/fotbal-silvestrovske-derby-ovladla-slavia-ctyrmi-goly-se-blyskl-skoda-5604372",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 55,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia, Milan",
+   "pub": "2026-12-31T12:59:24+01:00",
+   "found": "2026-12-31T12:00:44.788992+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Silvestrovské derby ovládla Slavia. Čtyřmi góly se blýskl Škoda\nZdroj: https://www.sport.cz/clanek/fotbal-silvestrovske-derby-ovladla-slavia-ctyrmi-goly-se-blyskl-skoda-5604372\nHáček: "
+  },
+  {
+   "title": "Plzeň přivedla nejdražší posilu v historii klubu. Na západ Čech přichází z Middlesbrough útočník Strelec",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzdMR19uLU1CYkh0aUZubXY0ZEE4cEx1bnpIMzlsbm5NZzZrbFNtVzc2eHZpQTVySmtyc2lsanJoWWpFZ2QxM3lxbkJNQWNiTmNydi1uaWNVZ3dhU25vTkNsZHZxNHRsYWFZSDg5aGMyR0hyakl1U3ZnRHF4N0lZZ196VFN0YU84X1kzUTAxYl9LQm9INVRwemhKV19JeE5UM09xRlBTMDRubWE5czN4N2tLLUZNT1hsYW1YakV1bw?oc=5",
+   "outlets": "iROZHLAS",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Plzeň",
+   "pub": "2026-12-31T11:52:00+00:00",
+   "found": "2026-12-31T12:00:44.788992+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Plzeň přivedla nejdražší posilu v historii klubu. Na západ Čech přichází z Middlesbrough útočník Strelec\nZdroj: https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzdMR19uLU1CYkh0aUZubXY0ZEE4cEx1bnpIMzlsbm5NZzZrbFNtVzc2eHZpQTVySmtyc2lsanJoWWpFZ2QxM3lxbkJNQWNiTmNydi1uaWNVZ3dhU25vTkNsZHZxNHRsYWFZSDg5aGMyR0hyakl1U3ZnRHF4N0lZZ196VFN0YU84X1kzUTAxYl9LQm9INVRwemhKV19JeE5UM09xRlBTMDRubWE5czN4N2tLLUZNT1hsYW1YakV1bw?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T11:50:26.685035+00:00",
+ "updated": "2026-12-31T12:00:44.788992+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 33,
-  "new": 5,
-  "pushed": 1,
-  "failed": [],
+  "items": 276,
+  "stories": 39,
+  "new": 10,
+  "pushed": 0,
+  "failed": [
+   "GN: manager sacked football (HTTPError)"
+  ],
   "gemini": true
  }
 }
