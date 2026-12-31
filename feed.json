@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Schick má nakročeno k obhajobě Zlatého míče. Druhý je o jeden bod Horníček",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnVjWjA0NEd3NnpWN2w4VHpfTGtXeFA0ODZVNWJSY0R0TjRIRE9zdUY3ZndNR0JKTEhHdWxkcE1UdXdSRUozR09XYW02OEU4RWZ6X083dlAzTWxfcDlBek9JUmIxUmd6anJHeEpRWm5oZjB0WHN4RVBEU0UzaldTTGZjeXFIMmQ2TXQ3YWZLRHlnYW5HUS1scUxLSHYwVGVLTHhxOEtIRWZHQzY0X1JhUlZGQUZFSVhsbVJ3ZERlbzZqeU1hVFhneDlFdnVFTmM?oc=5",
-   "outlets": "Deník.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Schick",
-   "pub": "2026-12-29T11:22:11+00:00",
-   "found": "2026-12-29T11:30:54.127812+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Schick má nakročeno k obhajobě Zlatého míče. Druhý je o jeden bod Horníček\nZdroj: https://news.google.com/rss/articles/CBMizwFBVV95cUxPQnVjWjA0NEd3NnpWN2w4VHpfTGtXeFA0ODZVNWJSY0R0TjRIRE9zdUY3ZndNR0JKTEhHdWxkcE1UdXdSRUozR09XYW02OEU4RWZ6X083dlAzTWxfcDlBek9JUmIxUmd6anJHeEpRWm5oZjB0WHN4RVBEU0UzaldTTGZjeXFIMmQ2TXQ3YWZLRHlnYW5HUS1scUxLSHYwVGVLTHhxOEtIRWZHQzY0X1JhUlZGQUZFSVhsbVJ3ZERlbzZqeU1hVFhneDlFdnVFTmM?oc=5\nHáček: "
-  },
-  {
    "title": "Gwangju FC Manager Sacked Just a Day After Disbandment Threat; Winter Camp Canceled and Audit Launched",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhR0JMNnZWQjU4UzZhX1ItYm9keGd4WEhqWkhPZlRfSFZCOVA2WHpNWGIzaG1wTUd5amVNLWVHZGxXV0xPckRBbHB4RUZtMUgwaFR4aHFlZTRWRVBYY3h3a1NxR0llbFlFQWRwc013?oc=5",
    "outlets": "news.sbs.co.kr",
@@ -4799,13 +4783,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Why Man Utd's January agenda hangs on Rashford's future\nZdroj: https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Michigan State LB Brady Pretzlaff officially signs deal to return",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFRYa1VFZlhRMDhTWWdKVm5MUjgzU1hILXBNY2J3UENveVpVT0ZQZzBhUThDMkNvMlFJZWFLZlJYMTlnV1IxVVJJbHNhVEZQdHNrenFLWmVYMThJd3V6V0JDNnR6ODczVDdMZkFxX2ttLUJXbS1lcnM1bHNZNVUyZkw2cS1mV3QteHlJQVoxUmNfYV9URE1RdS1melVhT09jYl9Jal9CZ1ZUSVI2MVJBa01lVUZ0T2dXZHFEUkl4bzJ3NXhYenJlVW1kTWg5cGtCd0V1TnVZd0VMU3pBeFVCLURHdDRXeWFReUoyUWF0YU1OVU03V0ZYNQ?oc=5",
+   "outlets": "247Sports",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2026-12-31T00:25:34+00:00",
+   "found": "2026-12-31T00:30:35.990335+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Michigan State LB Brady Pretzlaff officially signs deal to return\nZdroj: https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFRYa1VFZlhRMDhTWWdKVm5MUjgzU1hILXBNY2J3UENveVpVT0ZQZzBhUThDMkNvMlFJZWFLZlJYMTlnV1IxVVJJbHNhVEZQdHNrenFLWmVYMThJd3V6V0JDNnR6ODczVDdMZkFxX2ttLUJXbS1lcnM1bHNZNVUyZkw2cS1mV3QteHlJQVoxUmNfYV9URE1RdS1melVhT09jYl9Jal9CZ1ZUSVI2MVJBa01lVUZ0T2dXZHFEUkl4bzJ3NXhYenJlVW1kTWg5cGtCd0V1TnVZd0VMU3pBeFVCLURHdDRXeWFReUoyUWF0YU1OVU03V0ZYNQ?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T00:20:44.898777+00:00",
+ "updated": "2026-12-31T00:30:35.990335+00:00",
  "last_scan": {
-  "items": 240,
-  "stories": 29,
-  "new": 3,
+  "items": 244,
+  "stories": 32,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
