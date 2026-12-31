@@ -4801,14 +4801,23 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid star could miss 5 months through injury\nZdroj: https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGZOSVpGb0dwZTRPazJPUTM1a2hyOFZjWnFveHRwU1ZZdjhJMmppUkNSYmd3RXFxczF0T2J4b3J6RGNOaEctSVBUcGxzS3JmMFpDUXhlVUI5c0RPeFBqcUs4MDJFemZhYktqSUJlZ3M1QV9WWF9JVE1KZ21ZaXJHZGVmVGpybnlsZXMwcFNn?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T22:10:38.009845+00:00",
+ "updated": "2026-12-31T22:20:35.730781+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 33,
-  "new": 9,
+  "items": 242,
+  "stories": 5,
+  "new": 0,
   "pushed": 0,
   "failed": [
-   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
   ],
   "gemini": true
  }
