@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
-   "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Chelsea, Sky Sports",
-   "pub": "2026-12-29T13:30:00+00:00",
-   "found": "2026-12-29T13:40:28.837381+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 'My message was wrong': Fofana apologises to Chelsea fans over interview\nZdroj: https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview\nHáček: "
-  },
-  {
    "title": "Chelsea receive 'difficult' transfer admission from sold €30m star",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT1VNQzBZdzVtcFJoeEc2NVhsTy1aWkdlYTNVZEFxbnQ0UTdlU09qSGplSjBsQ1RxU3g0M3A2WVNpeTl2WHkzaEhNMkRrRVZHbUE0bU1LOGxqX19GRnZ2T1Mzdnh3Wk5ZQXEyZ0FsRlJEalIxcFRVb1lFYk14TzI1ZlVqN1Q3MFJQbHRwb05jQzZ1ckQySlVlbGQwZTdEZHJWMFdvenVWVXhWQzRqOXhRSzl0a2tOVmlSc0hnQTFDSjkzRzljWkVwUGhKQnQwZk5nNFVqNk1Zczh0WTA?oc=5",
    "outlets": "www.footballtransfers.com",
@@ -4799,13 +4783,29 @@
    "age_found": 41,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kulich skóroval, na výhru to ale nestačilo. Ivan si proti Oilers zapsal další bod\nZdroj: https://isport.blesk.cz/clanek/hokej-nhl/483749/nhl-online-cesi-v-bostonu-proti-hvezdam-edmontonu-hronek-hosti-seattle.html\nHáček: "
+  },
+  {
+   "title": "What unmissable sporting moments are coming up in 2027?",
+   "url": "https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+   "outlets": "Sky Sports",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Arsenal, Sky Sports",
+   "pub": "2026-12-31T07:00:00+00:00",
+   "found": "2026-12-31T07:10:35.962884+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: What unmissable sporting moments are coming up in 2027?\nZdroj: https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more\nHáček: "
   }
  ],
- "updated": "2026-12-31T07:00:43.781376+00:00",
+ "updated": "2026-12-31T07:10:35.962884+00:00",
  "last_scan": {
   "items": 262,
-  "stories": 32,
-  "new": 3,
+  "stories": 34,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
