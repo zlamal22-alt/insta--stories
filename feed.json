@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Real Madrid keeping tabs on Manchester City center-back amid ongoing sanctions speculation",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcS1IMDRTZjlPZU5QUXRtLTF3b2lReGtlSTdOdDJUd2I2aE05NW9DWmljYTNaRUNvdGl5WHV2ckV4ZlNpQU5nLVdFSWxpZGZ6cndyRHZBLWtBVXpibGFvMWVFa2J5S01rRjg3anlSMndoY3J4NDJ5VVNJUjk1eU94SnI4U1oxQ2RVZ0tvcEt5aEFnWmlPeVhiSEJycXZwNElNWUxmUTdDa2tKOGY0YzB6dU1PQWg3WnN3QzZj?oc=5",
-   "outlets": "The Real Champs",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Real Madrid, Manchester City",
-   "pub": "2026-12-30T11:00:01+00:00",
-   "found": "2026-12-30T11:10:39.874222+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid keeping tabs on Manchester City center-back amid ongoing sanctions speculation\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcS1IMDRTZjlPZU5QUXRtLTF3b2lReGtlSTdOdDJUd2I2aE05NW9DWmljYTNaRUNvdGl5WHV2ckV4ZlNpQU5nLVdFSWxpZGZ6cndyRHZBLWtBVXpibGFvMWVFa2J5S01rRjg3anlSMndoY3J4NDJ5VVNJUjk1eU94SnI4U1oxQ2RVZ0tvcEt5aEFnWmlPeVhiSEJycXZwNElNWUxmUTdDa2tKOGY0YzB6dU1PQWg3WnN3QzZj?oc=5\nHáček: "
-  },
-  {
    "title": "Rozčílený Kinský. Rozhodčímu ukázal jasné gesto, křivdu cítili i spoluhráči",
    "url": "https://www.sport.cz/clanek/fotbal-premier-league-rozcileny-kinsky-rozhodcimu-ukazal-jasne-gesto-krivdu-citili-i-spoluhraci-5603340",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 53,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick, metatarsal injury: Milan move falls through\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUNRbUNVMWljSS05eUNDWXdVdlpvLW9QMzIyTmFVdTFXWFpuczBPaWU0emI4dmRjRHp0NGc1aTJJMnRCLWxEZXR3c3JfYWFHNnhFN2Z3a09GN18wTUV3ZXcwcHNFSlhKZnlOYVFNdWgzLWRfbkpxX3VxbmxXLTBKRlJHOHgtb083RE56WXl5QTJQRVRZbEVMYQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13MjdpMXpzZ3Y5VHJqMXN1ZE5hV2FYUjlHNFBEWF90bTc5ZGg4ajdBckc1Z3E2Zl9tU2E2T3RoVFZXRy1MMVZVNEdHMGtYRjVfd0JVRHBFdDhsVzQwMm9ZZEp4VzlLQzF0RjVj?oc=5",
+   "outlets": "Dave.Sport",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury",
+   "pub": "2026-12-31T18:52:00+00:00",
+   "found": "2026-12-31T19:00:36.144264+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip\nZdroj: https://news.google.com/rss/articles/CBMia0FVX3lxTE13MjdpMXpzZ3Y5VHJqMXN1ZE5hV2FYUjlHNFBEWF90bTc5ZGg4ajdBckc1Z3E2Zl9tU2E2T3RoVFZXRy1MMVZVNEdHMGtYRjVfd0JVRHBFdDhsVzQwMm9ZZEp4VzlLQzF0RjVj?oc=5\nHáček: "
   }
  ],
- "updated": "2026-12-31T18:50:28.006843+00:00",
+ "updated": "2026-12-31T19:00:36.144264+00:00",
  "last_scan": {
-  "items": 294,
-  "stories": 47,
-  "new": 10,
+  "items": 295,
+  "stories": 50,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
