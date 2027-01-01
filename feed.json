@@ -4801,24 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Cristiano Ronaldo cleared to face Al-Hilal on New Year's Day after injury fears\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HNG5JSzdteUlLUGdfbDB4VGd0d2MtWEZibnkzZ3NQWUMyWUVrdEhOak1UT3NlM3hzMlBjTzl2TDZNUjBwNnFyaWJzQzNZWWs?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T06:50:34.802985+00:00",
+ "updated": "2027-01-01T07:00:38.815739+00:00",
  "last_scan": {
-  "items": 242,
-  "stories": 4,
-  "new": 1,
+  "items": 277,
+  "stories": 29,
+  "new": 10,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
