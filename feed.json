@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Fotbalové přestupy ONLINE: Vitík má namířeno do bundesligy, Spáčil odchází do Jablonce",
-   "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Vitík",
-   "pub": "2026-12-30T15:10:00+01:00",
-   "found": "2026-12-30T14:20:26.125502+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Vitík má namířeno do bundesligy, Spáčil odchází do Jablonce\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
-  },
-  {
    "title": "Man Utd and Bayern linked with Igor Matanović at Freiburg",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlg2eVhaQWxfYXRyZVhJdVBNV1V2WERyWUlXRUpKbGxValloejIzUGF5NEVfdWFfX3N6WW1aVW5EakdBS21BZGZTdnZxN0h1QnFLRm9qeWwtY3lSRXRobm9QLXk5a3E4bmJ4VTB3MDhNdnF1U0xpZ3J4NmZ5WHpPeWx5SGE4ZHZYTVdadWJUbXdGSl9nMTFlNWZ0b1Qxa01Pb3ZKeHVpOE9WdDJkODZUU0dfZXhOYURJ?oc=5",
    "outlets": "KarloBag.eu",
@@ -4799,13 +4783,29 @@
    "age_found": 26,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid úspěšně podepsal smlouvu se slavným zázračným hráčem z Manchesteru United.\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxQckh4UHE3T3c1dXdqVURpTVdZSlhhODdkQzlNZGgxWXZQWVNiQy1ZM2NETVBaNGM5UTYxeksxV2dpQnNiRlhVOVpzOS1QUUlQcm9OX2F3aGFlOG5FZUE0OG1fWU9sWmhCSTB6bWNEZ0ZvZk5PeVM2Xy1HSm1QVnhLY2l6S0xqOFQ1bDdYaWZvalRjZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Vystřílí Schick evropskou korunu? A probudí se Sparta? Devět otázek pro rok 2027",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHhKVjVuR2ZNMUNibXpmN2wtV09WbklrNktIc3VLN2hNc1J1aFE4YVdPNmRaQ3c1OWxpakRRMkJMdGNIb3VqZlUySUhtVDUwbXV5YlFmcm55d29oMXM5eE8xcmFOT0xLUVBEcHJ5eDFkNHhtTlNEdHI2LUtvREk1Y2FmS0g4MXR6RU9EWGJESmk2bmR6MlBUUExaY0psaW1VVzdpM1JZX0dTRlY1M283QnJtc2dqLUN3YVFzcA?oc=5",
+   "outlets": "Seznam",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Schick",
+   "pub": "2027-01-01T05:54:16+00:00",
+   "found": "2027-01-01T06:00:37.274704+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vystřílí Schick evropskou korunu? A probudí se Sparta? Devět otázek pro rok 2027\nZdroj: https://news.google.com/rss/articles/CBMivAFBVV95cUxQWHhKVjVuR2ZNMUNibXpmN2wtV09WbklrNktIc3VLN2hNc1J1aFE4YVdPNmRaQ3c1OWxpakRRMkJMdGNIb3VqZlUySUhtVDUwbXV5YlFmcm55d29oMXM5eE8xcmFOT0xLUVBEcHJ5eDFkNHhtTlNEdHI2LUtvREk1Y2FmS0g4MXR6RU9EWGJESmk2bmR6MlBUUExaY0psaW1VVzdpM1JZX0dTRlY1M283QnJtc2dqLUN3YVFzcA?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T05:50:24.525392+00:00",
+ "updated": "2027-01-01T06:00:37.274704+00:00",
  "last_scan": {
-  "items": 286,
+  "items": 284,
   "stories": 34,
-  "new": 8,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
