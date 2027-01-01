@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Sparta a Slavia znají program zimní přípravy. S kým se utkají v Marbelle?",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVFqaFdlYVNEVFktNkVLTlR4UlE4c0xobEEtMFRNY053QkFmeUdRdXNHWFBEV3RMc3I0Y3ppS3VLSERrMXVLclhWNmI2NEVsV1JBcmFRaVMxc3RCTHFPTHJ5dFgxZjh4N3RTSzY2cWZZVHZ4WGc3MHlYdUd6bXZiV1l4a05WajlXMmhaanpWODJwMmpaVWZz?oc=5",
-   "outlets": "Ruik",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Sparta",
-   "pub": "2026-12-30T15:38:00+00:00",
-   "found": "2026-12-30T15:50:45.104882+00:00",
-   "age_found": 13,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta a Slavia znají program zimní přípravy. S kým se utkají v Marbelle?\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVFqaFdlYVNEVFktNkVLTlR4UlE4c0xobEEtMFRNY053QkFmeUdRdXNHWFBEV3RMc3I0Y3ppS3VLSERrMXVLclhWNmI2NEVsV1JBcmFRaVMxc3RCTHFPTHJ5dFgxZjh4N3RTSzY2cWZZVHZ4WGc3MHlYdUd6bXZiV1l4a05WajlXMmhaanpWODJwMmpaVWZz?oc=5\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano: Newcastle make offer for key Everton target with reply given",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0VoQU9lVGo1TW9rYnpMWVdoZ2RycmlodEE3N0phdWdqY0tjYTA4LXBsRVpEbE1PRDA0aGxqdkZRamNJVTY4MG1XR3kwcEhSeUU1bllMTWVHN3pYeGhKZ1hyemE2ajhCMHRwRDJsa2NtRDJ4a0Y0bUJMVjBVM1RKSDhTdjBLaDdWdHp6NEFlQjJzSFAtUkROZG13?oc=5",
    "outlets": "Football FanCast",
@@ -4799,17 +4783,31 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Dominic Calvert-Lewin Makes Claim on Real Madrid Star Jude Bellingham\nZdroj: https://news.google.com/rss/articles/CBMiygFBVV95cUxNU21IVHE4TWRUU0JjQjdQU1p1cUUzRHduNTJQQkNKbFNubUEzWDBoSmxaT1BhRm1mU29XVmlBaE45TnJjdmx0ZGk2bnN1NmExXzVqUTlSSm5GcW1UcTAweHJHREY5N0FNRW4zX0RHYk5FczFwYjNEX1NlSW5ULV9XeDVGNzZybUM1VWNpRUc2NDhzaHZJd01BU3k1OTJkckdmU3I5aXZFemgxak53bzVZQm5ZcVlnSFk5LWl2VnZsbmxHajAwMS1YMWNn?oc=5\nHáček: "
+  },
+  {
+   "title": "Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ?oc=5",
+   "outlets": "GiveMeSport",
+   "sources": 1,
+   "score": 61,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "MANCHESTER UNITED CHYSTÁ ZIMNÍ BOMBU!",
+   "why": "Spojení United s kapitánem z Ligy mistrů spolehlivě zaujme české fanoušky Premier League.",
+   "pub": "2027-01-01T09:16:09+00:00",
+   "found": "2027-01-01T09:20:23.574983+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Man Utd Hold Talks With Agent of Champions League Captain Over January Move\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0xaWTk4VnJLdFRVckNFTldRWEd3NUtNV0YzUjFZZmFPSnVnbVpNU1dLekhZMGNUWlJUZ3drM3ZCX3paVXhIVXlRQmZScXNMUHJDcmNXRktjaVE4RmtvN21DMDVKQk82a1hmNTQ3QXo3OU0wN1ZJa0ZLY1F6LTNYQWhnWVZhcWU0ZHBWVHpZd1VOUQ?oc=5\nHáček: MANCHESTER UNITED CHYSTÁ ZIMNÍ BOMBU!"
   }
  ],
- "updated": "2027-01-01T09:10:22.678593+00:00",
+ "updated": "2027-01-01T09:20:23.574983+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 32,
-  "new": 8,
+  "items": 283,
+  "stories": 41,
+  "new": 12,
   "pushed": 0,
-  "failed": [
-   "GN: football transfer official (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
