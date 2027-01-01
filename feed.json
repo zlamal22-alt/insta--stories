@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Hradec Králové - Sparta 2:5. Třinec doma podlehl Kladnu, Dynamo si poradilo s Motorem",
-   "url": "https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483738/online-trinec-hraje-s-kladnem-pardubice-v-budejovicich-sparta-jde-do-akce-v-hradci.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sparta",
-   "pub": "2026-12-30T20:35:00+01:00",
-   "found": "2026-12-30T20:00:43.925873+00:00",
-   "age_found": 26,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Hradec Králové - Sparta 2:5. Třinec doma podlehl Kladnu, Dynamo si poradilo s Motorem\nZdroj: https://isport.blesk.cz/clanek/hokej-tipsport-extraliga/483738/online-trinec-hraje-s-kladnem-pardubice-v-budejovicich-sparta-jde-do-akce-v-hradci.html\nHáček: "
-  },
-  {
    "title": "Arsenal stunned as Man Utd signing plan confirmed",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPLWlGbDVHNm93cjY4SURRWEU1OXlubnNULUNSQlI5WVppZF9GSV9WS1BrelhWRTBpZjBKYlpjX2VESG1PbHhmSDRydDZ6cXg4eXdEZ3FhSGpwRnpLRlpEWFYzNWFRb2RFNG1vY0xhRHZuRy1rTFZJdWhYTjIyNklscFV4dUlMR0NiUXVETExOX3FBeFVaNkxETGdlRmdwOVRtS1BMSE16Z2hvb2J3bUMwdURNQzIydi1ndVBQeW1vb0hEbGQya0tQT0l5QWRFWDZieXEwOUdNUV9yQWNFY1c2Vk5rWVYyOUo1N29hZ1hqY2R1dEwzOFhFb1JGSFd4WWs5WGlxTmdSZFdpY2sxMzFLSHdOcDlnZjJOSkJn?oc=5",
    "outlets": "www.footballtransfers.com",
@@ -4799,13 +4783,29 @@
    "age_found": 41,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Barcelona hold first training session of 2027 ahead of Catalan derby\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyajJtMTZrVUJQWHcxZHhoVTlFQlNuNVpHd25EbURzb3lNVUlhTVpKUlBYRU1KQmhqQzBBSkg2bmVFbV92clpndVE1OVRlM3VoYzZ0LUlkRQ?oc=5\nHáček: "
+  },
+  {
+   "title": "OFFICIAL: Rashford's goal against Nottingham Forest wins Man Utd Goal of the Month",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwXzBRR2lIZmRfNWJSTmpta3RRMVU4TlhtNExjc2Ffa3MxVGJBNnVjMHZSRlUyOXpLaGZJS09JWnVDM3E5dGY2UkhsMmRFWlVRYkJGUFJfbw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Man Utd",
+   "pub": "2027-01-01T15:09:00+00:00",
+   "found": "2027-01-01T15:50:22.989489+00:00",
+   "age_found": 41,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Rashford's goal against Nottingham Forest wins Man Utd Goal of the Month\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwXzBRR2lIZmRfNWJSTmpta3RRMVU4TlhtNExjc2Ffa3MxVGJBNnVjMHZSRlUyOXpLaGZJS09JWnVDM3E5dGY2UkhsMmRFWlVRYkJGUFJfbw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T15:40:25.410039+00:00",
+ "updated": "2027-01-01T15:50:22.989489+00:00",
  "last_scan": {
-  "items": 280,
-  "stories": 37,
-  "new": 3,
+  "items": 279,
+  "stories": 36,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
