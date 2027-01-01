@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United open talks for Benjamin Pavard, who has 12 Inter appearances this season\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OamdnTmoxZExCdFdMS1B1SjlmMl9La1BlR0pGWnA5NVBPQUtXYXdGNjZYNkdveExjTFpiNjU2TXRsR0Y5NDRDRlZhUExScDQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T21:40:22.784047+00:00",
+ "updated": "2027-01-01T21:50:22.451879+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 46,
-  "new": 13,
+  "items": 272,
+  "stories": 42,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
