@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "PSG accelerate stunning move for £100m-rated Arsenal target with talks underway",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTZqUEJjV1QxSUM4cDBMSmkzcjhUNUZra0kyQTN0OU5WbHhjRklGdHQ4S211TV9XS0pCWmp3VGxaWE92d2JOMW5nZmV6N1kyWHA4VnU5NTN3MUFTODRrZ3lSakRCcXNZY1lpNUI3WVRUOTFKUUoyOHZTb29NMzJmV2V5ZTdrajlEMGtCamZOdkl5QQ?oc=5",
-   "outlets": "TEAMtalk",
-   "sources": 1,
-   "score": 60,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Arsenal, PSG",
-   "pub": "2026-12-30T14:57:27+00:00",
-   "found": "2026-12-30T15:00:43.208058+00:00",
-   "age_found": 3,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: PSG accelerate stunning move for £100m-rated Arsenal target with talks underway\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTZqUEJjV1QxSUM4cDBMSmkzcjhUNUZra0kyQTN0OU5WbHhjRklGdHQ4S211TV9XS0pCWmp3VGxaWE92d2JOMW5nZmV6N1kyWHA4VnU5NTN3MUFTODRrZ3lSakRCcXNZY1lpNUI3WVRUOTFKUUoyOHZTb29NMzJmV2V5ZTdrajlEMGtCamZOdkl5QQ?oc=5\nHáček: "
-  },
-  {
    "title": "Silvestrovský Sport Magazín: Messi s Ronaldem, události roku i Rocky Balboa",
    "url": "https://isport.blesk.cz/clanek/fotbal/483736/silvestrovsky-sport-magazin-messi-s-ronaldem-udalosti-roku-i-rocky-balboa.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino Ready to Transform £25m Man Utd Flop Next After Rashford Success\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHZZb0QxLU43bkR3Ym0tT080TlNYR092R21HN002ZEs3d3FhOVRWWDFBa3VLWGpSLW5ULWxlQ3pFUGtmOGNyOWtCSVRJUWpvQURFRVJGaFVweEE3OFVLcXZiS3QzVTZ5T050RVlhYk54ZlJyRlcwX1NiTGdab0RJV3VNOHFVWl92d2Rpa0pOYXhXX05GZkpN?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool Talking Points: Wirtz, Camara and injury news",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5",
+   "outlets": "Dave.Sport",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Liverpool",
+   "pub": "2027-01-01T07:22:00+00:00",
+   "found": "2027-01-01T07:30:30.740903+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Talking Points: Wirtz, Camara and injury news\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T07:20:25.203451+00:00",
+ "updated": "2027-01-01T07:30:30.740903+00:00",
  "last_scan": {
-  "items": 282,
-  "stories": 30,
-  "new": 6,
+  "items": 285,
+  "stories": 27,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
