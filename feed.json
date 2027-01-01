@@ -4801,13 +4801,17 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Justice Sylvester Jonathan (FC Baník Ostrava B) přestupy a tržní hodnota\nZdroj: https://news.google.com/rss/articles/CBMieEFVX3lxTE84Ny1kNmI2bVloQUk1Qk4tV29waE9kTi0tRmNaNmRKMEk1dFB6Si1mYVhyaVBhaXM4U3d2eW50UlBwdnpHaXVIaGx5RzVKUXBNckg1aEw4dXpJZFZDOVptd0E3dFBjY1dkVllCZkhmMjBjMXJYZVFhMA?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T03:20:24.090895+00:00",
+ "updated": "2027-01-01T03:30:53.938762+00:00",
  "last_scan": {
-  "items": 270,
-  "stories": 19,
-  "new": 4,
+  "items": 272,
+  "stories": 21,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: manager sacked football (HTTPError)"
+  ],
   "gemini": true
  }
 }
