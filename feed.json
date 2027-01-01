@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Here we go: The King of Highbury arrives in eFootball!\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KcHhIUVdqdzJRVjRNaDd5OEFpRVBhbmc0ek1oTEVOb0MtVUk1SnpvYXR5aE9hM25xRWRZZ2xJQ1VoZ3ZHcnY3SmFyX0lhdC1DWHd2MGZzNA?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T04:50:21.847159+00:00",
+ "updated": "2027-01-01T05:00:39.421873+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 24,
-  "new": 7,
+  "items": 276,
+  "stories": 28,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
