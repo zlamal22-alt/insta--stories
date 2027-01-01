@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Nový rok a hned posila. Sparta získala gambijského záložníka Baja ze Srbska\nZdroj: https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnlnZUpLMUZaelJTcVZLZTRGeThpcXM5OHE3ZHdmUzQzVE5PQjRGR1NlejVyZlVjS081a2t1NUdzcFJHdzlrNE91bUQyOFpjSkdUbEN3d2tQajRsT2V3SGtfWnhwRldCeTM0dGNmQVdEZFNrVE1GV3dHNnB0aWhnLW9MaDZXQkg1bTFMdDVoQ1NScnVTNlByZDdlQ2M3OWNZNGdkQU1wUnJEN1hvLTF1OGtld1M?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T00:50:21.180166+00:00",
+ "updated": "2027-01-01T01:00:37.808250+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 25,
-  "new": 3,
+  "items": 279,
+  "stories": 29,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: manager sacked football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
