@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: €70m Endrick deal implodes - and sparks Real Madrid transfer domino\nZdroj: https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkRGeENpRUUzNlI3Sk14T25LVkxnWmZxT1E3a1VQaG5wcU1wTjh5TXNMc1AzdHR1bFBJMVhMY0ZJTW5wdzhCLU11dkdpRTBTRjhjZmx5WktYSmloaDhLTWIxVldPVy1Ob1hiUmhXSFgzSFZGT1VwVEZwZVhGN2ZfN2wtdGNrQWtsTEx5SmlaYThLMnpxaEd0ajBqUko1MFhVcVhnaFVKdHM1cUFnaUJwREdEY2hQMTlCRmhEaTVaX2hiMUxtNVU3MnVZVDRiaUY4?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T15:10:23.484113+00:00",
+ "updated": "2027-01-01T15:20:23.855869+00:00",
  "last_scan": {
-  "items": 279,
+  "items": 280,
   "stories": 36,
-  "new": 15,
+  "new": 7,
   "pushed": 0,
-  "failed": [
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
