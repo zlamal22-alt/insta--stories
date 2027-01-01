@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "What unmissable sporting moments are coming up in 2027?",
-   "url": "https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Arsenal, Sky Sports",
-   "pub": "2026-12-31T07:00:00+00:00",
-   "found": "2026-12-31T07:10:35.962884+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: What unmissable sporting moments are coming up in 2027?\nZdroj: https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more\nHáček: "
-  },
-  {
    "title": "🚨 Arsenal face €100m transfer hurdle, Liverpool eye Serie A raid, Man United close in on defensive signing, Chelsea ready for major sale, Man City punishment update & more.",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSUpydXhLTTF1VHVuV0RCaEQyVTN0MkdlcEZKdGV5NUxxdmktOFVFWWEtUDROdWI5TE9xYUdqcjR5blRBSkgwS3VTdDNlbVB3RlBkTEtRb010QWxUU3hwWWFBUGx1TG54bnpvczhVSGw?oc=5",
    "outlets": "the Daily Briefing | Substack",
@@ -4799,13 +4783,29 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Super Eagles target returns to Manchester United\nZdroj: https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MkhsTWwzenlhX2IwaUFLS25yVm9XSXBGSWRQNnhXZlNTWnBYTGd4SlJXTTVTaXAwRjlzRzNXZ19UWm9YZ0Qxd0tMbV9sbGtYQnExS244MHpHTzdjblF5UnRINTdkcnU4VFAycHpQYzdXWHlZNXc3c2hPR3F4QQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Hokejová extraliga: HC Olomouc – Energie Karlovy Vary",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXNCNGUzZy1vdDhkeU5NUlA1emVLZ1hVM1h0WWdQNjRaMTk4Q185MHNnRG9xVzdVZkFIRUtwZDJEbzB3UjlDTUV3UG92X0pWcGxta2JOZzVmZ2JOd2h3QUIyclBvdDg5V2NUdTJmWUczR0JWRC1zV3RSSjJSLV9aMFo5S2tsMXUyYjY2c09Gd21tanZuOEQyRVdxVEMxbEU?oc=5",
+   "outlets": "ČT sport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Olomouc",
+   "pub": "2027-01-01T20:23:03+00:00",
+   "found": "2027-01-01T21:00:38.201176+00:00",
+   "age_found": 38,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Hokejová extraliga: HC Olomouc – Energie Karlovy Vary\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxPeXNCNGUzZy1vdDhkeU5NUlA1emVLZ1hVM1h0WWdQNjRaMTk4Q185MHNnRG9xVzdVZkFIRUtwZDJEbzB3UjlDTUV3UG92X0pWcGxta2JOZzVmZ2JOd2h3QUIyclBvdDg5V2NUdTJmWUczR0JWRC1zV3RSSjJSLV9aMFo5S2tsMXUyYjY2c09Gd21tanZuOEQyRVdxVEMxbEU?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T20:50:21.931044+00:00",
+ "updated": "2027-01-01T21:00:38.201176+00:00",
  "last_scan": {
-  "items": 266,
-  "stories": 44,
-  "new": 5,
+  "items": 269,
+  "stories": 47,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
