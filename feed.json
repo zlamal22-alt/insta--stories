@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Konec ve 22 letech. Kariéru mladého Čecha provázely vážné zdravotní problémy",
-   "url": "https://www.sport.cz/clanek/hazena-konec-ve-22-letech-karieru-mladeho-cecha-provazely-vazne-zdravotni-problemy-5603387",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, zranění",
-   "pub": "2026-12-31T10:15:46+01:00",
-   "found": "2026-12-31T09:20:26.309285+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Konec ve 22 letech. Kariéru mladého Čecha provázely vážné zdravotní problémy\nZdroj: https://www.sport.cz/clanek/hazena-konec-ve-22-letech-karieru-mladeho-cecha-provazely-vazne-zdravotni-problemy-5603387\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano warns Arsenal star’s absence is becoming a serious situation",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1J2Q3Y0NzN0UGVoSEd2cVBfc2gzMGs5UVVGWVFhXzQtMWNfTndQRjYzcGs3eThkMVJfNTA3cVNPUDVyYkI0M3ZoYWRpejVnNEZBTDRSRXNkd1JYZUZuX1M5NVBzdjNpSjg5RkZ1YnZxa05ZLTBnTklDbzVRcHplWVc1Rm1pSXFlR3N6WjVhSGE0U1dnYzRVNDhndDJTaFJFUGVWMGFUTlM1OXlJWjN6dFNPdVFkTjNf?oc=5",
    "outlets": "now.arsenal",
@@ -4799,12 +4783,28 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid Weighs Nico Paz Return as Liverpool Plans Two Moves\nZdroj: https://news.google.com/rss/articles/CBMia0FVX3lxTE1nQWpkNGRzUU9uZk91LVVfSHV0RTlMQ0FsX3lzLUd3eDl3dF85MWE5b0hDUVlVVnZjYzdsdlRsTUMySmd2VENBYjQ1LWVnOGUwQk9YbTFpQm4xLUVDbXkzUTF3S1BKLXJhOXZz?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool vs Coventry injury news – 3 Reds ruled out",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5",
+   "outlets": "Dave.Sport",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Liverpool",
+   "pub": "2027-01-01T22:30:00+00:00",
+   "found": "2027-01-01T22:40:22.892153+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool vs Coventry injury news – 3 Reds ruled out\nZdroj: https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T22:30:31.176411+00:00",
+ "updated": "2027-01-01T22:40:22.892153+00:00",
  "last_scan": {
-  "items": 269,
-  "stories": 43,
+  "items": 270,
+  "stories": 41,
   "new": 10,
   "pushed": 0,
   "failed": [],
