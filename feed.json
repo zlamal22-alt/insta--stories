@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Ryan Sessegnon signs for Tottenham\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNjNsSTRHSXFRdjNscDIxaHZaQk13eTZ3Q193ZWJFLWtFUTIxN3lXaXh5bGF5VTNmS3JPRVJDdjV2YUdJbmpIdmZBWjJjWGx6UWg2SllDREZicHF1Z1ZoOGNJdkJiMmtWUzlMckpJNDhtenRUamwyTXRiSHdKMjBKaDF5WVdTblZ3NUNlUTREQ2JvS0xDQzJQRGNzenZPMHlzSUtaZlJScUxFZw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T14:30:43.956992+00:00",
+ "updated": "2027-01-01T14:40:21.808452+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 42,
-  "new": 4,
+  "items": 271,
+  "stories": 38,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
