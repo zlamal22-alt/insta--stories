@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Záhadná absence elitního beka? Do českého trenéra se pustil i známý agent\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zahadna-absence-elitniho-beka-do-ceskeho-trenera-se-pustil-i-znamy-agent-5604523\nHáček: "
   }
  ],
- "updated": "2027-01-01T03:40:21.021529+00:00",
+ "updated": "2027-01-01T03:50:40.400800+00:00",
  "last_scan": {
-  "items": 273,
-  "stories": 19,
-  "new": 0,
+  "items": 269,
+  "stories": 14,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
