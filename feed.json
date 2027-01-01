@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool vs Coventry injury news – 3 Reds ruled out\nZdroj: https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T23:40:20.580474+00:00",
+ "updated": "2027-01-01T23:50:25.616888+00:00",
  "last_scan": {
-  "items": 264,
-  "stories": 49,
-  "new": 4,
+  "items": 265,
+  "stories": 44,
+  "new": 11,
   "pushed": 0,
   "failed": [],
   "gemini": true
