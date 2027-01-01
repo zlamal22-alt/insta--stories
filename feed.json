@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Gascoigne verbally agreed to join Man Utd before Tottenham swayed him\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5N1BKZ1pkYi1MS0loMjdYamdlSF9ma1lISFM3SXB6dnloODI2dWx4WUVFZlJxVTRYVzlEY1lCZHN5eWVpTm4zS09oS2IzU1JpWkpPWGUtTQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T03:00:37.917908+00:00",
+ "updated": "2027-01-01T03:10:24.151616+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 27,
-  "new": 3,
+  "items": 269,
+  "stories": 23,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
