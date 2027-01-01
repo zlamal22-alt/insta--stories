@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Blíží se ligový přesun českých reprezentantů! Ve hře je výměna i obrovské peníze",
-   "url": "https://isport.blesk.cz/clanek/fotbal-chance-liga/483756/blizi-se-ligovy-presun-ceskych-reprezentantu-ve-hre-je-vymena-i-obrovske-penize.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Plzeň",
-   "pub": "2026-12-30T15:05:00+01:00",
-   "found": "2026-12-30T14:20:26.125502+00:00",
-   "age_found": 15,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Blíží se ligový přesun českých reprezentantů! Ve hře je výměna i obrovské peníze\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483756/blizi-se-ligovy-presun-ceskych-reprezentantu-ve-hre-je-vymena-i-obrovske-penize.html\nHáček: "
-  },
-  {
    "title": "Přestupy v Chance Lize: nové působiště má dosavadní kapitán Jablonce nebo senegalský obr",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTXQ4TElnTE8wd0NDN3p5ODZLcWxDYmhTNFh1Y1hobUgyYjhJSmRFVmFrOUxGU2ZNNzN5ODREQ2VSV2MzQ1pxWENQeTJLN1ZmRHVwOXpkbVprQ0NhRHFBb3drcDZBUjVodVJMc2pnS2tWWjFqMW9jQUl3dFN2alo4aGdjenZ3RDZrUzZvNGdKd2V0dVVmeDhDUGhlRXlGeFVLaDhRbUJIWVdYaG5ObFBnUVdtUndDWG5waDJfbjYzMHRGTXVk?oc=5",
    "outlets": "Chance Liga",
@@ -4799,13 +4783,29 @@
    "age_found": 7,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Daily Talking Points: Ioka retires, Old Firm and Joyce\nZdroj: https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTd1OUtHbGk1alcxTHV1aGpOTlhyOWQ5ampKdDI3UjYyYnJhTTdiWUJiYTZ4ajUxTmx5dW91Q1FoZmhoZHhJdVZCb1puUHBqZW82UGxzOHBweXdldWQycW9xcGdCSEV3QkZUU3FhQ2ZfenRIMGdyMlJHMk5tQzh1cXNB?oc=5\nHáček: "
+  },
+  {
+   "title": "Cristiano Ronaldo cleared to face Al-Hilal on New Year's Day after injury fears",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HNG5JSzdteUlLUGdfbDB4VGd0d2MtWEZibnkzZ3NQWUMyWUVrdEhOak1UT3NlM3hzMlBjTzl2TDZNUjBwNnFyaWJzQzNZWWs?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Ronaldo",
+   "pub": "2027-01-01T06:19:00+00:00",
+   "found": "2027-01-01T06:40:22.149904+00:00",
+   "age_found": 21,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Cristiano Ronaldo cleared to face Al-Hilal on New Year's Day after injury fears\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HNG5JSzdteUlLUGdfbDB4VGd0d2MtWEZibnkzZ3NQWUMyWUVrdEhOak1UT3NlM3hzMlBjTzl2TDZNUjBwNnFyaWJzQzNZWWs?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T06:30:31.280448+00:00",
+ "updated": "2027-01-01T06:40:22.149904+00:00",
  "last_scan": {
-  "items": 281,
-  "stories": 32,
-  "new": 6,
+  "items": 272,
+  "stories": 28,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
