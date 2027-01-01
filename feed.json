@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Silvestrovský Sport Magazín: Messi s Ronaldem, události roku i Rocky Balboa",
-   "url": "https://isport.blesk.cz/clanek/fotbal/483736/silvestrovsky-sport-magazin-messi-s-ronaldem-udalosti-roku-i-rocky-balboa.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Messi, Ronaldo",
-   "pub": "2026-12-30T16:00:00+01:00",
-   "found": "2026-12-30T15:10:27.899680+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Silvestrovský Sport Magazín: Messi s Ronaldem, události roku i Rocky Balboa\nZdroj: https://isport.blesk.cz/clanek/fotbal/483736/silvestrovsky-sport-magazin-messi-s-ronaldem-udalosti-roku-i-rocky-balboa.html\nHáček: "
-  },
-  {
    "title": "Declan Rice 'needs' to leave Arsenal for Real Madrid, claims ex-teammate",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVVQ5YWlPUmJYQm9KcTRIRl9WVXREVndfVVd6VUE1Q19VeHRyVUt3RkN1dE9TenY5TGhSWnRWUjhBZEpPNjE4TnM5al91dmczYVp4SDVqeEEtR0dCODkxaXk4OWpPM2NhemhZd05fUVRtVS1uMW51MnNvZ0haVHMwVEIxdkRNbWpFNUo1ek90bzlHMUttcmJVaHBZWm5CUDdfWUVHbThKcXJpYnNUd0k4T200bkdabDZSeE1MLXNYMFhvY3lUZVppTS1LRXlHX1ZOclBhblVjUk1OdFFNbjBZc0RRM2hqS3EwQVY5ZA?oc=5",
    "outlets": "FootballTransfers.com",
@@ -4799,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Talking Points: Wirtz, Camara and injury news\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5\nHáček: "
+  },
+  {
+   "title": "Star 'glued' to phone, waiting for Liverpool deal to be confirmed",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3ZBQk1fZUE2TGtvWU5YcDhwZ3RwbjV1TFJtMlVkTi1ZU1JvQTgyZC1qcktDVlVZbGpuaDlROUlEVW4tRExoSElRMV9QUzhNaHBManhRWDUxeHVZUkxRaXpQZ0tac3BCZUhTRUZTOEptN1dqazJkTGdJbnlZQkczQ2dSSm84ZEV0bktWbk5JVXFGN3JoNmJqQ3VZMDhZV2dNZENRdVFwb3lfTWNVOXlmUXd3?oc=5",
+   "outlets": "Anfield Watch",
+   "sources": 1,
+   "score": 50,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně, Liverpool",
+   "pub": "2027-01-01T07:30:12+00:00",
+   "found": "2027-01-01T07:40:24.294498+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Star 'glued' to phone, waiting for Liverpool deal to be confirmed\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3ZBQk1fZUE2TGtvWU5YcDhwZ3RwbjV1TFJtMlVkTi1ZU1JvQTgyZC1qcktDVlVZbGpuaDlROUlEVW4tRExoSElRMV9QUzhNaHBManhRWDUxeHVZUkxRaXpQZ0tac3BCZUhTRUZTOEptN1dqazJkTGdJbnlZQkczQ2dSSm84ZEV0bktWbk5JVXFGN3JoNmJqQ3VZMDhZV2dNZENRdVFwb3lfTWNVOXlmUXd3?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T07:30:30.740903+00:00",
+ "updated": "2027-01-01T07:40:24.294498+00:00",
  "last_scan": {
-  "items": 285,
+  "items": 281,
   "stories": 27,
-  "new": 4,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
