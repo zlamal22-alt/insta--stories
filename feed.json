@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Kanada slibuje silvestr na ostří nože, česká dvacítka ale nezná slovo strach",
-   "url": "https://www.sport.cz/clanek/podcasty-za-mantinelem-kanada-slibuje-silvestr-na-ostri-noze-ceska-dvacitka-ale-nezna-slovo-strach-5603381",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: česká",
-   "pub": "2026-12-30T17:06:20+01:00",
-   "found": "2026-12-30T16:10:26.848356+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kanada slibuje silvestr na ostří nože, česká dvacítka ale nezná slovo strach\nZdroj: https://www.sport.cz/clanek/podcasty-za-mantinelem-kanada-slibuje-silvestr-na-ostri-noze-ceska-dvacitka-ale-nezna-slovo-strach-5603381\nHáček: "
-  },
-  {
    "title": "Jose Mourinho sacrifices Real Madrid midfielder for Trent Alexander-Arnold",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM3ZqelBhNUs5MDFSUGxqMV9NYVEyTk1qWm1mbndMeTVVUDl2Y3ZtUVYyNUdhMWJNZEJHQURpSDR5N1FOdUpGcHNhNG5CV0cxXzBScjFPX1NJcjczRnJQQ241eV9ETnVDWFB6SUZGaXZEaEd2U0YzOEljdnNfVUQwWFRCelJ0NVRMZEVBYWZpX3Aybjg0cDRNRlpZaF90N21CZEZ5alVwRktkWWUtVEYxaFZNdw?oc=5",
    "outlets": "DaveOCKOP",
@@ -4799,13 +4783,29 @@
    "age_found": 11,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool: Fabrizio Romano drops bombshell on Virgil van Dijk future\nZdroj: https://news.google.com/rss/articles/CBMikwFBVV95cUxNalplR1lkRS1GZlRqRkcwRGVnZENHV1ZBX19xOFpSdU5GSFdYMmlKX3FzZ295bkdWczdwNFRQa0E3Q1k1VDNrTzB2WjBJYTV3QU1QSU9tUzdzc01xdWxKZjNPaTZiZWdwQUc1RFhDcXNMUU1sQkl6QjFkR0tycEpvRktKUzU0eEJ1MDhMZlFCMktaWVk?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid react after being ‘offered’ Man Utd winger Amad Diallo ‘following Endrick’s injury’",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dDR00yMDN4ZzJIV1FDUDE1TXIxQWdJby1pcnhTQTk3Tjk1TkNTWlpDRFZEc1ZzbGRHSVdoaWdmb1BLX3RxYy1OWGdSdm9Hak1TcjlnQWJPME5LaGdFODR1OUZQQkx2cEFUTUN3NDNnal9vQkNRNHNWM29yczNIZVJzMVJQZU0xc0xJVEZjcjFJbW9ueDVRQWhacEE?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 60,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Real Madrid, Man Utd",
+   "pub": "2027-01-01T09:55:41+00:00",
+   "found": "2027-01-01T10:00:46.847737+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid react after being ‘offered’ Man Utd winger Amad Diallo ‘following Endrick’s injury’\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxPR1dDR00yMDN4ZzJIV1FDUDE1TXIxQWdJby1pcnhTQTk3Tjk1TkNTWlpDRFZEc1ZzbGRHSVdoaWdmb1BLX3RxYy1OWGdSdm9Hak1TcjlnQWJPME5LaGdFODR1OUZQQkx2cEFUTUN3NDNnal9vQkNRNHNWM29yczNIZVJzMVJQZU0xc0xJVEZjcjFJbW9ueDVRQWhacEE?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T09:50:21.937967+00:00",
+ "updated": "2027-01-01T10:00:46.847737+00:00",
  "last_scan": {
-  "items": 282,
-  "stories": 40,
-  "new": 3,
+  "items": 284,
+  "stories": 42,
+  "new": 12,
   "pushed": 0,
   "failed": [],
   "gemini": true
