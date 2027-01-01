@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Videomomenty z utkání Litvínov – Liberec",
-   "url": "https://www.sport.cz/clanek/hokej-extraliga-videomomenty-z-utkani-litvinov-liberec-5603368",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Liberec",
-   "pub": "2026-12-30T15:30:00+01:00",
-   "found": "2026-12-30T15:20:28.269857+00:00",
-   "age_found": 50,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Videomomenty z utkání Litvínov – Liberec\nZdroj: https://www.sport.cz/clanek/hokej-extraliga-videomomenty-z-utkani-litvinov-liberec-5603368\nHáček: "
-  },
-  {
    "title": "Fabrizio Romano confirms Arsenal are leading the race to sign £109m PSG target",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEM5bjdfTVBEeVZ5aVNKb0phSG5FZDE3WnIxdUF4NkxySDhER0FQS0NJa0trdnNmU1U1RDlCZUpiVDgzMjVvWXJ3UEpCU29XelpRdkEtalduUnN5UlM0WmVLOFdkT25ENGN4M04zc1p2YVhqUXZXN2I2SWsxc1B6bi1kWmlBZDY1OXdoWUxYWDhlOXhST0czb1diVEhKdVZvNVE?oc=5",
    "outlets": "Football FanCast",
@@ -4799,13 +4783,29 @@
    "age_found": 13,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mahmudu Bajo ve Spartě: přestup, cena a kdo je nová posila\nZdroj: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNzMtWGpvd3FnNUlFa3NCd3hnRWpocldsdkdnejdXUE4tc3VLN3UxSjQwWERfMjRnTHZ3RGpqUlp5cUxGbUVOVW85azlNQkRWUURZeW11MDZRVWVpV3U1S0RNTkdySHZQ?oc=5\nHáček: KDO JE NOVÁ POSILA SPARTY?"
+  },
+  {
+   "title": "🚨 TALKS held as Liverpool star could leave, Arsenal join race for £100m midfielder, major Man Utd ins and outs, Chelsea talks stall, & more",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JUnhpTmxYSTU4RU1tbmw4aldRQ1ZVeW53Z2Z1Ni1ZWkxRakdCeEFiTXV4dmtNODQ1bE1seWNlMll2WmJBNDlpaFIwdVpIbGdoSnZUMDRvbWVSWTVqcjlKdnYyQ0oyaTdfemQ0aFc1VUJMdw?oc=5",
+   "outlets": "the Daily Briefing | Substack",
+   "sources": 1,
+   "score": 64,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Man Utd, Liverpool",
+   "pub": "2027-01-01T08:16:06+00:00",
+   "found": "2027-01-01T08:20:24.281358+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: 🚨 TALKS held as Liverpool star could leave, Arsenal join race for £100m midfielder, major Man Utd ins and outs, Chelsea talks stall, & more\nZdroj: https://news.google.com/rss/articles/CBMickFVX3lxTE5JUnhpTmxYSTU4RU1tbmw4aldRQ1ZVeW53Z2Z1Ni1ZWkxRakdCeEFiTXV4dmtNODQ1bE1seWNlMll2WmJBNDlpaFIwdVpIbGdoSnZUMDRvbWVSWTVqcjlKdnYyQ0oyaTdfemQ0aFc1VUJMdw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T08:10:24.065061+00:00",
+ "updated": "2027-01-01T08:20:24.281358+00:00",
  "last_scan": {
-  "items": 292,
-  "stories": 38,
-  "new": 9,
+  "items": 294,
+  "stories": 37,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
