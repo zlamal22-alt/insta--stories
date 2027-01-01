@@ -4801,18 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Facka od Kanady jako drsné vystřízlivění. Junioři vědí, že třetí už přijít nesmí\nZdroj: https://isport.blesk.cz/clanek/muj-isport-blogy/483797/facka-od-kanady-jako-drsne-vystrizliveni-juniori-vedi-ze-treti-uz-prijit-nesmi.html\nHáček: "
   }
  ],
- "updated": "2027-01-01T16:00:58.618612+00:00",
+ "updated": "2027-01-01T16:10:23.261392+00:00",
  "last_scan": {
-  "items": 282,
-  "stories": 42,
-  "new": 7,
+  "items": 276,
+  "stories": 48,
+  "new": 9,
   "pushed": 0,
-  "failed": [
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: fotbalová reprezentace (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
