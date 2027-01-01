@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Vémola po dalším drtivém výprasku: Konec legendy?",
-   "url": "https://isport.blesk.cz/clanek/blesk-sport/483761/vemola-po-dalsim-drtivem-vyprasku-konec-legendy.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, konec",
-   "pub": "2026-12-31T05:00:00+01:00",
-   "found": "2026-12-31T04:10:26.707663+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Vémola po dalším drtivém výprasku: Konec legendy?\nZdroj: https://isport.blesk.cz/clanek/blesk-sport/483761/vemola-po-dalsim-drtivem-vyprasku-konec-legendy.html\nHáček: "
-  },
-  {
    "title": "Mike Brown ejected after charging toward official after Knicks blew 20-point lead to Jazz",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG5NTTRSTFhhekZyQlItWndfNDhfM3MtN2tjem0tVXFEdTlGRmpRdkJhRlV0R2VhdnpEWjd6S3g5bFdrUWo4WHliYVQySVUtYnNKczFvM211VkZMR3ZwaG5kYVpsRjR3VGs1RGFYRENOTlRQeGVXa0RCRkFqNVdpYTRROGdNUDFXTEFPV0NVM0FCWTNGSkRTWjJCQQ?oc=5",
    "outlets": "The New York Times",
@@ -4799,13 +4783,29 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Surprise €30m Arsenal signing approved\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEc4TkJFSG80bnVCMk9raHpqWW9IQWV5TGp6Q2xSMUVIOGJxQzFRNWszSEJZdUdrcGNCT3RhQXdlZS1MMVBSQTM4ODhoWkF0UUZwcU5oTDJkYmdTQWJRUnJENmlrdmlPRGo2b29GZVo1M29Ca0N6dlZjSlQ1cFdyR1ZIQndpVEwyMVViTFBQSG5XNDJBT0tFOUVKd0IweFkxc3g2b2lkeXRldHlmWjEzTEZ3?oc=5\nHáček: "
+  },
+  {
+   "title": "Amad: talks started between Milan and Man United as Red Devils name asking price",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1Z6bFNUQ0lKY1dScUxlSmNXZDU3QlBwYXNGRkp4OXpYOWlfZy1Nc3lrdXE5UU1tNllkcDJSWE9sTVRYbENpYzBsc21KZG5IVnQ2T3E0OXNuSmM2OG5JWFBtNllJY2ItZnNyR1UxelRid2haNHd4TWVPN1c2QWltZjdMeFZnU1VzdVFwUS1ISWRBdXZSZXNQTm1kVlRJSG8yaXo0?oc=5",
+   "outlets": "The Peoples Person",
+   "sources": 1,
+   "score": 49,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "DIALLO NA ODCHODU Z UNITED?",
+   "why": "Jednání mezi dvěma evropskými giganty Manchesterem United a AC Milán české fanoušky zajímá.",
+   "pub": "2027-01-01T19:13:47+00:00",
+   "found": "2027-01-01T19:20:22.589431+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Amad: talks started between Milan and Man United as Red Devils name asking price\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1Z6bFNUQ0lKY1dScUxlSmNXZDU3QlBwYXNGRkp4OXpYOWlfZy1Nc3lrdXE5UU1tNllkcDJSWE9sTVRYbENpYzBsc21KZG5IVnQ2T3E0OXNuSmM2OG5JWFBtNllJY2ItZnNyR1UxelRid2haNHd4TWVPN1c2QWltZjdMeFZnU1VzdVFwUS1ISWRBdXZSZXNQTm1kVlRJSG8yaXo0?oc=5\nHáček: DIALLO NA ODCHODU Z UNITED?"
   }
  ],
- "updated": "2027-01-01T19:10:21.867359+00:00",
+ "updated": "2027-01-01T19:20:22.589431+00:00",
  "last_scan": {
-  "items": 286,
-  "stories": 56,
-  "new": 2,
+  "items": 285,
+  "stories": 62,
+  "new": 17,
   "pushed": 0,
   "failed": [],
   "gemini": true
