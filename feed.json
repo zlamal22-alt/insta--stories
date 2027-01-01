@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Former Real Madrid academy star rejected summer reunion despite Mourinho’s interest - Romano",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2hVR1pGV19OLXhpb1Vqb2tWd2NWQnI4U1BrRVlMcmt4d3g2V3pibGtfOV8tZWlZRHVtWEVQWXByWFl5TzVCNVotOHlWeWpYUGsxZ3ZOYnQycl9uUnVJWG1kZV9jMVpIRnViSTZ2V2lZYVJadFoxOWM2UDdtV2tTdDU0VktYaWRpaDRsMWgwVS1sZlpNZ09zcHZGemVoYUh5OGh2a2d6Mi1YbWxXUC0xcGVpTHZKM0VJOEE?oc=5",
-   "outlets": "Madrid Universal",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Real Madrid, Mourinho, Romano",
-   "pub": "2026-12-31T08:41:36+00:00",
-   "found": "2026-12-31T08:50:27.562609+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Former Real Madrid academy star rejected summer reunion despite Mourinho’s interest - Romano\nZdroj: https://news.google.com/rss/articles/CBMiugFBVV95cUxNS2hVR1pGV19OLXhpb1Vqb2tWd2NWQnI4U1BrRVlMcmt4d3g2V3pibGtfOV8tZWlZRHVtWEVQWXByWFl5TzVCNVotOHlWeWpYUGsxZ3ZOYnQycl9uUnVJWG1kZV9jMVpIRnViSTZ2V2lZYVJadFoxOWM2UDdtV2tTdDU0VktYaWRpaDRsMWgwVS1sZlpNZ09zcHZGemVoYUh5OGh2a2d6Mi1YbWxXUC0xcGVpTHZKM0VJOEE?oc=5\nHáček: "
-  },
-  {
    "title": "Sestřih zápasu Děčín - Slavia NBK",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM2FGVXlnbmpPdXNPUHE4bVFwMjNWRkwzQUM0TjA0eDRlQjRjM1gtc1BCd1BKajhIY1Q1Z1RaRUxwaS0zaW1RbTViYzJvWkxOcnVyRFphS3g0ZktkenpYdF8xX2RkYS1MelRlcFR3NVhJaEoyaG4xN2lzdFowRmYtNkh1T0pqTmlrRHJHdW9wS1RPU1VLd2JWMWZwdV90UUwwZjdxbnJ0c1o2N1Rtb2IwaA?oc=5",
    "outlets": "ČT sport",
@@ -4799,13 +4783,29 @@
    "age_found": 53,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United open talks for Benjamin Pavard, who has 12 Inter appearances this season\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OamdnTmoxZExCdFdMS1B1SjlmMl9La1BlR0pGWnA5NVBPQUtXYXdGNjZYNkdveExjTFpiNjU2TXRsR0Y5NDRDRlZhUExScDQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Viktoria Plzeň zaplatí za Davida Strelece zhruba 7,5 milionu eur, rekord Chance Ligy",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02aVBHWEh0dVdqUmFXMkl1VTdjazRpNDRJaTNHQUFCVUg3cFRYaHZ0TVlFQ1NPMTZXRndLVHZ4c05oWEo5T0JIai1Ud3c1OW8?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Plzeň",
+   "pub": "2027-01-01T21:32:00+00:00",
+   "found": "2027-01-01T22:00:34.846868+00:00",
+   "age_found": 29,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Viktoria Plzeň zaplatí za Davida Strelece zhruba 7,5 milionu eur, rekord Chance Ligy\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE02aVBHWEh0dVdqUmFXMkl1VTdjazRpNDRJaTNHQUFCVUg3cFRYaHZ0TVlFQ1NPMTZXRndLVHZ4c05oWEo5T0JIai1Ud3c1OW8?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T21:50:22.451879+00:00",
+ "updated": "2027-01-01T22:00:34.846868+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 42,
-  "new": 4,
+  "items": 273,
+  "stories": 45,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
