@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Rio Ferdinand: I'd risk it, Vinicius can help Arsenal win everything",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2hoSzZTQXgzWlJUVzJ2VHZFWHp4akZmQWFyelJ0WHVrajE2NzNrSlA2V2V5b3JlTmtuU3hkdzNaSXlueWRZdHNpSmJXYjlWOGVndTZqd1dzRkliX1lKSlF2OFRCTUplZk4zTUh0NWNwdFN5VDJBVDEtUnBxWU1kYnhycVFXWjdhS1E?oc=5",
-   "outlets": "AllFootball",
-   "sources": 1,
-   "score": 38,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Arsenal, Vinicius",
-   "pub": "2026-12-30T19:14:09+00:00",
-   "found": "2026-12-30T19:20:26.266483+00:00",
-   "age_found": 6,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rio Ferdinand: I'd risk it, Vinicius can help Arsenal win everything\nZdroj: https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2hoSzZTQXgzWlJUVzJ2VHZFWHp4akZmQWFyelJ0WHVrajE2NzNrSlA2V2V5b3JlTmtuU3hkdzNaSXlueWRZdHNpSmJXYjlWOGVndTZqd1dzRkliX1lKSlF2OFRCTUplZk4zTUh0NWNwdFN5VDJBVDEtUnBxWU1kYnhycVFXWjdhS1E?oc=5\nHáček: "
-  },
-  {
-   "title": "Kinsky 15 průlomových přihrávek proti Brightonu, víc než kdokoli jiný na hřišti",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hNHM3MXBsNVBRanhhLVQxa2hBbTB5a1ZSZ2NNWjdXbVlITlFLMTFJeGtvaEItakhCQm05UjZxYkxqcHJzT0FYalFoR3pXNkU?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Kinsky",
-   "pub": "2026-12-30T18:47:00+00:00",
-   "found": "2026-12-30T19:20:26.266483+00:00",
-   "age_found": 33,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kinsky 15 průlomových přihrávek proti Brightonu, víc než kdokoli jiný na hřišti\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hNHM3MXBsNVBRanhhLVQxa2hBbTB5a1ZSZ2NNWjdXbVlITlFLMTFJeGtvaEItakhCQm05UjZxYkxqcHJzT0FYalFoR3pXNkU?oc=5\nHáček: "
-  },
-  {
    "title": "Baník uspořádal silvestrovské derby již 30. prosince",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkx1MWFNNk51VUg4dDhZbWpHLVlVRW5IY2FoX1d2anRvcm11OEpiRWIwVEdaeHlqTmdONFBlcDlGVEFENWozQmxfYVhZRXUwTUZnNUJsMkJ3cEJHckVqUVpBRy1TZUNmYy1vbmFEcXNNaXNSb21wWDBjcVl5Q1NFbDRyTTFYaHQ1VHRvWWxsMVVJNk5DSHlvZU9nX2dQLUYtOFU3S09IWEVIZnN3N2FZVVJsaEY0aFBQbFNKVUQ0ZHk2a09CRlo3cHEwUQ?oc=5",
    "outlets": "ČT sport",
@@ -4799,13 +4767,45 @@
    "age_found": 49,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Ryan Sessegnon signs for Tottenham\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNjNsSTRHSXFRdjNscDIxaHZaQk13eTZ3Q193ZWJFLWtFUTIxN3lXaXh5bGF5VTNmS3JPRVJDdjV2YUdJbmpIdmZBWjJjWGx6UWg2SllDREZicHF1Z1ZoOGNJdkJiMmtWUzlMckpJNDhtenRUamwyTXRiSHdKMjBKaDF5WVdTblZ3NUNlUTREQ2JvS0xDQzJQRGNzenZPMHlzSUtaZlJScUxFZw?oc=5\nHáček: "
+  },
+  {
+   "title": "Do sestavy Barcelony se vrací největší hvězda",
+   "url": "https://www.sport.cz/clanek/fotbal-la-liga-do-sestavy-barcelony-se-vraci-nejvetsi-hvezda-5604546",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, zranění, Barcelona",
+   "pub": "2027-01-01T15:46:07+01:00",
+   "found": "2027-01-01T14:50:37.879593+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Do sestavy Barcelony se vrací největší hvězda\nZdroj: https://www.sport.cz/clanek/fotbal-la-liga-do-sestavy-barcelony-se-vraci-nejvetsi-hvezda-5604546\nHáček: "
+  },
+  {
+   "title": "Liverpool Dealt Fresh Injury Blow as Virgil van Dijk Faces Extended Spell On Sidelines",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVFJxcnhZb2x4enBLbDRkYVp5UlRXdUF5Sk00VEtrcUNNWElwRVRjenE3QXF3eFV1cUlReFNqMDloMDNwRWNEd2diNFU2WURpaDZwN0xuRmdMMExDRjdOaVpma0VuRUpuVTVxUkNJeGVoR1Fwb1RFNEUxS25LcHpJRzF3TWZrZS1FTzZOUzFsdjlBVXJ6VmtNLUh1aUFrYzhzYTJmV0dVVEVuWmZVSEpieUlCall6M0Q4dktEZC01MFBsQWx2V0FESHZnbWZsbW54bTRNczNSbWR2cFNYN0ZXRWlKWms3SXdTMlRv?oc=5",
+   "outlets": "roundtable.io",
+   "sources": 1,
+   "score": 52,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, injury, Liverpool",
+   "pub": "2027-01-01T14:40:22+00:00",
+   "found": "2027-01-01T14:50:37.879593+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Dealt Fresh Injury Blow as Virgil van Dijk Faces Extended Spell On Sidelines\nZdroj: https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVFJxcnhZb2x4enBLbDRkYVp5UlRXdUF5Sk00VEtrcUNNWElwRVRjenE3QXF3eFV1cUlReFNqMDloMDNwRWNEd2diNFU2WURpaDZwN0xuRmdMMExDRjdOaVpma0VuRUpuVTVxUkNJeGVoR1Fwb1RFNEUxS25LcHpJRzF3TWZrZS1FTzZOUzFsdjlBVXJ6VmtNLUh1aUFrYzhzYTJmV0dVVEVuWmZVSEpieUlCall6M0Q4dktEZC01MFBsQWx2V0FESHZnbWZsbW54bTRNczNSbWR2cFNYN0ZXRWlKWms3SXdTMlRv?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T14:40:21.808452+00:00",
+ "updated": "2027-01-01T14:50:37.879593+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 38,
-  "new": 5,
+  "items": 265,
+  "stories": 30,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
