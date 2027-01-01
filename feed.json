@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Barcelona hold first training session of 2027 ahead of Catalan derby\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyajJtMTZrVUJQWHcxZHhoVTlFQlNuNVpHd25EbURzb3lNVUlhTVpKUlBYRU1KQmhqQzBBSkg2bmVFbV92clpndVE1OVRlM3VoYzZ0LUlkRQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T15:30:33.396703+00:00",
+ "updated": "2027-01-01T15:40:25.410039+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 32,
-  "new": 1,
+  "items": 280,
+  "stories": 37,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
