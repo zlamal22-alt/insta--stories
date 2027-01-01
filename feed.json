@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Antonio Nusa won't leave Leipzig in January even for €100m",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01MGVDekMwZ3p4N0dHOEFrRjBWU2hyejUzMllhdG8xOUU0VWh4bUlHVFJ3RjdPd215Zm9penRIV2gtTzlmMGFWRVZHczU3cUVHUk12cnByekFndUNSRVZhZXIwanFmSy1KYW9KZXBGMmtOVU0?oc=5",
-   "outlets": "Arsenal Core, Dave.Sport",
-   "sources": 2,
-   "score": 48,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Arsenal",
-   "pub": "2026-12-30T13:58:00+00:00",
-   "found": "2026-12-30T14:20:26.125502+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Antonio Nusa won't leave Leipzig in January even for €100m\nZdroj: https://news.google.com/rss/articles/CBMic0FVX3lxTE01MGVDekMwZ3p4N0dHOEFrRjBWU2hyejUzMllhdG8xOUU0VWh4bUlHVFJ3RjdPd215Zm9penRIV2gtTzlmMGFWRVZHczU3cUVHUk12cnByekFndUNSRVZhZXIwanFmSy1KYW9KZXBGMmtOVU0?oc=5\nHáček: "
-  },
-  {
    "title": "Fotbalové přestupy ONLINE: Vitík má namířeno do bundesligy, Spáčil odchází do Jablonce",
    "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 32,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Here we go: The King of Highbury arrives in eFootball!\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KcHhIUVdqdzJRVjRNaDd5OEFpRVBhbmc0ek1oTEVOb0MtVUk1SnpvYXR5aE9hM25xRWRZZ2xJQ1VoZ3ZHcnY3SmFyX0lhdC1DWHd2MGZzNA?oc=5\nHáček: "
+  },
+  {
+   "title": "Real Madrid úspěšně podepsal smlouvu se slavným zázračným hráčem z Manchesteru United.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckh4UHE3T3c1dXdqVURpTVdZSlhhODdkQzlNZGgxWXZQWVNiQy1ZM2NETVBaNGM5UTYxeksxV2dpQnNiRlhVOVpzOS1QUUlQcm9OX2F3aGFlOG5FZUE0OG1fWU9sWmhCSTB6bWNEZ0ZvZk5PeVM2Xy1HSm1QVnhLY2l6S0xqOFQ1bDdYaWZvalRjZw?oc=5",
+   "outlets": "Vietnam.vn",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "oficiálně, Real Madrid",
+   "pub": "2027-01-01T05:04:36+00:00",
+   "found": "2027-01-01T05:30:30.629530+00:00",
+   "age_found": 26,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid úspěšně podepsal smlouvu se slavným zázračným hráčem z Manchesteru United.\nZdroj: https://news.google.com/rss/articles/CBMikgFBVV95cUxQckh4UHE3T3c1dXdqVURpTVdZSlhhODdkQzlNZGgxWXZQWVNiQy1ZM2NETVBaNGM5UTYxeksxV2dpQnNiRlhVOVpzOS1QUUlQcm9OX2F3aGFlOG5FZUE0OG1fWU9sWmhCSTB6bWNEZ0ZvZk5PeVM2Xy1HSm1QVnhLY2l6S0xqOFQ1bDdYaWZvalRjZw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T05:20:22.115708+00:00",
+ "updated": "2027-01-01T05:30:30.629530+00:00",
  "last_scan": {
-  "items": 276,
-  "stories": 25,
-  "new": 7,
+  "items": 283,
+  "stories": 32,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
