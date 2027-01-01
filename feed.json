@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "NEZKRÁCENĚ: Marek Kulič",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xeC0wMlE3ejIzdUxSci13VGZoYmc0cUVpTnJvbE5jUGMyMHdXODVxZ3FIVWpfMHgyOXllRzFGVEhzMGRoekRhbnktTVJlMDhCeVRZMXFqRE1hbWlxTnNDQWVxU28yMXVi?oc=5",
-   "outlets": "AC Sparta Praha",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sparta",
-   "pub": "2026-12-30T15:58:32+00:00",
-   "found": "2026-12-30T16:40:26.726155+00:00",
-   "age_found": 42,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: NEZKRÁCENĚ: Marek Kulič\nZdroj: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xeC0wMlE3ejIzdUxSci13VGZoYmc0cUVpTnJvbE5jUGMyMHdXODVxZ3FIVWpfMHgyOXllRzFGVEhzMGRoekRhbnktTVJlMDhCeVRZMXFqRE1hbWlxTnNDQWVxU28yMXVi?oc=5\nHáček: "
-  },
-  {
    "title": "Arsenal Pursues Antonio Nusa as PSG Targets Kenan Yildiz",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91eDJCUEFqSWxGaWVGUm1kd1ZkUDhzZTBQLUlLaTYtSUV6N1hqN2NpTlZORWd2bHg5UDliV3BiNDFFQ19qQ0FEWTZCbDdrMnRRdHJUZHdldkE5VDF2d1dDcnFycFgwQQ?oc=5",
    "outlets": "Demokratis.co.id, cwibc.co.id",
@@ -4799,13 +4783,29 @@
    "age_found": 12,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live\nZdroj: https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live\nHáček: "
+  },
+  {
+   "title": "Kovacic to exit Manchester City at cut price as Juventus and Milan circle",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnSjBiYWVJVTRDVGtXZjZ0MEwzNDhRRFA3YUJlYk5ZVE5GSnJxYXpGU05TamhyQ1VpX2hvRGlxQm1lQjhEQjhjTE9vR3hhLTg?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester City, Juventus",
+   "pub": "2027-01-01T10:48:00+00:00",
+   "found": "2027-01-01T11:00:38.026563+00:00",
+   "age_found": 13,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kovacic to exit Manchester City at cut price as Juventus and Milan circle\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnSjBiYWVJVTRDVGtXZjZ0MEwzNDhRRFA3YUJlYk5ZVE5GSnJxYXpGU05TamhyQ1VpX2hvRGlxQm1lQjhEQjhjTE9vR3hhLTg?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T10:50:22.257420+00:00",
+ "updated": "2027-01-01T11:00:38.026563+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 37,
-  "new": 6,
+  "items": 284,
+  "stories": 43,
+  "new": 15,
   "pushed": 0,
   "failed": [],
   "gemini": true
