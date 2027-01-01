@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFlfV1cwT1NsMWpKajd0UWEtaFhOSEV0ZE9lMUZHeDhVdHM0NDdpcEtNdWZUdnlQOWlGdU5waWNpRXQ3bl9fMjZzZlZHQkZTVjhGUTQ3WmVsTjhhNlBwdjJZQWNGWFgxdTRjdW9LSHdFbUNXc1NmUFVaaXotMVhZRFp4UVoxOFBmajhabXFlc1dYczZhMkI4d1J3?oc=5",
-   "outlets": "Football FanCast",
-   "sources": 1,
-   "score": 50,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně, Arsenal",
-   "pub": "2026-12-31T06:15:18+00:00",
-   "found": "2026-12-31T06:20:21.449096+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Even better than Tzolis: 9/10 Arsenal is officially undroppable after Fulham\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxOaFlfV1cwT1NsMWpKajd0UWEtaFhOSEV0ZE9lMUZHeDhVdHM0NDdpcEtNdWZUdnlQOWlGdU5waWNpRXQ3bl9fMjZzZlZHQkZTVjhGUTQ3WmVsTjhhNlBwdjJZQWNGWFgxdTRjdW9LSHdFbUNXc1NmUFVaaXotMVhZRFp4UVoxOFBmajhabXFlc1dYczZhMkI4d1J3?oc=5\nHáček: "
-  },
-  {
    "title": "Better Than Rashford: Man Utd Star Proves He's Future £100m Player for Pochettino",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQai1ybEFkRFBzZHB2UDBGckZ1d25Ma1pILTRYallQMHFIWnNYQmt0THVLbnJBS1BuazdZSTRnTzd0ZDFtcWppb2R4VEs1Vk1vbm1iLXZWSFgwdjNtWURfeHIyeENLUG9uRzBPTTdhR0x6S1lGX0s0b2I5N1RoZ1FyOWNZOFFrZG5YeVgtVjdDdTVwb0UtZVlz?oc=5",
    "outlets": "GiveMeSport",
@@ -4799,13 +4783,29 @@
    "age_found": 33,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sakamoto prodloužil v Coventry City: letos 3 góly ve 14 zápasech a návrat do reprezentace\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFByRGdLZXhrQTJGRGxvVFZVWW9DemdUUDRhem9YYW9uZmZ6MjMxanJmTnBjclEzTXVyTkNhVzFmS2cxOExwc2xvbUlzaW53bjA?oc=5\nHáček: "
+  },
+  {
+   "title": "Pan trenér měl pravdu. Český obránce vzal vyřazení ze sestavy s pokorou",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-pan-trener-mel-pravdu-cesky-obrance-vzal-vyrazeni-ze-sestavy-s-pokorou-5604563",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 69,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, trest, český úhel: český",
+   "pub": "2027-01-01T21:25:49+01:00",
+   "found": "2027-01-01T20:30:34.668835+00:00",
+   "age_found": 5,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pan trenér měl pravdu. Český obránce vzal vyřazení ze sestavy s pokorou\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-pan-trener-mel-pravdu-cesky-obrance-vzal-vyrazeni-ze-sestavy-s-pokorou-5604563\nHáček: "
   }
  ],
- "updated": "2027-01-01T20:20:27.630921+00:00",
+ "updated": "2027-01-01T20:30:34.668835+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 60,
-  "new": 11,
+  "items": 274,
+  "stories": 57,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
