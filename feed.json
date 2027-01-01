@@ -4801,13 +4801,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal could be forced to pay over €100m as Romano reveals major transfer update\nZdroj: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGtBMy1hTTVRX0c1T19aa1BDZmpOa1FFWDJETk1HWnJycUZiS0ZjSXU5QS1aMjV5ZWFVdjA4Wm9hUW81N0lhc2hSTWRONGk3eldhMnNudExWSmgyM013NzNwUFpfclhaY2NkeTVDVDRtX0duSlM1Yk5ac3ZjcnNYOXJZYV9TVlcxSUlvR1VTNVZsMk4zcUNXcVpXNHQxdFU2SGZKb1dIbzQ3dlk?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T18:50:42.889486+00:00",
+ "updated": "2027-01-01T19:00:55.196894+00:00",
  "last_scan": {
-  "items": 283,
-  "stories": 53,
-  "new": 6,
+  "items": 287,
+  "stories": 58,
+  "new": 12,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"here we go\" football (HTTPError)"
+  ],
   "gemini": true
  }
 }
