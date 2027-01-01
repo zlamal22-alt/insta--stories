@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Alen Halilovic signs for FC Barcelona\nZdroj: https://news.google.com/rss/articles/CBMipAFBVV95cUxQejZndkZkb0tpLUxqVDJiUWFrWjBCOUo2MXBGVWE0UW4tU3Rtb25WMjNhN082Z19ubk80dXFyb2VrMWQzbEdBY01fckZBTjVjaVN1MG5iaUVPOXJaUnlGTmsxVXZOT1h3YVRZWmU4ZGt0WWIxYVdWSXlKUTdTbWxyS0t3LXQ1VGVaZUpZSEhLbVNoOHItY0UxZDI3aXREREpkUGRwaQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T11:10:22.033437+00:00",
+ "updated": "2027-01-01T11:20:22.297365+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 41,
-  "new": 8,
+  "items": 283,
+  "stories": 45,
+  "new": 13,
   "pushed": 0,
   "failed": [],
   "gemini": true
