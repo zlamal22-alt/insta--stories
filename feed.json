@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bournemouth's £11m right-back Juanlu Sanchez out for months with ankle ligament injury\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TjU0UjV5azQwZ1ByNXA0ZmxqSHQ0djhNbUI3bV9iUHRqcVI1cWt5QWxHcUlIb3NZanBSOEYtLWhnT1BucmlIRUZ0M2xKWTQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T07:50:21.656976+00:00",
+ "updated": "2027-01-01T08:00:37.138944+00:00",
  "last_scan": {
-  "items": 288,
-  "stories": 33,
-  "new": 8,
+  "items": 287,
+  "stories": 34,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
