@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Tottenham transfer news: Spurs 'open talks' over January swoop for prolific 15-goal striker",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWnF6MVMtelh3dEZ6eGhpUE1QcTBxaXZQem5YMUlKZUxJbmtrdkwzQ3htdTlUblVQYUxqT3ZGUUdkQnRaZXlQeENUUk1WbDQ4NS1TR0NNM0w2NkthTXp0YWVHbVZ2dkUwdW5hS216MFNOOElWU1hXclpNOFU3VjVRdW5rYnFYUHlKTjJJY1liQWxqaHhWTXJ1dFgzeDg4MjJERnp6aW5iNEkwUkVqcUV0U1phMW1aR2d5c2I5U3l5RTNsNkFocFR1M3pSd3FoYkpMV1hYNjFB?oc=5",
-   "outlets": "Sports Mole",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Tottenham",
-   "pub": "2026-12-30T14:02:15+00:00",
-   "found": "2026-12-30T14:10:30.155163+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tottenham transfer news: Spurs 'open talks' over January swoop for prolific 15-goal striker\nZdroj: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWnF6MVMtelh3dEZ6eGhpUE1QcTBxaXZQem5YMUlKZUxJbmtrdkwzQ3htdTlUblVQYUxqT3ZGUUdkQnRaZXlQeENUUk1WbDQ4NS1TR0NNM0w2NkthTXp0YWVHbVZ2dkUwdW5hS216MFNOOElWU1hXclpNOFU3VjVRdW5rYnFYUHlKTjJJY1liQWxqaHhWTXJ1dFgzeDg4MjJERnp6aW5iNEkwUkVqcUV0U1phMW1aR2d5c2I5U3l5RTNsNkFocFR1M3pSd3FoYkpMV1hYNjFB?oc=5\nHáček: "
-  },
-  {
    "title": "OFFICIAL: Real Madrid express condolences after death of Santos player Diógenes",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PdVptQ2lnSHg3QzFDY0ZKUElpd1BrYzlLcWdIUTVqM0RVZC1ZYWdjN3VETktJSE1PcG5aZGV6WWJLVXpVRktSNVJtczdkZllvVTdWUktwWQ?oc=5",
    "outlets": "懂球帝",
@@ -4799,19 +4783,31 @@
    "age_found": 60,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Justice Sylvester Jonathan (FC Baník Ostrava B) přestupy a tržní hodnota\nZdroj: https://news.google.com/rss/articles/CBMieEFVX3lxTE84Ny1kNmI2bVloQUk1Qk4tV29waE9kTi0tRmNaNmRKMEk1dFB6Si1mYVhyaVBhaXM4U3d2eW50UlBwdnpHaXVIaGx5RzVKUXBNckg1aEw4dXpJZFZDOVptd0E3dFBjY1dkVllCZkhmMjBjMXJYZVFhMA?oc=5\nHáček: "
+  },
+  {
+   "title": "Záhadná absence elitního beka? Do českého trenéra se pustil i známý agent",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-zahadna-absence-elitniho-beka-do-ceskeho-trenera-se-pustil-i-znamy-agent-5604523",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, zranění",
+   "pub": "2027-01-01T04:32:44+01:00",
+   "found": "2027-01-01T03:34:10.191386+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Záhadná absence elitního beka? Do českého trenéra se pustil i známý agent\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-zahadna-absence-elitniho-beka-do-ceskeho-trenera-se-pustil-i-znamy-agent-5604523\nHáček: "
   }
  ],
- "updated": "2027-01-01T03:30:53.938762+00:00",
+ "updated": "2027-01-01T03:34:10.191386+00:00",
  "last_scan": {
-  "items": 272,
-  "stories": 21,
+  "items": 273,
+  "stories": 22,
   "new": 2,
   "pushed": 0,
-  "failed": [
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: manager sacked football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
