@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sedm milionů za Strelce přepsalo historii ligy. Sparta odpověděla o půlnoci\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDQzWlhYbjhnTldlc1VBUnhYRGNfRHlZRnpYNVNLNTNoSFJBY0t4Tjg4Umh1Y2E5Y3pFMHVVSFF6MFdJdzJoemo5aUM5cVczdEVVeHY0cTRCcW9tUXhkLU0wT1hPbVFJQnZ5d0I3WnAwNnVlVG5Xc081QkVRRUkwLTYxdWtHMklGZl9CaGZZWG5ySmQ4OVh4dkZPdDVuLUx6OFA3aHJmSDBvYTN0VTVlOEpJemRCQkFrWTBn?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T12:00:37.666053+00:00",
+ "updated": "2027-01-01T12:10:21.044973+00:00",
  "last_scan": {
-  "items": 286,
-  "stories": 44,
-  "new": 3,
+  "items": 293,
+  "stories": 51,
+  "new": 14,
   "pushed": 0,
   "failed": [],
   "gemini": true
