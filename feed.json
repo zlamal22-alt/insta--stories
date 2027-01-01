@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd in ‘danger’ with ‘massive’ transfer story brewing – Fabrizio Romano\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGpyTGRKNHRDZDMtTFdVeE16SFJkYUU0UEc1UkptQUdJRXRuanFGSU5lNHhuOWlwNVFnU2ZfYTlCMDhiRVVpR2M3cEhzbzBaeEp6dzVReGpLQ2kzMHNxWVk3VW1sdGZDTFdiNEZIT2RMRml5X3JYQnZPY0g3dzdBM0RJOW50OTJkZENNYThSTXZuTElwSkduMDR3?oc=5\nHáček: MANCHESTER UNITED ČELÍ VELKÉMU ŠOKU?"
   }
  ],
- "updated": "2027-01-01T11:49:50.253610+00:00",
+ "updated": "2027-01-01T11:50:21.697523+00:00",
  "last_scan": {
-  "items": 281,
-  "stories": 41,
-  "new": 6,
+  "items": 286,
+  "stories": 45,
+  "new": 1,
   "pushed": 0,
-  "failed": [
-   "GN: \"here we go\" football (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
