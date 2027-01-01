@@ -4801,13 +4801,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Juventus eye Mason Greenwood as Yildiz replacement if PSG pay €120m for No.10\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE81cDBEVERvcEw3alNNS01xQnFVNDhoS3JzeHEwYU5BelgyUGZTdHVTSEs2QW1WRjhsX0xsMjlQSWFOYXRnQ2FzSy04bG5xeDg?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T00:20:24.467637+00:00",
+ "updated": "2027-01-01T00:30:49.251856+00:00",
  "last_scan": {
-  "items": 284,
-  "stories": 37,
-  "new": 8,
+  "items": 275,
+  "stories": 33,
+  "new": 3,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
