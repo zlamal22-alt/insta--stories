@@ -4801,13 +4801,15 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Five dates for your diary in 2027 | News | Official Site\nZdroj: https://news.google.com/rss/articles/CBMigAFBVV95cUxQclVZbU5YVTM1bU5aSjRNdUVXT1RXc2UyMzdsU3NHcXc2ZFV2eGFRZl9wZDlPU2gxbV9SaUVjdXVjSkIzTUw1NDVuNkIwSnM3N1hrTU9GdnNJSlBlUHl1dDZGM2VUdERJTjktNXJJcmR5YzFjUU12VmRQektLRVJwRg?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T10:10:22.416041+00:00",
+ "updated": "2027-01-01T10:20:23.056607+00:00",
  "last_scan": {
-  "items": 289,
-  "stories": 50,
-  "new": 14,
+  "items": 283,
+  "stories": 43,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)"
+  ],
   "gemini": true
  }
 }
