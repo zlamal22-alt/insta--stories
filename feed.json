@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Josip Juranović leaves Union Berlin after nearly four years as Croatian defender becomes a free agent",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVFzWGdhMDRZa0ZZdjJmRlFaa3dVQWh3RHc1X1JZUFItMXRpcVZKd3FKM1pHOWhoTVJTT1R0VTBaeFhQM2JYWGhCMXRBYUgtSk90bVctU19vaF8tdXpZbEw0TnJGZVQ4Z0FsV05NaGJ6enFLSy1ZV2tJcGlnNWJGR3hQTmw3RnNnYXZfekx0MUM3anRLaTdabG9Ob1lxamE2WWNQTXptdUVmUkhLQ2k1Y2wzSkRuUkt4?oc=5",
-   "outlets": "KarloBag.eu",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, leaves",
-   "pub": "2026-12-30T15:08:09+00:00",
-   "found": "2026-12-30T15:20:28.269857+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Josip Juranović leaves Union Berlin after nearly four years as Croatian defender becomes a free agent\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVFzWGdhMDRZa0ZZdjJmRlFaa3dVQWh3RHc1X1JZUFItMXRpcVZKd3FKM1pHOWhoTVJTT1R0VTBaeFhQM2JYWGhCMXRBYUgtSk90bVctU19vaF8tdXpZbEw0TnJGZVQ4Z0FsV05NaGJ6enFLSy1ZV2tJcGlnNWJGR3hQTmw3RnNnYXZfekx0MUM3anRLaTdabG9Ob1lxamE2WWNQTXptdUVmUkhLQ2k1Y2wzSkRuUkt4?oc=5\nHáček: "
-  },
-  {
    "title": "Videomomenty z utkání Litvínov – Liberec",
    "url": "https://www.sport.cz/clanek/hokej-extraliga-videomomenty-z-utkani-litvinov-liberec-5603368",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 31,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bournemouth's £11m right-back Juanlu Sanchez out for months with ankle ligament injury\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE12TjU0UjV5azQwZ1ByNXA0ZmxqSHQ0djhNbUI3bV9iUHRqcVI1cWt5QWxHcUlIb3NZanBSOEYtLWhnT1BucmlIRUZ0M2xKWTQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Mahmudu Bajo ve Spartě: přestup, cena a kdo je nová posila",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNzMtWGpvd3FnNUlFa3NCd3hnRWpocldsdkdnejdXUE4tc3VLN3UxSjQwWERfMjRnTHZ3RGpqUlp5cUxGbUVOVW85azlNQkRWUURZeW11MDZRVWVpV3U1S0RNTkdySHZQ?oc=5",
+   "outlets": "sportwin.cz",
+   "sources": 1,
+   "score": 58,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "KDO JE NOVÁ POSILA SPARTY?",
+   "why": "Detaily přestupu a představení nové tváře na Letné spolehlivě zaujmou fanoušky Chance Ligy.",
+   "pub": "2027-01-01T07:57:00+00:00",
+   "found": "2027-01-01T08:10:24.065061+00:00",
+   "age_found": 13,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mahmudu Bajo ve Spartě: přestup, cena a kdo je nová posila\nZdroj: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNzMtWGpvd3FnNUlFa3NCd3hnRWpocldsdkdnejdXUE4tc3VLN3UxSjQwWERfMjRnTHZ3RGpqUlp5cUxGbUVOVW85azlNQkRWUURZeW11MDZRVWVpV3U1S0RNTkdySHZQ?oc=5\nHáček: KDO JE NOVÁ POSILA SPARTY?"
   }
  ],
- "updated": "2027-01-01T08:00:37.138944+00:00",
+ "updated": "2027-01-01T08:10:24.065061+00:00",
  "last_scan": {
-  "items": 287,
-  "stories": 34,
-  "new": 4,
+  "items": 292,
+  "stories": 38,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
