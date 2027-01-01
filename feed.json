@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Frölunda vyřadila ve Spengler Cupu Ilves s triem českých hokejistů v sestavě",
-   "url": "https://www.sport.cz/clanek/hokej-frolunda-vyradila-ve-spengler-cupu-ilves-s-triem-ceskych-hokejistu-v-sestave-5603742",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: česká",
-   "pub": "2026-12-30T18:26:52+01:00",
-   "found": "2026-12-30T17:30:35.182997+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Frölunda vyřadila ve Spengler Cupu Ilves s triem českých hokejistů v sestavě\nZdroj: https://www.sport.cz/clanek/hokej-frolunda-vyradila-ve-spengler-cupu-ilves-s-triem-ceskych-hokejistu-v-sestave-5603742\nHáček: "
-  },
-  {
    "title": "Tottenham open talks to sign Arsenal target ahead of January",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTVyU1ZJVXh5T296NThnb3ZNU2dhaDVrYUlzZVlOcnpNZE9nYnBoejdqeVd5eFVwd2pwNjdwT1R6QzQzWmY2WnNSUDNKc3FSR0gyY1RFenlON3prUHkzOUc3MGF2bjhpVF9VbzFJVmhGT1FaNzZreWVqSlh3QnpKTjVsdUswYkxSVEg0b2lrN0hoZFg4TTItNDk4MWxMcVlQQjdXbA?oc=5",
    "outlets": "now.arsenal",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Man Utd in ‘danger’ with ‘massive’ transfer story brewing – Fabrizio Romano\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxOcGpyTGRKNHRDZDMtTFdVeE16SFJkYUU0UEc1UkptQUdJRXRuanFGSU5lNHhuOWlwNVFnU2ZfYTlCMDhiRVVpR2M3cEhzbzBaeEp6dzVReGpLQ2kzMHNxWVk3VW1sdGZDTFdiNEZIT2RMRml5X3JYQnZPY0g3dzdBM0RJOW50OTJkZENNYThSTXZuTElwSkduMDR3?oc=5\nHáček: MANCHESTER UNITED ČELÍ VELKÉMU ŠOKU?"
+  },
+  {
+   "title": "Sedm milionů za Strelce přepsalo historii ligy. Sparta odpověděla o půlnoci",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDQzWlhYbjhnTldlc1VBUnhYRGNfRHlZRnpYNVNLNTNoSFJBY0t4Tjg4Umh1Y2E5Y3pFMHVVSFF6MFdJdzJoemo5aUM5cVczdEVVeHY0cTRCcW9tUXhkLU0wT1hPbVFJQnZ5d0I3WnAwNnVlVG5Xc081QkVRRUkwLTYxdWtHMklGZl9CaGZZWG5ySmQ4OVh4dkZPdDVuLUx6OFA3aHJmSDBvYTN0VTVlOEpJemRCQkFrWTBn?oc=5",
+   "outlets": "Médium.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2027-01-01T11:54:53+00:00",
+   "found": "2027-01-01T12:00:37.666053+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sedm milionů za Strelce přepsalo historii ligy. Sparta odpověděla o půlnoci\nZdroj: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDQzWlhYbjhnTldlc1VBUnhYRGNfRHlZRnpYNVNLNTNoSFJBY0t4Tjg4Umh1Y2E5Y3pFMHVVSFF6MFdJdzJoemo5aUM5cVczdEVVeHY0cTRCcW9tUXhkLU0wT1hPbVFJQnZ5d0I3WnAwNnVlVG5Xc081QkVRRUkwLTYxdWtHMklGZl9CaGZZWG5ySmQ4OVh4dkZPdDVuLUx6OFA3aHJmSDBvYTN0VTVlOEpJemRCQkFrWTBn?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-01T11:50:21.697523+00:00",
+ "updated": "2027-01-01T12:00:37.666053+00:00",
  "last_scan": {
   "items": 286,
-  "stories": 45,
-  "new": 1,
+  "stories": 44,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
