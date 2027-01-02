@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kenan Yildiz turns down Arsenal, prefers PSG as Luis Enrique holds initial talks\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZWXNNdWFuQ01VUUhNOVFaUTBCZFo5cFIxVjY2WFE2ekZldzBiM0xZTHB2dXplbGNzNUZuc215MFF3SFY1eWdwaTh5aEY0Wm8?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T00:41:53.378220+00:00",
+ "updated": "2027-01-02T00:50:20.550793+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 34,
-  "new": 0,
+  "items": 259,
+  "stories": 29,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
