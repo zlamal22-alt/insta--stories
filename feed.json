@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Začíná na Julisce průvan? Z Dukly byl odvolán hlavní kouč Šustr",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDlNTVFDSDJtNUo3QkU2QkN6dFFQMEcwemZVYkkyRDNOaUVWcTZFdVNXZEFRaFNLZUwzOVVCNEM1RzdWQU5hZG5RNEJpb3pFRC02ZGMwRmYyNExpSjVlMW4za3RpVm5zQ2Ntb3hBcFZ3WWsyR3phXzFSVkZQcjFfY21NQmNhUjl1NzlKek4tSDV4SW03Qi1VblVkeEtueEJBZnc?oc=5",
-   "outlets": "Pražský deník",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, odvolán",
-   "pub": "2026-12-31T17:17:09+00:00",
-   "found": "2026-12-31T17:30:46.833651+00:00",
-   "age_found": 14,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Začíná na Julisce průvan? Z Dukly byl odvolán hlavní kouč Šustr\nZdroj: https://news.google.com/rss/articles/CBMiogFBVV95cUxNVDlNTVFDSDJtNUo3QkU2QkN6dFFQMEcwemZVYkkyRDNOaUVWcTZFdVNXZEFRaFNLZUwzOVVCNEM1RzdWQU5hZG5RNEJpb3pFRC02ZGMwRmYyNExpSjVlMW4za3RpVm5zQ2Ntb3hBcFZ3WWsyR3phXzFSVkZQcjFfY21NQmNhUjl1NzlKek4tSDV4SW03Qi1VblVkeEtueEJBZnc?oc=5\nHáček: "
-  },
-  {
-   "title": "Real Madrid Confirm JJ Gabriel Plan After Man Utd Agreement Reached",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGFyenFwS3B5LVFyVGRoUlpMY0dXYm42OXVoUUhCVG5maWtBRVJWbDlOWTZKYWMxdVJTLXlhbmJNWkhDeHE5dlVpek5IMVlFR3RlVGliam05VFhIYi1HR3g2U0VtSWF0dnYtMmNaa0RFSndVOTRKYjlqcHVYQTRrMFBsV0MxUXlpbndYYTF5ek9sTGY2OVdUOUFZdjNZRVIxOFlz?oc=5",
-   "outlets": "Sports Illustrated",
-   "sources": 1,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Real Madrid, Man Utd",
-   "pub": "2026-12-31T17:26:36+00:00",
-   "found": "2026-12-31T17:40:24.066728+00:00",
-   "age_found": 14,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid Confirm JJ Gabriel Plan After Man Utd Agreement Reached\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxNSGFyenFwS3B5LVFyVGRoUlpMY0dXYm42OXVoUUhCVG5maWtBRVJWbDlOWTZKYWMxdVJTLXlhbmJNWkhDeHE5dlVpek5IMVlFR3RlVGliam05VFhIYi1HR3g2U0VtSWF0dnYtMmNaa0RFSndVOTRKYjlqcHVYQTRrMFBsV0MxUXlpbndYYTF5ek9sTGY2OVdUOUFZdjNZRVIxOFlz?oc=5\nHáček: "
-  },
-  {
    "title": "Sigma hlásí další důležitý podpis. Tentokrát si pojistila velkou oporu",
    "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-sigma-hlasi-dalsi-dulezity-podpis-tentokrat-si-pojistila-velkou-oporu-5604392",
    "outlets": "Sport.cz",
@@ -4799,13 +4767,45 @@
    "age_found": 5,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: BarcaTimes: Lamine Yamal return planned for new year; ActuFoot shares Guardian ranking led by Harry Kane\nZdroj: https://news.google.com/rss/articles/CBMiR0FVX3lxTE51NzBDSzhKTHdNMkJCc3BlVE1jWkllc09JZFRBREQ4eE9wYWJuMDlYZVNSaDgtdWx0SEQyQmxDXzNuay02SHU4?oc=5\nHáček: "
+  },
+  {
+   "title": "The Athletic: Real Madrid and Vinicius Junior not considering January exit",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xTnVNbmREWDFBVmctS0RBRXR4b3V1a2J5VFBRX3V2N19yc3hFWEhoX3lDR2ZoN1dXQjJLcUlsaV9jYlZwSGtfV1BQQnJCOFdWNzJFeVA0dw?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 40,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Real Madrid, Vinicius, The Athletic",
+   "pub": "2027-01-02T14:52:00+00:00",
+   "found": "2027-01-02T15:30:30.671588+00:00",
+   "age_found": 39,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: The Athletic: Real Madrid and Vinicius Junior not considering January exit\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xTnVNbmREWDFBVmctS0RBRXR4b3V1a2J5VFBRX3V2N19yc3hFWEhoX3lDR2ZoN1dXQjJLcUlsaV9jYlZwSGtfV1BQQnJCOFdWNzJFeVA0dw?oc=5\nHáček: "
+  },
+  {
+   "title": "Kevin De Bruyne closes in on Napoli exit as PSV submit new offer – Romano",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnZHaDljQVhleUJoWWJ4eTFLX2h0UHNUTFhpblRwVGFQdGIybC0yWmVob1JTN3hOUS1YeVV6d05nX1BxM3NCOEVpTTZpRjhtWVlFc1dqampNRDB3T01iQTlRWTdINlBQYzRzZWZIVVlkTlpxVDlrdDQyNFJ1YXdjTVhodXROM2VYZkN1NmNjVWR6TEVyQ201S0R6Q3YxOHl1Wl9SM3BISWU1Mks3S3I3VtIBtgFBVV95cUxPVjlBTUk0cVpMMnZMSl9kMzYxaWQ4YmNneTc2c1RCaDhNM1JiY2prdjYxdVJDanZkM0xINTVyUGRQX0pMQVB0UnhMQXZ5UVhjeDlodmxWcm5Ta0F5TTVtZnVBZ2E5ZWlOX29DM2pqWGtrSk93QjE2eE1zcWFPTTNCUVp3ZkNxN3hjVmxtMW5GbW1IR3JCc1ZGVUNkYkNuT0hLOV8tSktTTVFGZWZaQmpRSndKUFhadw?oc=5",
+   "outlets": "Tribuna.com",
+   "sources": 1,
+   "score": 36,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Romano",
+   "pub": "2027-01-02T15:04:22+00:00",
+   "found": "2027-01-02T15:30:30.671588+00:00",
+   "age_found": 26,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kevin De Bruyne closes in on Napoli exit as PSV submit new offer – Romano\nZdroj: https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnZHaDljQVhleUJoWWJ4eTFLX2h0UHNUTFhpblRwVGFQdGIybC0yWmVob1JTN3hOUS1YeVV6d05nX1BxM3NCOEVpTTZpRjhtWVlFc1dqampNRDB3T01iQTlRWTdINlBQYzRzZWZIVVlkTlpxVDlrdDQyNFJ1YXdjTVhodXROM2VYZkN1NmNjVWR6TEVyQ201S0R6Q3YxOHl1Wl9SM3BISWU1Mks3S3I3VtIBtgFBVV95cUxPVjlBTUk0cVpMMnZMSl9kMzYxaWQ4YmNneTc2c1RCaDhNM1JiY2prdjYxdVJDanZkM0xINTVyUGRQX0pMQVB0UnhMQXZ5UVhjeDlodmxWcm5Ta0F5TTVtZnVBZ2E5ZWlOX29DM2pqWGtrSk93QjE2eE1zcWFPTTNCUVp3ZkNxN3hjVmxtMW5GbW1IR3JCc1ZGVUNkYkNuT0hLOV8tSktTTVFGZWZaQmpRSndKUFhadw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T15:20:34.836683+00:00",
+ "updated": "2027-01-02T15:30:30.671588+00:00",
  "last_scan": {
-  "items": 285,
-  "stories": 66,
-  "new": 9,
+  "items": 280,
+  "stories": 64,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
