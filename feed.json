@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Fabrizio Romano warns Arsenal star’s absence is becoming a serious situation",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1J2Q3Y0NzN0UGVoSEd2cVBfc2gzMGs5UVVGWVFhXzQtMWNfTndQRjYzcGs3eThkMVJfNTA3cVNPUDVyYkI0M3ZoYWRpejVnNEZBTDRSRXNkd1JYZUZuX1M5NVBzdjNpSjg5RkZ1YnZxa05ZLTBnTklDbzVRcHplWVc1Rm1pSXFlR3N6WjVhSGE0U1dnYzRVNDhndDJTaFJFUGVWMGFUTlM1OXlJWjN6dFNPdVFkTjNf?oc=5",
-   "outlets": "now.arsenal",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Arsenal, Fabrizio Romano",
-   "pub": "2026-12-31T09:10:28+00:00",
-   "found": "2026-12-31T09:20:26.309285+00:00",
-   "age_found": 10,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fabrizio Romano warns Arsenal star’s absence is becoming a serious situation\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1J2Q3Y0NzN0UGVoSEd2cVBfc2gzMGs5UVVGWVFhXzQtMWNfTndQRjYzcGs3eThkMVJfNTA3cVNPUDVyYkI0M3ZoYWRpejVnNEZBTDRSRXNkd1JYZUZuX1M5NVBzdjNpSjg5RkZ1YnZxa05ZLTBnTklDbzVRcHplWVc1Rm1pSXFlR3N6WjVhSGE0U1dnYzRVNDhndDJTaFJFUGVWMGFUTlM1OXlJWjN6dFNPdVFkTjNf?oc=5\nHáček: "
-  },
-  {
    "title": "Gólman Kovář se na Maledivách zasnoubil: Poklekl v ráji",
    "url": "https://isport.blesk.cz/clanek/blesk-sport/483777/golman-kovar-se-na-maledivach-zasnoubil-poklekl-v-raji.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 10,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool vs Coventry injury news – 3 Reds ruled out\nZdroj: https://news.google.com/rss/articles/CBMiakFVX3lxTE1xdzNqbWE4bmJQN0FqSlo5U1ZNZFlTTnljTWQ3U0lTY0J2WWw2ZWhvcWluU0lvWE5RanNMM2RGcTZCSG5tZGtCRFI4enVqZVhSX3Vya1pKSkdJeHZqSmV5M0RPUHpDVGQ3ZWc?oc=5\nHáček: "
+  },
+  {
+   "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 44,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, leaves",
+   "pub": "2027-01-01T23:51:39+00:00",
+   "found": "2027-01-02T00:00:37.911655+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Moyes 'knows Everton DNA' - but can he stop their slump?\nZdroj: https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2027-01-01T23:50:25.616888+00:00",
+ "updated": "2027-01-02T00:00:37.911655+00:00",
  "last_scan": {
-  "items": 265,
-  "stories": 44,
-  "new": 11,
+  "items": 259,
+  "stories": 38,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
