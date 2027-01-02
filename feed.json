@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Endrick, metatarsal injury: Milan move falls through",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUNRbUNVMWljSS05eUNDWXdVdlpvLW9QMzIyTmFVdTFXWFpuczBPaWU0emI4dmRjRHp0NGc1aTJJMnRCLWxEZXR3c3JfYWFHNnhFN2Z3a09GN18wTUV3ZXcwcHNFSlhKZnlOYVFNdWgzLWRfbkpxX3VxbmxXLTBKRlJHOHgtb083RE56WXl5QTJQRVRZbEVMYQ?oc=5",
-   "outlets": "Tu Futbolero",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "injury, Milan",
-   "pub": "2026-12-31T17:56:59+00:00",
-   "found": "2026-12-31T18:50:28.006843+00:00",
-   "age_found": 53,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Endrick, metatarsal injury: Milan move falls through\nZdroj: https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUNRbUNVMWljSS05eUNDWXdVdlpvLW9QMzIyTmFVdTFXWFpuczBPaWU0emI4dmRjRHp0NGc1aTJJMnRCLWxEZXR3c3JfYWFHNnhFN2Z3a09GN18wTUV3ZXcwcHNFSlhKZnlOYVFNdWgzLWRfbkpxX3VxbmxXLTBKRlJHOHgtb083RE56WXl5QTJQRVRZbEVMYQ?oc=5\nHáček: "
-  },
-  {
-   "title": "Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13MjdpMXpzZ3Y5VHJqMXN1ZE5hV2FYUjlHNFBEWF90bTc5ZGg4ajdBckc1Z3E2Zl9tU2E2T3RoVFZXRy1MMVZVNEdHMGtYRjVfd0JVRHBFdDhsVzQwMm9ZZEp4VzlLQzF0RjVj?oc=5",
-   "outlets": "Dave.Sport",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury",
-   "pub": "2026-12-31T18:52:00+00:00",
-   "found": "2026-12-31T19:00:36.144264+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Aston Villa Injury Update: Victor Lindelof Still Absent as Alysson Returns Before Bournemouth Trip\nZdroj: https://news.google.com/rss/articles/CBMia0FVX3lxTE13MjdpMXpzZ3Y5VHJqMXN1ZE5hV2FYUjlHNFBEWF90bTc5ZGg4ajdBckc1Z3E2Zl9tU2E2T3RoVFZXRy1MMVZVNEdHMGtYRjVfd0JVRHBFdDhsVzQwMm9ZZEp4VzlLQzF0RjVj?oc=5\nHáček: "
-  },
-  {
    "title": "Mazuch jako Řepka! Jiskřivé derby a strkanice, slávisty klidnil Kadlec. Bednář: Jsme rozumnější",
    "url": "https://isport.blesk.cz/clanek/fotbal/483784/mazuch-jako-repka-jiskrive-derby-a-strkanice-slavisty-klidnil-kadlec-bednar-jsme-rozumnejsi.html",
    "outlets": "iSport",
@@ -4799,13 +4767,45 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How 'entertainers' Brighton are becoming Arsenal's closest title rivals\nZdroj: https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss\nHáček: "
+  },
+  {
+   "title": "Sparta vítá další novou tvář",
+   "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-sparta-vita-dalsi-novou-tvar-5605246",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Sparta",
+   "pub": "2027-01-02T17:37:29+01:00",
+   "found": "2027-01-02T16:40:21.091544+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta vítá další novou tvář\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-sparta-vita-dalsi-novou-tvar-5605246\nHáček: "
+  },
+  {
+   "title": "Baník řeší bolavé místo. Ostravský klub jedná o příchodu libereckého Koželuha",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZENadTA1WUJXRGI4Y2p2RjUyeVBxbmhBcV9scl90bDN6dV91dy0xTVRVeDBGX3dyd2RqempXYWh0SzhkX1o1NW92Q1hGNTJoSk02d1BhZDBIcEVLcjI3YU85cWVqQUJvdWZIQUJaRFNuRTFnX19iam9pdFRPSVB0b0c0V0pzNWtvOGtncDFBMUNvbjBJZDZpR3N6Z18xQQ?oc=5",
+   "outlets": "inFOTBAL",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Baník",
+   "pub": "2027-01-02T16:30:12+00:00",
+   "found": "2027-01-02T16:40:21.091544+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Baník řeší bolavé místo. Ostravský klub jedná o příchodu libereckého Koželuha\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxOZENadTA1WUJXRGI4Y2p2RjUyeVBxbmhBcV9scl90bDN6dV91dy0xTVRVeDBGX3dyd2RqempXYWh0SzhkX1o1NW92Q1hGNTJoSk02d1BhZDBIcEVLcjI3YU85cWVqQUJvdWZIQUJaRFNuRTFnX19iam9pdFRPSVB0b0c0V0pzNWtvOGtncDFBMUNvbjBJZDZpR3N6Z18xQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T16:30:30.973344+00:00",
+ "updated": "2027-01-02T16:40:21.091544+00:00",
  "last_scan": {
-  "items": 275,
-  "stories": 63,
-  "new": 16,
+  "items": 269,
+  "stories": 53,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
