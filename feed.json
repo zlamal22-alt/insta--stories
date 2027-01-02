@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool: Fabrizio Romano reveals what he’s just heard on Lamine Camara transfer",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWElRcnpfRDAyeWNtNVBWR2R1SDZsOWJzR1JrcHJHNGUxb2FvcHhMeUhUeUc0c0FBWFRnWEZDQXJNaHRONEJtVkczaHNVWDBVeWlqZTJBdnJjbTJMaTFzR3dUQ1FXb1YyM3NTLUxreW9hUk5mZmlnazViWlhIalhsS1hZOGFFRFk?oc=5",
-   "outlets": "TEAMtalk",
-   "sources": 1,
-   "score": 42,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, Liverpool, Fabrizio Romano",
-   "pub": "2026-12-31T13:25:41+00:00",
-   "found": "2026-12-31T13:30:31.973653+00:00",
-   "age_found": 5,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool: Fabrizio Romano reveals what he’s just heard on Lamine Camara transfer\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxNWElRcnpfRDAyeWNtNVBWR2R1SDZsOWJzR1JrcHJHNGUxb2FvcHhMeUhUeUc0c0FBWFRnWEZDQXJNaHRONEJtVkczaHNVWDBVeWlqZTJBdnJjbTJMaTFzR3dUQ1FXb1YyM3NTLUxreW9hUk5mZmlnazViWlhIalhsS1hZOGFFRFk?oc=5\nHáček: "
-  },
-  {
    "title": "David Ornstein: Paul Pogba, 33, issues big Man Utd warning",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15ajdyWVlNcFV1eVd6aFI2V3JGd1M3Um9FMUNuaE5seFVuenlLNkRjbXVlNnQ0VGFGdVFwcE5mUmRvZVQ0NVg4Z1lmeVdnY1RYRkJJZ241WlVRLWpzTS1JU3ZwZURVeHZjTXpGaDFZaUZER3A2?oc=5",
    "outlets": "Dave.Sport",
@@ -4799,14 +4783,30 @@
    "age_found": 46,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern halt Marcus Rashford talks after Manchester United insist on permanent sale or obligation to buy\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEYjhVcy1SdUFXWGMtdHdIbEhZZ1BOWVVocHlPYU1LTjJfQ2ZEYWlTSDZpVXhKenRPWWdLeGFhVnVlQ1VMc0ZyYzlqQ0Ryc00?oc=5\nHáček: "
+  },
+  {
+   "title": "ANTOŠOVA BŘITVA: Absolutně nepochopitelná kauza. Tomajko se zachoval skvěle",
+   "url": "https://www.sport.cz/clanek/nazory-komentare-antosova-britva-absolutne-nepochopitelna-kauza-tomajko-se-zachoval-skvele-5604581",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2027-01-02T11:58:54+01:00",
+   "found": "2027-01-02T11:00:39.362838+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: ANTOŠOVA BŘITVA: Absolutně nepochopitelná kauza. Tomajko se zachoval skvěle\nZdroj: https://www.sport.cz/clanek/nazory-komentare-antosova-britva-absolutne-nepochopitelna-kauza-tomajko-se-zachoval-skvele-5604581\nHáček: "
   }
  ],
- "updated": "2027-01-02T10:50:22.724346+00:00",
+ "updated": "2027-01-02T11:00:39.362838+00:00",
  "last_scan": {
-  "items": 284,
-  "stories": 55,
-  "new": 7,
-  "pushed": 1,
+  "items": 282,
+  "stories": 51,
+  "new": 8,
+  "pushed": 0,
   "failed": [],
   "gemini": true
  }
