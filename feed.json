@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Rosický poslal vzkaz fanouškům Sparty: Riskoval jsem víc, než jsem měl",
-   "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-rosicky-poslal-vzkaz-fanouskum-sparty-riskoval-jsem-vic-nez-jsem-mel-5604396",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Sparta",
-   "pub": "2026-12-31T19:49:30+01:00",
-   "found": "2026-12-31T18:50:28.006843+00:00",
-   "age_found": 1,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Rosický poslal vzkaz fanouškům Sparty: Riskoval jsem víc, než jsem měl\nZdroj: https://www.sport.cz/clanek/fotbal-ceska-1-liga-rosicky-poslal-vzkaz-fanouskum-sparty-riskoval-jsem-vic-nez-jsem-mel-5604396\nHáček: "
-  },
-  {
    "title": "Endrick, metatarsal injury: Milan move falls through",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUNRbUNVMWljSS05eUNDWXdVdlpvLW9QMzIyTmFVdTFXWFpuczBPaWU0emI4dmRjRHp0NGc1aTJJMnRCLWxEZXR3c3JfYWFHNnhFN2Z3a09GN18wTUV3ZXcwcHNFSlhKZnlOYVFNdWgzLWRfbkpxX3VxbmxXLTBKRlJHOHgtb083RE56WXl5QTJQRVRZbEVMYQ?oc=5",
    "outlets": "Tu Futbolero",
@@ -4799,13 +4783,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Leipzig midfielder Rocco Reitz suffers left knee capsule injury\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Vb2ctOUloeWUyRVUxZ2pLNEthelIxQUZpM2hMem1xcG5WVEJzS3Buazl3MV9lUV9RdVFnaUhnVTJxRFdzV054MHhILVY0ZXduUE5zNFFpMA?oc=5\nHáček: "
+  },
+  {
+   "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss",
+   "outlets": "BBC Sport",
+   "sources": 1,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Arsenal",
+   "pub": "2027-01-02T16:26:39+00:00",
+   "found": "2027-01-02T16:30:30.973344+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: How 'entertainers' Brighton are becoming Arsenal's closest title rivals\nZdroj: https://www.bbc.co.uk/sport/football/articles/c63ee5kp8q5yo?at_medium=RSS&at_campaign=rss\nHáček: "
   }
  ],
- "updated": "2027-01-02T16:20:37.223713+00:00",
+ "updated": "2027-01-02T16:30:30.973344+00:00",
  "last_scan": {
-  "items": 277,
-  "stories": 65,
-  "new": 11,
+  "items": 275,
+  "stories": 63,
+  "new": 16,
   "pushed": 0,
   "failed": [],
   "gemini": true
