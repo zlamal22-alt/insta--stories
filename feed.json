@@ -4801,13 +4801,24 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano & Moretto: Man Utd know Milan wanted Endrick, will demand high fee for Amad\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yTjFLenVxTGhyV3FTNnk5LV9LMzExRUJZaEcyUGFFLUN5QmdlcGQ2NHpYdTNpQk9fSlYxNm5oMEdiNjJ2elR4MFFJM0Zkekg1S0pKcTc1RQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T18:40:22.137851+00:00",
+ "updated": "2027-01-02T18:50:42.529937+00:00",
  "last_scan": {
-  "items": 287,
-  "stories": 68,
-  "new": 7,
+  "items": 222,
+  "stories": 19,
+  "new": 2,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
