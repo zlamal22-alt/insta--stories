@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Romano: Diallo ‘not happy’ with situation at Man Utd – Milan have ‘spoken with agents’",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qcWg3OFhKa1lDTm80MUVObGJmNUNCUzRHQnFsZ0UwREhWSHp3VlhjYlBUeDJVZnZMMGQ2ZzFDeDRmQ2VMVDZfeHBkbTVyS09mZ21FV0lNVlN6UDJic0stQl9MaU00SHlJdXBSOdIBckFVX3lxTE5WWmJHSlF1TzUtOThwdlhHRWxJLUlxYmlfeTAzYmszYU4yV2UtV2RvUjh0WUw2ZnFxYTNZMkktWGZ4d3FTaWdSdDFDMGxYb2FOQW5LNVRFMDVzWlo1U2g5TGVCWDFLX3VMZ1RCTzJNYW0zUQ?oc=5",
-   "outlets": "SempreMilan",
-   "sources": 1,
-   "score": 40,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "Man Utd, Milan, Romano",
-   "pub": "2026-12-31T10:00:00+00:00",
-   "found": "2026-12-31T10:20:28.298262+00:00",
-   "age_found": 20,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Diallo ‘not happy’ with situation at Man Utd – Milan have ‘spoken with agents’\nZdroj: https://news.google.com/rss/articles/CBMibEFVX3lxTE5qcWg3OFhKa1lDTm80MUVObGJmNUNCUzRHQnFsZ0UwREhWSHp3VlhjYlBUeDJVZnZMMGQ2ZzFDeDRmQ2VMVDZfeHBkbTVyS09mZ21FV0lNVlN6UDJic0stQl9MaU00SHlJdXBSOdIBckFVX3lxTE5WWmJHSlF1TzUtOThwdlhHRWxJLUlxYmlfeTAzYmszYU4yV2UtV2RvUjh0WUw2ZnFxYTNZMkktWGZ4d3FTaWdSdDFDMGxYb2FOQW5LNVRFMDVzWlo1U2g5TGVCWDFLX3VMZ1RCTzJNYW0zUQ?oc=5\nHáček: "
-  },
-  {
    "title": "Matěj Kovář se na Maledivách zasnoubil: v písku napsal 27/12/2026",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ITzVWTVpQbVNvOENGajl2NFlIZ0ZjWFhRdl8zME4xRzRKZnFoempxV21oR1pWR3pJSFdfWUFYRHNqNXhVMTdOLVJwRXY0VkU?oc=5",
    "outlets": "懂球帝",
@@ -4799,13 +4783,29 @@
    "age_found": 25,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Goalkeeper Gu Sang-min leaves Busan IPark after 10 years\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kcF9GdWI3TndsUFNvcWNPMl9PanFtVldMbm93bWJwZ0NPQWRMMjFEaVBGOFVlVzIwYjFlY3FjS1lSSm9KdmxQNFlaSHFGQ3V6d3QtWjY3aw?oc=5\nHáček: "
+  },
+  {
+   "title": "Bayern Munich open talks to sign Liverpool winger with his contract set to expire in 2028",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFeW1XWWZDa3RCekVRc01OYUY0UVE3anpoRnl6aFU4alpGLVBRcURYOFRVb0NBZmhVa1Rn?oc=5",
+   "outlets": "Howl.link",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool, Bayern",
+   "pub": "2027-01-02T05:31:38+00:00",
+   "found": "2027-01-02T05:40:21.148353+00:00",
+   "age_found": 9,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich open talks to sign Liverpool winger with his contract set to expire in 2028\nZdroj: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFeW1XWWZDa3RCekVRc01OYUY0UVE3anpoRnl6aFU4alpGLVBRcURYOFRVb0NBZmhVa1Rn?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T05:30:30.224974+00:00",
+ "updated": "2027-01-02T05:40:21.148353+00:00",
  "last_scan": {
-  "items": 259,
-  "stories": 30,
-  "new": 7,
+  "items": 253,
+  "stories": 25,
+  "new": 5,
   "pushed": 0,
   "failed": [],
   "gemini": true
