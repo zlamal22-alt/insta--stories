@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Pochettino Ready to Transform £25m Man Utd Flop Next After Rashford Success",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHZZb0QxLU43bkR3Ym0tT080TlNYR092R21HN002ZEs3d3FhOVRWWDFBa3VLWGpSLW5ULWxlQ3pFUGtmOGNyOWtCSVRJUWpvQURFRVJGaFVweEE3OFVLcXZiS3QzVTZ5T050RVlhYk54ZlJyRlcwX1NiTGdab0RJV3VNOHFVWl92d2Rpa0pOYXhXX05GZkpN?oc=5",
-   "outlets": "GiveMeSport",
-   "sources": 1,
-   "score": 40,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Man Utd",
-   "pub": "2027-01-01T07:16:20+00:00",
-   "found": "2027-01-01T07:20:25.203451+00:00",
-   "age_found": 4,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Pochettino Ready to Transform £25m Man Utd Flop Next After Rashford Success\nZdroj: https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHZZb0QxLU43bkR3Ym0tT080TlNYR092R21HN002ZEs3d3FhOVRWWDFBa3VLWGpSLW5ULWxlQ3pFUGtmOGNyOWtCSVRJUWpvQURFRVJGaFVweEE3OFVLcXZiS3QzVTZ5T050RVlhYk54ZlJyRlcwX1NiTGdab0RJV3VNOHFVWl92d2Rpa0pOYXhXX05GZkpN?oc=5\nHáček: "
-  },
-  {
    "title": "Liverpool Talking Points: Wirtz, Camara and injury news",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5",
    "outlets": "Dave.Sport",
@@ -4799,13 +4783,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool handed major transfer boost as €70m star picks Reds\nZdroj: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWlFkZ0p1eS0xZGJ3Rjg4cGZRUExUbmlMSFU4blhqdWJSM1hvQ0xWdEduaDYxVjVPbjlaTnBXUERIdjN3dlVxU2FIbHg0NDBvR05ocHpiMDNFUVZlYURFZlM2dmNfNGJHMnJob09EMk5GTXhCUHFoVVhkbFRISVFueHF5ck9pSWVYM0ctby1TekJLcHJpVGs5dWZRZ2hlaW9URFMtVURBN0huS0lsWGc2VEEyZmJ3UENHaHNTUmh1TGRlQ1I4V0xRUWdXaUhTc2N5cWxyWTRNdw?oc=5\nHáček: "
+  },
+  {
+   "title": "Spurs shuffle the mood music under De Zerbi and show the value of vibes | Jonathan Wilson",
+   "url": "https://www.theguardian.com/football/2027/jan/02/spurs-shuffle-the-mood-music-under-de-zerbi-and-show-the-value-of-vibes",
+   "outlets": "The Guardian",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "injury, Tottenham",
+   "pub": "2027-01-02T20:00:03+00:00",
+   "found": "2027-01-02T20:20:22.063060+00:00",
+   "age_found": 20,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Spurs shuffle the mood music under De Zerbi and show the value of vibes | Jonathan Wilson\nZdroj: https://www.theguardian.com/football/2027/jan/02/spurs-shuffle-the-mood-music-under-de-zerbi-and-show-the-value-of-vibes\nHáček: "
   }
  ],
- "updated": "2027-01-02T20:10:21.747239+00:00",
+ "updated": "2027-01-02T20:20:22.063060+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 59,
-  "new": 13,
+  "items": 281,
+  "stories": 62,
+  "new": 12,
   "pushed": 0,
   "failed": [],
   "gemini": true
