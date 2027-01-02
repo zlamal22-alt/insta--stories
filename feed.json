@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool Talking Points: Wirtz, Camara and injury news",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5",
-   "outlets": "Dave.Sport",
-   "sources": 1,
-   "score": 52,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury, Liverpool",
-   "pub": "2027-01-01T07:22:00+00:00",
-   "found": "2027-01-01T07:30:30.740903+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool Talking Points: Wirtz, Camara and injury news\nZdroj: https://news.google.com/rss/articles/CBMihwFBVV95cUxNRnNVU3ktdTQ3TzBmejdOUU9oRm9scThRaTdlMVU5dy1mSmxNLUNlcmlTdXlwdWphcDNXTWF6a2pFNUg4Nmd2djVoQTVYUTJ5dzBRemxxajYxbm1uVVNnQXltdjZXNVdZdEFad01LS0lGaFZHWUVXRTdZRDZsRFdfWXR0U19lQlU?oc=5\nHáček: "
-  },
-  {
    "title": "Star 'glued' to phone, waiting for Liverpool deal to be confirmed",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY3ZBQk1fZUE2TGtvWU5YcDhwZ3RwbjV1TFJtMlVkTi1ZU1JvQTgyZC1qcktDVlVZbGpuaDlROUlEVW4tRExoSElRMV9QUzhNaHBManhRWDUxeHVZUkxRaXpQZ0tac3BCZUhTRUZTOEptN1dqazJkTGdJbnlZQkczQ2dSSm84ZEV0bktWbk5JVXFGN3JoNmJqQ3VZMDhZV2dNZENRdVFwb3lfTWNVOXlmUXd3?oc=5",
    "outlets": "Anfield Watch",
@@ -4799,13 +4783,29 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Spurs shuffle the mood music under De Zerbi and show the value of vibes | Jonathan Wilson\nZdroj: https://www.theguardian.com/football/2027/jan/02/spurs-shuffle-the-mood-music-under-de-zerbi-and-show-the-value-of-vibes\nHáček: "
+  },
+  {
+   "title": "Mrázová pomohla před rekordní návštěvou prvním gólem v sezoně k výhře Ottawy",
+   "url": "https://www.sport.cz/clanek/hokej-mrazova-pomohla-pred-rekordni-navstevou-prvnim-golem-v-sezone-k-vyhre-ottawy-5605275",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: česká",
+   "pub": "2027-01-02T21:29:13+01:00",
+   "found": "2027-01-02T20:30:33.502816+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mrázová pomohla před rekordní návštěvou prvním gólem v sezoně k výhře Ottawy\nZdroj: https://www.sport.cz/clanek/hokej-mrazova-pomohla-pred-rekordni-navstevou-prvnim-golem-v-sezone-k-vyhre-ottawy-5605275\nHáček: "
   }
  ],
- "updated": "2027-01-02T20:20:22.063060+00:00",
+ "updated": "2027-01-02T20:30:33.502816+00:00",
  "last_scan": {
-  "items": 281,
+  "items": 280,
   "stories": 62,
-  "new": 12,
+  "new": 10,
   "pushed": 0,
   "failed": [],
   "gemini": true
