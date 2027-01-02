@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Novoroční řežba o prvenství jako první vrchol MS: Češi brousí nože na Kanadu",
-   "url": "https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483755/novorocni-rezba-o-prvenstvi-jako-prvni-vrchol-ms-cesi-brousi-noze-na-kanadu.html",
-   "outlets": "iSport",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: reprezentace",
-   "pub": "2026-12-31T17:00:00+01:00",
-   "found": "2026-12-31T16:30:31.816596+00:00",
-   "age_found": 31,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Novoroční řežba o prvenství jako první vrchol MS: Češi brousí nože na Kanadu\nZdroj: https://isport.blesk.cz/clanek/hokej-reprezentace-ms-hokej-u20/483755/novorocni-rezba-o-prvenstvi-jako-prvni-vrchol-ms-cesi-brousi-noze-na-kanadu.html\nHáček: "
-  },
-  {
    "title": "Plzeň představila novou hvězdu. Přichází útočník Strelec, zřejmě nejdražší posila ligové historie",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdV9RRXQzaFdYSVVyMEtmOW9kU1F2ZDFEZk5XVnJ4OWVKal81emhXbWJJblE2NUZLbnBVcWotZW9OOW0zcUl4d3JQcGhTMW5ab2ZkdDBPT3REd2tBUGlCaGRpQTNOSmtYQ0NNUWhQaXE0dk56RnhBTEdadFBBS2doal8tcmFDWklPLXAwcmRSX3dBU0VURTFNdDJlTEpPZGtSc2lybnFkNEUtU00?oc=5",
    "outlets": "ČT sport",
@@ -4799,12 +4783,28 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool confirmed team news vs Coventry City as Bradley Barcola starts\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1c2WldicFFkV3kyNFZrMm1hRE84VDZzeEp1V2RmbndJOFlUZjlxcnJvMUdOMlpkX0JUYkUzTDZYeFVsWHJVd2hocXZtbGpNc2Qyc3RuMHgzRzQ3WGpkdThqaWFBODdpZW5BZ200Unh2Ti1Sc3ptVnExRFpNX0V3VEFkTTFnV3BnX0VFTWZQSUtWc0JBOUhJbEo5T0t6dVFfQy1rdER0UlJaQQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Kovacic Weighs Man City Exit as Akanji Reveals Haaland Role",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01dUNnUzdBbFp0TnhyaU82blhuUlNiNUtFekJLRzJIOFl0a1JlLUlZZ1FjSmRmdVNtTFR4U3pxWG1IMUR2Wmo3Y2xtRl9xX21zbTQ3Ym5qQmtKYlEwX2FuV2JBUW1DLXlMekdjeE5YVF8xV2ZfTWJSZlhLMFc?oc=5",
+   "outlets": "BeritaJejaring.co.id, Limapagi",
+   "sources": 2,
+   "score": 38,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Haaland",
+   "pub": "2027-01-02T14:24:37+00:00",
+   "found": "2027-01-02T14:30:29.874800+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kovacic Weighs Man City Exit as Akanji Reveals Haaland Role\nZdroj: https://news.google.com/rss/articles/CBMifEFVX3lxTE01dUNnUzdBbFp0TnhyaU82blhuUlNiNUtFekJLRzJIOFl0a1JlLUlZZ1FjSmRmdVNtTFR4U3pxWG1IMUR2Wmo3Y2xtRl9xX21zbTQ3Ym5qQmtKYlEwX2FuV2JBUW1DLXlMekdjeE5YVF8xV2ZfTWJSZlhLMFc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T14:20:22.755623+00:00",
+ "updated": "2027-01-02T14:30:29.874800+00:00",
  "last_scan": {
-  "items": 286,
-  "stories": 59,
+  "items": 283,
+  "stories": 58,
   "new": 7,
   "pushed": 0,
   "failed": [],
