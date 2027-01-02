@@ -4801,14 +4801,14 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Real Madrid not planning Mastantuono’s return to replace injured Endrick - Romano\nZdroj: https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmdUc2RfV3FySmtXdldkZ3RiN1BwSDhMWDFxWHpuYlVOYVQxeG5EVUE3bmVxWS1NUnFUc3owU1BjRGc0QkpBV043TFlrUW1iQnRURk5Qa3VuWGpQTDZBVFBjZkxOaG15NXhmV3NTb1lkc3NObzlNTjV0MVVIRzlBQTB2OUZzVzFKamdaX2RpYUkzMzNYRHhNVWRkeFY2WHhlN2VFU05nRjl1REVGM2lJX3R6T0ozcy1HN0HSAb8BQVVfeXFMUDBjb0pLbTA5aHVWYnhCZ2dmTl9ENkVUQVJaZnFTU3JmRThoSVJRdnkzdHNRaUtPYkZGOFV2ZVJYMmk0MjdWbWo4dENuNzNGWl9kZ2J0MFFpazVEeG5URE8xT19mQkhwa2lvb3JJbk5kUmd2ZHZWbFpmdjdsYTNIdHFmbXZKaDZxcm1STHRwTl9PRXVwOEtfZnpWbmoxbU03MWJXbG1MWENnc1VfRDJGaEZ4YnVDRmpkcmxQclRIdkk?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T08:00:47.685143+00:00",
+ "updated": "2027-01-02T08:10:23.392802+00:00",
  "last_scan": {
-  "items": 276,
-  "stories": 44,
-  "new": 9,
-  "pushed": 1,
+  "items": 265,
+  "stories": 39,
+  "new": 7,
+  "pushed": 0,
   "failed": [
-   "GN: fotbalová reprezentace (HTTPError)"
+   "GN: \"Fabrizio Romano\" (HTTPError)"
   ],
   "gemini": true
  }
