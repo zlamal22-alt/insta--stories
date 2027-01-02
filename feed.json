@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United, Tottenham Hotspur and Arsenal suffer major setback in pursuit of €35m Spanish striker\nZdroj: https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tQmRkaVZvV0YzWGZaNk94Ykh1Ym1WNzFpUU5aM2dIelJKOExNQ0FtRVJreDltay1SODRN?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T04:40:22.166537+00:00",
+ "updated": "2027-01-02T04:50:20.707944+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 25,
-  "new": 3,
+  "items": 250,
+  "stories": 26,
+  "new": 1,
   "pushed": 0,
   "failed": [],
   "gemini": true
