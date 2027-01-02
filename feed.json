@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Official bid submitted for Ipswich Town star – January decision to make",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFFXTWRSRHhPdXg3YjJsbjlKQ2tZRHJGMGJST0pqRGRpWVU1eF9ud2NVWEFaSzJCSF9HMG9meTFRN0o4dWVpenU0N05lTUtQTHlUNFFabkM5d3RhODlvZ2Focy1YZEthS3gzLTVpZ1dwTGZpSnVLWGx2UHFvSExHMWNtQ2lONkRQSHVVblREblVXaV9rUHFEUTZ1M2R2UQ?oc=5",
-   "outlets": "Sport Witness",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně",
-   "pub": "2026-12-31T10:09:51+00:00",
-   "found": "2026-12-31T10:20:28.298262+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official bid submitted for Ipswich Town star – January decision to make\nZdroj: https://news.google.com/rss/articles/CBMingFBVV95cUxNdFFXTWRSRHhPdXg3YjJsbjlKQ2tZRHJGMGJST0pqRGRpWVU1eF9ud2NVWEFaSzJCSF9HMG9meTFRN0o4dWVpenU0N05lTUtQTHlUNFFabkM5d3RhODlvZ2Focy1YZEthS3gzLTVpZ1dwTGZpSnVLWGx2UHFvSExHMWNtQ2lONkRQSHVVblREblVXaV9rUHFEUTZ1M2R2UQ?oc=5\nHáček: "
-  },
-  {
    "title": "Tottenham initiate talks for €30m transfer – Efforts beging to win auction",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaDZzQUo0VnNsNlRSSzdfU04xREN0S3ZXaXpBR3ByeVJuV0VEcWREaV9PMHhQYkQwc1h3MUswYUR1S25KSldnbnNFQmttWmgtbFZfR0ROMmloT2YyaS16MFdUT25vNnVsak9yMC04cld0eS1kUmhfNmRYcmlwT1d3VENrNllXWWItSGxsOUVxOHVaOUxmejdkeThGMm9ZakRNemc?oc=5",
    "outlets": "Sport Witness",
@@ -4799,13 +4783,29 @@
    "age_found": 2,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United, Tottenham Hotspur and Arsenal suffer major setback in pursuit of €35m Spanish striker\nZdroj: https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tQmRkaVZvV0YzWGZaNk94Ykh1Ym1WNzFpUU5aM2dIelJKOExNQ0FtRVJreDltay1SODRN?oc=5\nHáček: "
+  },
+  {
+   "title": "Češi vstupují do United Cupu. Proti Řecku spoléhají na osmnáctiletou naději, v akci bude i Lehečka",
+   "url": "https://www.sport.cz/clanek/tenis-cesi-vstupuji-do-united-cupu-proti-recku-spolehaji-na-osmnactiletou-nadeji-v-akci-bude-i-lehecka-5604547",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2027-01-02T06:00:00+01:00",
+   "found": "2027-01-02T05:00:37.538552+00:00",
+   "age_found": 1,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Češi vstupují do United Cupu. Proti Řecku spoléhají na osmnáctiletou naději, v akci bude i Lehečka\nZdroj: https://www.sport.cz/clanek/tenis-cesi-vstupuji-do-united-cupu-proti-recku-spolehaji-na-osmnactiletou-nadeji-v-akci-bude-i-lehecka-5604547\nHáček: "
   }
  ],
- "updated": "2027-01-02T04:50:20.707944+00:00",
+ "updated": "2027-01-02T05:00:37.538552+00:00",
  "last_scan": {
-  "items": 250,
-  "stories": 26,
-  "new": 1,
+  "items": 249,
+  "stories": 27,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
