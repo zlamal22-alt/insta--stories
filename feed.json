@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool confirmed team news vs Coventry City as Bradley Barcola starts\nZdroj: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1c2WldicFFkV3kyNFZrMm1hRE84VDZzeEp1V2RmbndJOFlUZjlxcnJvMUdOMlpkX0JUYkUzTDZYeFVsWHJVd2hocXZtbGpNc2Qyc3RuMHgzRzQ3WGpkdThqaWFBODdpZW5BZ200Unh2Ti1Sc3ptVnExRFpNX0V3VEFkTTFnV3BnX0VFTWZQSUtWc0JBOUhJbEo5T0t6dVFfQy1rdER0UlJaQQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T14:00:39.648532+00:00",
+ "updated": "2027-01-02T14:10:20.936554+00:00",
  "last_scan": {
-  "items": 283,
-  "stories": 56,
-  "new": 11,
+  "items": 290,
+  "stories": 63,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
