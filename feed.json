@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Matěj Kovář proposes in Maldives after Czech World Cup heroics: \"27/12/2026\"",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xUGlyRDhmTTVGVEgtaXJXV0NSVG00bGg0SDBYY2lKcy14T2RKUWZQRC1HeFpXcjM1YW9hek5GV0VtQnZXZ1lOZ1kxelJuNkk?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 56,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "ČESKÝ HRDINA UDĚLAL ŽIVOTNÍ KROK!",
-   "why": "Reprezentační gólman Kovář a jeho zásnuby jsou ideální lifestylový obsah s českou stopou.",
-   "pub": "2026-12-31T09:48:00+00:00",
-   "found": "2026-12-31T10:10:21.920832+00:00",
-   "age_found": 22,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Matěj Kovář proposes in Maldives after Czech World Cup heroics: \"27/12/2026\"\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xUGlyRDhmTTVGVEgtaXJXV0NSVG00bGg0SDBYY2lKcy14T2RKUWZQRC1HeFpXcjM1YW9hek5GV0VtQnZXZ1lOZ1kxelJuNkk?oc=5\nHáček: ČESKÝ HRDINA UDĚLAL ŽIVOTNÍ KROK!"
-  },
-  {
    "title": "Maguire penalty award at Arsenal was incorrect - panel",
    "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
    "outlets": "BBC Sport",
@@ -4799,13 +4783,29 @@
    "age_found": 59,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Milan Djuric signs for Bristol City\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGlHbkhwd0ducFZBOEk5RXU4V2JFUm9XZ3RTSFBPXzN4dTN4SUEwUGljWkhSX21WU1hiSUVIb3NqZmtnaGxzNjYzX0FfZlp3R016dTR1TmpmdGYybzhoSk52N2NxMkdfaEZEMHE3WjBEMW5tLVlBVGNIRWFSbTkwcnNyTlhsbDk4NWFIYzkwdklxN2VSbXdUSXJvcU4?oc=5\nHáček: "
+  },
+  {
+   "title": "Český novinář zavzpomínal na fotbal v 90. letech. Rozhodčí měl dostávat 100 tisíc korun jen za to, aby pískal férově",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9laHg3YndYNFpPaWpNX2V2WjRyaGM5LWF5aHRfT2t2bm1EQnNtYWVtMDlFOFNJQS0xd04wWGpNVU81SEVna0dkYUUwM0dhRjlQYTJLVUstdjVGeHZkWlNqZGxkbUJCUzZaeUhFU1dDOWVjNm5XQ0JBMWFB?oc=5",
+   "outlets": "TVGURU.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: český",
+   "pub": "2027-01-02T04:16:21+00:00",
+   "found": "2027-01-02T04:20:22.796559+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český novinář zavzpomínal na fotbal v 90. letech. Rozhodčí měl dostávat 100 tisíc korun jen za to, aby pískal férově\nZdroj: https://news.google.com/rss/articles/CBMiekFVX3lxTE9laHg3YndYNFpPaWpNX2V2WjRyaGM5LWF5aHRfT2t2bm1EQnNtYWVtMDlFOFNJQS0xd04wWGpNVU81SEVna0dkYUUwM0dhRjlQYTJLVUstdjVGeHZkWlNqZGxkbUJCUzZaeUhFU1dDOWVjNm5XQ0JBMWFB?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T04:10:23.729086+00:00",
+ "updated": "2027-01-02T04:20:22.796559+00:00",
  "last_scan": {
-  "items": 247,
-  "stories": 22,
-  "new": 7,
+  "items": 254,
+  "stories": 27,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
