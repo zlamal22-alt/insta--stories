@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Český kapitán se těší na nepřátelské prostředí",
-   "url": "https://www.sport.cz/clanek/hokej-u20-ms-fajn-pocit-ze-kanade-lezime-v-zaludku-usmiva-se-cesky-kapitan-5604352",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: český",
-   "pub": "2026-12-31T10:55:13+01:00",
-   "found": "2026-12-31T10:30:36.162452+00:00",
-   "age_found": 35,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český kapitán se těší na nepřátelské prostředí\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-fajn-pocit-ze-kanade-lezime-v-zaludku-usmiva-se-cesky-kapitan-5604352\nHáček: "
-  },
-  {
-   "title": "Sparta má v boji o Baja novou konkurenci z Francie. Hráče lákají i celky z MLS",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHgyVWtreHpzX3RTMjZSUjJvYmxHT0RiX1I2OVVxS010NlZia3RmR2tGZENHOE01RmliZy1zc1lVVWR1aGN4dUdfUGIxOHhCWG9wczNIelJyTHByZWZ5emcyMEVSWDdMdXFEemJ1TDY3bGRRM044cS1LeUJPOUdpYXhlN1JqbTl4czh3cXI5UnpqZzU0REpNZ2VvLWlCSUE?oc=5",
-   "outlets": "Ruik",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Sparta",
-   "pub": "2026-12-31T09:46:00+00:00",
-   "found": "2026-12-31T10:30:36.162452+00:00",
-   "age_found": 45,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sparta má v boji o Baja novou konkurenci z Francie. Hráče lákají i celky z MLS\nZdroj: https://news.google.com/rss/articles/CBMinwFBVV95cUxNbHgyVWtreHpzX3RTMjZSUjJvYmxHT0RiX1I2OVVxS010NlZia3RmR2tGZENHOE01RmliZy1zc1lVVWR1aGN4dUdfUGIxOHhCWG9wczNIelJyTHByZWZ5emcyMEVSWDdMdXFEemJ1TDY3bGRRM044cS1LeUJPOUdpYXhlN1JqbTl4czh3cXI5UnpqZzU0REpNZ2VvLWlCSUE?oc=5\nHáček: "
-  },
-  {
    "title": "Šustr potvrdil konec na lavičce Dukly. Vedení jej odvolalo po telefonu",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0VKNy1SMk1UZHdIYWVjR3AzUm1ibkhqNDJDZllzdWpiNHp3dXRCSmo0OGUtYTJLM0Z3NElZanl0azJqVklHTUtLakxocFJfd1liQ0NzV1V2UW5VWUxsMmM3a19lX2VFUV9Tc0YxQmF4LXFUQkhSTlc2VU9zWm1BU1lacHpzYTlqSmpMQ3RENXZpeG5LeEgyb2w0M2FoanlKd3VoYUpKUFRhYU9r?oc=5",
    "outlets": "TN.cz",
@@ -4799,13 +4767,45 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Richarlison joins Trabzonspor as club builds a star-studded squad\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxOdjJvVHRmcXZJMk9RR0lLdkxhV1RXWGh2Z3N5NFQ2WUt4VEdiX0g1WXNRell3UnNwT0Q2LTA4NHF0enRrVXYxQmZaaUUxZXE2Y29lTk1OS0toeWdOeDMxbkc4em5Ca1llVnhaY3drQjNBcDQ3V1I5OXlVcXJFbURhVFpRQlZ1NXV1bUU3dHYxQXZXUldHWGw3V2FteTF1NEMyRVVSM1lVc01DUldZZEVQcFpB?oc=5\nHáček: "
+  },
+  {
+   "title": "Arsenal tipped to sign Vinicius Junior from Real Madrid on shock 'loan' deal - 'I think they'll get him...'",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUQyVGtBSnVDX1RCRjlOWTBuUFNIcWhabmZwazZoZHA4Y1gtcUdEdmVDWmR2RjQwTTVDYUJaVEZVa1VoUUszRW43OTAwQnRsdm5rT2E0bWpKSEN2SHNONm1SVGt3Yk9ZUzU4RmVxdWEzV1V6U09IdGliX1ZYS21rbGRJVUZYZ3NQMlgxSHhCT1Npc3Qyd19VUUxkRnE5LTg4eW5BVw?oc=5",
+   "outlets": "TEAMtalk",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Real Madrid, Arsenal",
+   "pub": "2027-01-02T06:04:21+00:00",
+   "found": "2027-01-02T06:10:34.769784+00:00",
+   "age_found": 6,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal tipped to sign Vinicius Junior from Real Madrid on shock 'loan' deal - 'I think they'll get him...'\nZdroj: https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUQyVGtBSnVDX1RCRjlOWTBuUFNIcWhabmZwazZoZHA4Y1gtcUdEdmVDWmR2RjQwTTVDYUJaVEZVa1VoUUszRW43OTAwQnRsdm5rT2E0bWpKSEN2SHNONm1SVGt3Yk9ZUzU4RmVxdWEzV1V6U09IdGliX1ZYS21rbGRJVUZYZ3NQMlgxSHhCT1Npc3Qyd19VUUxkRnE5LTg4eW5BVw?oc=5\nHáček: "
+  },
+  {
+   "title": "Liverpool inching closer to Alisson Becker contract agreement as talks progress",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNC1NUHdWZlVacVFWYzRSNkxQT2dta2lWT1NZNHhfcjRSTmFJNEtpYmNuVWN3LXhiYVdXNl9XMVlzaDdPU1ZrVDJNMjVRbWFvU3NxX3J4RzZDNTF4dVNNQlR1NHpSTXpSZ1h2TWY0VWtTdXU1alV1M0Fia2NITG5HNTNlUDRvS0VHaDJ5MXBuTVlubU90d054cE11TFhibXdxbWxYaF96amFTam1jUlJGdktEbFVOOUNpdzRiZGJfajRCNE9veHVBU0VpSQ?oc=5",
+   "outlets": "TheHardTackle.com",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Liverpool",
+   "pub": "2027-01-02T06:06:09+00:00",
+   "found": "2027-01-02T06:10:34.769784+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool inching closer to Alisson Becker contract agreement as talks progress\nZdroj: https://news.google.com/rss/articles/CBMiywFBVV95cUxQNC1NUHdWZlVacVFWYzRSNkxQT2dta2lWT1NZNHhfcjRSTmFJNEtpYmNuVWN3LXhiYVdXNl9XMVlzaDdPU1ZrVDJNMjVRbWFvU3NxX3J4RzZDNTF4dVNNQlR1NHpSTXpSZ1h2TWY0VWtTdXU1alV1M0Fia2NITG5HNTNlUDRvS0VHaDJ5MXBuTVlubU90d054cE11TFhibXdxbWxYaF96amFTam1jUlJGdktEbFVOOUNpdzRiZGJfajRCNE9veHVBU0VpSQ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T06:00:48.960276+00:00",
+ "updated": "2027-01-02T06:10:34.769784+00:00",
  "last_scan": {
-  "items": 247,
-  "stories": 20,
-  "new": 4,
+  "items": 251,
+  "stories": 25,
+  "new": 6,
   "pushed": 0,
   "failed": [],
   "gemini": true
