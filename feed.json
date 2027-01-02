@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Thibaut Courtois suffers new injury: around three weeks out",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUF9BX1g0Mkk5ejFsVUJ6X3p6QkJZRUZSUUc3MHZCSUx6SGtjeFVLekZHb2ltSlRlQkI3TTB1bDNOaUlwTWV2RkF2aXMzM1dvV0cyZ1dMYU5PdVhmVVZJWEtKMWt1VzhhLTNVT0R2UEU3U1pvX0ZkbXNzazM3RTVLYUJKa1FlQ0tyYi00UGJjTlY0aTM5SXVtWDVPenBodkxFelFr?oc=5",
-   "outlets": "Tu Futbolero",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury",
-   "pub": "2026-12-31T12:32:39+00:00",
-   "found": "2026-12-31T12:40:26.286853+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Thibaut Courtois suffers new injury: around three weeks out\nZdroj: https://news.google.com/rss/articles/CBMiowFBVV95cUxQUF9BX1g0Mkk5ejFsVUJ6X3p6QkJZRUZSUUc3MHZCSUx6SGtjeFVLekZHb2ltSlRlQkI3TTB1bDNOaUlwTWV2RkF2aXMzM1dvV0cyZ1dMYU5PdVhmVVZJWEtKMWt1VzhhLTNVT0R2UEU3U1pvX0ZkbXNzazM3RTVLYUJKa1FlQ0tyYi00UGJjTlY0aTM5SXVtWDVPenBodkxFelFr?oc=5\nHáček: "
-  },
-  {
-   "title": "Done deal: Roma have agreement to send Dovbyk to Valencia",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVhOU0Q2ZGx5UWNTQXd5eHFrM1U2bFhhRHFpYmxQRnNBUFRidkJnSVBLTmd6clh0X3YtNzNXb2dxLTFMeURRSUh6ckNRa1kyMlpkTXZRaHUxa3QwR2FWaFBZVUJLUXpqcm5lZzl2X2xYdzhRNXBvVlQyY2lNdEpIUTV4Q3VPOXpkWmZmX1hn?oc=5",
-   "outlets": "Yahoo Sports",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně",
-   "pub": "2026-12-31T12:21:00+00:00",
-   "found": "2026-12-31T12:40:26.286853+00:00",
-   "age_found": 19,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Done deal: Roma have agreement to send Dovbyk to Valencia\nZdroj: https://news.google.com/rss/articles/CBMijgFBVV95cUxQdVhOU0Q2ZGx5UWNTQXd5eHFrM1U2bFhhRHFpYmxQRnNBUFRidkJnSVBLTmd6clh0X3YtNzNXb2dxLTFMeURRSUh6ckNRa1kyMlpkTXZRaHUxa3QwR2FWaFBZVUJLUXpqcm5lZzl2X2xYdzhRNXBvVlQyY2lNdEpIUTV4Q3VPOXpkWmZmX1hn?oc=5\nHáček: "
-  },
-  {
    "title": "How Pochettino has reawakened Man Utd's difference-makers",
    "url": "https://www.skysports.com/football/news/12040/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
    "outlets": "Sky Sports",
@@ -4799,13 +4767,45 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano confirms Tottenham seal Piero Ausilio deal after 28 years at Inter\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtZTNIaWkwMThwVDhBWjE2VW1INGRNYUxkWFFpYUhDRFBLU3IyQVpiVWpWd2gxUENRMmR1VzBJTlBmQXphbDVHWlhmcnBMdUE?oc=5\nHáček: "
+  },
+  {
+   "title": "Hořký návrat Krejčího po zranění: prohra a potyčka, pak vyrazil s Trippierem na šipky",
+   "url": "https://isport.blesk.cz/clanek/fotbal-zahranici-ostatni-ligy/483809/horky-navrat-krejciho-po-zraneni-dalsi-porazka-wolves-a-potycka-po-zapase.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 69,
+   "fmt": "reel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, zranění, český úhel: Krejčí",
+   "pub": "2027-01-02T10:50:00+01:00",
+   "found": "2027-01-02T10:00:35.317263+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Hořký návrat Krejčího po zranění: prohra a potyčka, pak vyrazil s Trippierem na šipky\nZdroj: https://isport.blesk.cz/clanek/fotbal-zahranici-ostatni-ligy/483809/horky-navrat-krejciho-po-zraneni-dalsi-porazka-wolves-a-potycka-po-zapase.html\nHáček: "
+  },
+  {
+   "title": "Chelsea take €50m Garnacho gamble as Roma move stalls",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1ZXY0ZvcUVDWklfVVVUdWRHNllpYTBUTV9MU1lsNUx2bk5QZndrOTV5ZGFvTEFyUFRKTm42NTU4Zk9pS01xSEsxTjEwYmNFOUtBRVFoeTAzeEJlTnJZS1hIelpKanktNnRSM213cnVpT21jb3FjTEtVWFNxdFo4c2puTmpZNEx1ODVDWEdPZHJ6S3FmOURzd1RieFJDMmJRbGIyb1NPOTRJSS0yWENQT09KVU5sTDBjQ1FxczQ1SkhTQ1ZzSmlSMzBfbnA?oc=5",
+   "outlets": "www.footballtransfers.com",
+   "sources": 1,
+   "score": 40,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, velká částka, Chelsea",
+   "pub": "2027-01-02T09:54:00+00:00",
+   "found": "2027-01-02T10:00:35.317263+00:00",
+   "age_found": 7,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chelsea take €50m Garnacho gamble as Roma move stalls\nZdroj: https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1ZXY0ZvcUVDWklfVVVUdWRHNllpYTBUTV9MU1lsNUx2bk5QZndrOTV5ZGFvTEFyUFRKTm42NTU4Zk9pS01xSEsxTjEwYmNFOUtBRVFoeTAzeEJlTnJZS1hIelpKanktNnRSM213cnVpT21jb3FjTEtVWFNxdFo4c2puTmpZNEx1ODVDWEdPZHJ6S3FmOURzd1RieFJDMmJRbGIyb1NPOTRJSS0yWENQT09KVU5sTDBjQ1FxczQ1SkhTQ1ZzSmlSMzBfbnA?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T09:50:22.470726+00:00",
+ "updated": "2027-01-02T10:00:35.317263+00:00",
  "last_scan": {
-  "items": 280,
-  "stories": 49,
-  "new": 10,
+  "items": 279,
+  "stories": 51,
+  "new": 7,
   "pushed": 0,
   "failed": [],
   "gemini": true
