@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Liverpool to launch formal offer after €70m star agrees to join in January",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGRzamtjcktvMlBZNnB3TWpINlpIOWZsVFhIUVQ5V3NrVzhUbDhlSXlpbGhFMkVuMTI1SG9FRmVQenNzb0p5bWFrbVVveXowM2syampORW9mWjhRUm9sZVpzZDlmdWRRUGpaOVBsSUM3eFZ5WUtvQmFncnB0eHhKUGRQVW9YaHlqUUp3TGUxVW4tVi1aSVNCMmFn?oc=5",
-   "outlets": "Football365",
-   "sources": 1,
-   "score": 52,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, velká částka, Liverpool",
-   "pub": "2026-12-31T10:28:20+00:00",
-   "found": "2026-12-31T10:30:36.162452+00:00",
-   "age_found": 2,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Liverpool to launch formal offer after €70m star agrees to join in January\nZdroj: https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGRzamtjcktvMlBZNnB3TWpINlpIOWZsVFhIUVQ5V3NrVzhUbDhlSXlpbGhFMkVuMTI1SG9FRmVQenNzb0p5bWFrbVVveXowM2syampORW9mWjhRUm9sZVpzZDlmdWRRUGpaOVBsSUM3eFZ5WUtvQmFncnB0eHhKUGRQVW9YaHlqUUp3TGUxVW4tVi1aSVNCMmFn?oc=5\nHáček: "
-  },
-  {
    "title": "Český kapitán se těší na nepřátelské prostředí",
    "url": "https://www.sport.cz/clanek/hokej-u20-ms-fajn-pocit-ze-kanade-lezime-v-zaludku-usmiva-se-cesky-kapitan-5604352",
    "outlets": "Sport.cz",
@@ -4799,12 +4783,28 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Moták v Kanadě vypomáhá dvacítce a objíždí zápasy NHL: Snažíme se, aby kluci viděli náš zájem\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-motak-v-kanade-vypomaha-dvacitce-a-objizdi-zapasy-nhl-snazime-se-aby-kluci-videli-nas-zajem-5604587\nHáček: "
+  },
+  {
+   "title": "Official: Richarlison joins Trabzonspor as club builds a star-studded squad",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdjJvVHRmcXZJMk9RR0lLdkxhV1RXWGh2Z3N5NFQ2WUt4VEdiX0g1WXNRell3UnNwT0Q2LTA4NHF0enRrVXYxQmZaaUUxZXE2Y29lTk1OS0toeWdOeDMxbkc4em5Ca1llVnhaY3drQjNBcDQ3V1I5OXlVcXJFbURhVFpRQlZ1NXV1bUU3dHYxQXZXUldHWGw3V2FteTF1NEMyRVVSM1lVc01DUldZZEVQcFpB?oc=5",
+   "outlets": "Zamin.uz",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2027-01-02T05:46:00+00:00",
+   "found": "2027-01-02T06:00:48.960276+00:00",
+   "age_found": 15,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official: Richarlison joins Trabzonspor as club builds a star-studded squad\nZdroj: https://news.google.com/rss/articles/CBMisgFBVV95cUxOdjJvVHRmcXZJMk9RR0lLdkxhV1RXWGh2Z3N5NFQ2WUt4VEdiX0g1WXNRell3UnNwT0Q2LTA4NHF0enRrVXYxQmZaaUUxZXE2Y29lTk1OS0toeWdOeDMxbkc4em5Ca1llVnhaY3drQjNBcDQ3V1I5OXlVcXJFbURhVFpRQlZ1NXV1bUU3dHYxQXZXUldHWGw3V2FteTF1NEMyRVVSM1lVc01DUldZZEVQcFpB?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T05:50:38.219015+00:00",
+ "updated": "2027-01-02T06:00:48.960276+00:00",
  "last_scan": {
-  "items": 256,
-  "stories": 25,
+  "items": 247,
+  "stories": 20,
   "new": 4,
   "pushed": 0,
   "failed": [],
