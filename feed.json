@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Mahmudu Bajo joins Sparta Prague from Red Star",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3pNZ2M4SGNLc3F0OXNIaXN6WjRFV0FoVEczYi15SGJaU0ZGbzV4aVNMVVpwVzNnbVVDLUZNYXIyQmJic3RjS0c2enlyTW9zSUdRbU9FTzZ1R1U5Y09VTTdzY2ZpYzQwYVBvTjd3V0lNMWJuZ0ZwekJSZmhQWDB5ZWR2Tk1wT0k5ZDJMZDNLTk5kSGlKNWZEbGQ1ZWtkTkNqWEtfVEEzS25qUmc2LWpaZlk2RE9jZUU?oc=5",
-   "outlets": "KarloBag.eu",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Sparta",
-   "pub": "2027-01-01T04:09:46+00:00",
-   "found": "2027-01-01T04:20:20.536522+00:00",
-   "age_found": 11,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Mahmudu Bajo joins Sparta Prague from Red Star\nZdroj: https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3pNZ2M4SGNLc3F0OXNIaXN6WjRFV0FoVEczYi15SGJaU0ZGbzV4aVNMVVpwVzNnbVVDLUZNYXIyQmJic3RjS0c2enlyTW9zSUdRbU9FTzZ1R1U5Y09VTTdzY2ZpYzQwYVBvTjd3V0lNMWJuZ0ZwekJSZmhQWDB5ZWR2Tk1wT0k5ZDJMZDNLTk5kSGlKNWZEbGQ1ZWtkTkNqWEtfVEEzS25qUmc2LWpaZlk2RE9jZUU?oc=5\nHáček: "
-  },
-  {
    "title": "Smrt nejlepšího kamaráda hokejisty Fleka: Nečekané rozhodnutí o pohřbu",
    "url": "https://isport.blesk.cz/clanek/blesk-sport/483753/smrt-nejlepsiho-kamarada-hokejisty-fleka-necekane-rozhodnuti-o-pohrbu.html",
    "outlets": "iSport",
@@ -4799,12 +4783,28 @@
    "age_found": 20,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Velká rána pro Spartu, na měsíce přišla o brankářskou jedničku! Surovčík je po operaci\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483824/velka-rana-pro-spartu-na-mesice-prisla-o-brankarskou-jednicku-surovcik-je-po-operaci.html\nHáček: "
+  },
+  {
+   "title": "Chido Obi returns to Manchester United after Willem II loan ends early, The Athletic reports",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13bDV3LXdSZWFLNk12SllCOG1PUW1XdXRoelhPVHZWTFprZVlpTmZVYWo2MEc1SzRYaTRYM25HZWRCM3dub0VJ?oc=5",
+   "outlets": "Digg",
+   "sources": 1,
+   "score": 42,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, The Athletic",
+   "pub": "2027-01-02T19:11:53+00:00",
+   "found": "2027-01-02T19:20:21.327379+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Chido Obi returns to Manchester United after Willem II loan ends early, The Athletic reports\nZdroj: https://news.google.com/rss/articles/CBMiR0FVX3lxTE13bDV3LXdSZWFLNk12SllCOG1PUW1XdXRoelhPVHZWTFprZVlpTmZVYWo2MEc1SzRYaTRYM25HZWRCM3dub0VJ?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T19:10:25.902266+00:00",
+ "updated": "2027-01-02T19:20:21.327379+00:00",
  "last_scan": {
-  "items": 288,
-  "stories": 69,
+  "items": 287,
+  "stories": 68,
   "new": 12,
   "pushed": 0,
   "failed": [],
