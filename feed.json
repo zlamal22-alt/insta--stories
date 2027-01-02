@@ -4801,24 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sestavy AEL vs Pafos FC: novinky v kádru a zranění | 1. divize (Kypr)\nZdroj: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRVlVKb3I5U0l5RFNaNFRBdXpsVmVGX0t2TWpYTWo0ZklaNnpwY0xEbHE5MGpJYXlYWVd4bm43R196TU1hcTk4QWQxaEUtbUZ5OVpuNG9R?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T02:40:32.659792+00:00",
+ "updated": "2027-01-02T02:50:26.588970+00:00",
  "last_scan": {
-  "items": 223,
-  "stories": 0,
-  "new": 0,
+  "items": 258,
+  "stories": 26,
+  "new": 10,
   "pushed": 0,
-  "failed": [
-   "GN: \"Fabrizio Romano\" (HTTPError)",
-   "GN: \"here we go\" football (HTTPError)",
-   "GN: \"David Ornstein\" (HTTPError)",
-   "GN: \"Florian Plettenberg\" (HTTPError)",
-   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
-   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
-   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
-   "GN: football transfer official (HTTPError)",
-   "GN: manager sacked football (HTTPError)",
-   "GN: fotbal přestup (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
