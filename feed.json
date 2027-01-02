@@ -4801,13 +4801,24 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official! Lamine Yamal is back: Barcelona receive a major boost ahead of the Catalan derby\nZdroj: https://news.google.com/rss/articles/CBMiugFBVV95cUxNakUwVUQ5S0g0RTJ6V2VVN09PdWVjc2F4RjhlNU5PdVpEOUJBU3kyQUtwZUVBaXpvTFlsMlVaOU5RMk9fNTJ5WlZPWmc1STdGZjd0ajl1QnBEc0M2RnR5engwT1BBaDcwRGdMZE5KOEthSGhaalBwbUJKNnlqdzc1WWlKbldwV3g3RHdJTndoZDA2MTFwM09HbzhhNEJUUEZmUFhtS3ViOS1zNEV5N1NyckNqLVVrNDV4aGc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T13:00:36.456365+00:00",
+ "updated": "2027-01-02T13:10:37.975495+00:00",
  "last_scan": {
-  "items": 287,
-  "stories": 55,
-  "new": 8,
+  "items": 223,
+  "stories": 10,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: \"Fabrizio Romano\" (HTTPError)",
+   "GN: \"here we go\" football (HTTPError)",
+   "GN: \"David Ornstein\" (HTTPError)",
+   "GN: \"Florian Plettenberg\" (HTTPError)",
+   "GN: \"Matteo Moretto\" OR \"Gianluca Di Marzio\" (HTTPError)",
+   "GN: \"Ben Jacobs\" OR \"Sami Mokbel\" OR \"Simon Stone\" (HTTPError)",
+   "GN: \"Paco González\" OR \"Cadena SER\" OR \"COPE\" Real Madrid (HTTPError)",
+   "GN: football transfer official (HTTPError)",
+   "GN: manager sacked football (HTTPError)",
+   "GN: fotbal přestup (HTTPError)"
+  ],
   "gemini": true
  }
 }
