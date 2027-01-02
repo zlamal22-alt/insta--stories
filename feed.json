@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Sestavy AEL vs Pafos FC: novinky v kádru a zranění | 1. divize (Kypr)\nZdroj: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRVlVKb3I5U0l5RFNaNFRBdXpsVmVGX0t2TWpYTWo0ZklaNnpwY0xEbHE5MGpJYXlYWVd4bm43R196TU1hcTk4QWQxaEUtbUZ5OVpuNG9R?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T02:20:21.850961+00:00",
+ "updated": "2027-01-02T02:30:38.483117+00:00",
  "last_scan": {
-  "items": 252,
-  "stories": 25,
-  "new": 3,
+  "items": 254,
+  "stories": 22,
+  "new": 2,
   "pushed": 0,
   "failed": [],
   "gemini": true
