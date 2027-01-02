@@ -1,38 +1,6 @@
 {
  "items": [
   {
-   "title": "Hyský neví, kde bude trénovat. Na nabídky stále čeká, konec v Plzni už překousl",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkVpQ3cwdGZpNmxuSTN6anBwa2FMemk4Z0MyY1hjZHFGZG4zcWEzMlBrbjVmODl3bGh0c1NfbFkyNFdjUHlDY0hGOTRNX2EtU0JKZ0wwYWdIekZsZXN4NkkzTTJ3QVhMYndmLTNYaF9FeC00b1hwSjZkTzk3QnBQUm1HOTRpbnNUQmpMbTB3b1RBUzJKQ2JndWFJalBxbEJ2S2F3YnUtTjNuekJLa2c4bEZNcDNsSFpKR3lIVFIyZw?oc=5",
-   "outlets": "iDNES.cz",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, konec",
-   "pub": "2026-12-31T14:41:00+00:00",
-   "found": "2026-12-31T14:50:26.664597+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Hyský neví, kde bude trénovat. Na nabídky stále čeká, konec v Plzni už překousl\nZdroj: https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkVpQ3cwdGZpNmxuSTN6anBwa2FMemk4Z0MyY1hjZHFGZG4zcWEzMlBrbjVmODl3bGh0c1NfbFkyNFdjUHlDY0hGOTRNX2EtU0JKZ0wwYWdIekZsZXN4NkkzTTJ3QVhMYndmLTNYaF9FeC00b1hwSjZkTzk3QnBQUm1HOTRpbnNUQmpMbTB3b1RBUzJKQ2JndWFJalBxbEJ2S2F3YnUtTjNuekJLa2c4bEZNcDNsSFpKR3lIVFIyZw?oc=5\nHáček: "
-  },
-  {
-   "title": "Inter eye Robin Le Normand as John Stones replacement, but only if he leaves first",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vZEw3d0t6RWQ1aVEwQjUxM3VwU3lvZDlTNXlMdEpzRGlGWnFhWVo5eFoyaDB1TjRhMEZjdmhNSmRtOXVPWnppX0swOUlFTEU?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 42,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "leaves, Inter",
-   "pub": "2026-12-31T14:20:00+00:00",
-   "found": "2026-12-31T14:50:26.664597+00:00",
-   "age_found": 30,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Inter eye Robin Le Normand as John Stones replacement, but only if he leaves first\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vZEw3d0t6RWQ1aVEwQjUxM3VwU3lvZDlTNXlMdEpzRGlGWnFhWVo5eFoyaDB1TjRhMEZjdmhNSmRtOXVPWnppX0swOUlFTEU?oc=5\nHáček: "
-  },
-  {
    "title": "Man Utd Transfer Rumour: Pochettino Targets Real Madrid Defender Antonio Rudiger but Madrid Refuse to Allow January Exit",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQ2xKSEIxLUtsTk9JOGE2T2gzOGxYd0pCa015MTFldklaUllfclBRWTJMT0F4S0ZnZ3Q1SFAwMVNpVG5KSlh3SkdJRHl4WWlRZjV0dE1lbzB3YUxFVWJxUU1sVDd0RHNwSWJQVHh1bmZMQzZnUlBJMmF2UF9oTUpmSC1R?oc=5",
    "outlets": "Dave.Sport",
@@ -4799,14 +4767,46 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poslední Ipswich zkusí spasit hvězdný trenér Benítez\nZdroj: https://www.sport.cz/clanek/fotbal-premier-league-posledni-ipswich-zkusi-spasit-hvezdny-trener-benitez-5605041\nHáček: ŠOKUJÍCÍ NÁVRAT DO PREMIER LEAGUE!"
+  },
+  {
+   "title": "Romano: Liverpool close to Alisson 'here we go' as Hull City launch bid for Harvey Elliott",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wa1IxVnNaLWtrb0Q1MnZ2MmZzOXBmTFgyLWYxSUdhbWh3YWp6bF95ZERvcWp2MmVxUTR0dVJMY3RncHJUVC1Ec0xVU2NBTHc?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 79,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "here we go, Liverpool, Romano",
+   "pub": "2027-01-02T11:52:00+00:00",
+   "found": "2027-01-02T12:10:23.317535+00:00",
+   "age_found": 18,
+   "pushed": true,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano: Liverpool close to Alisson 'here we go' as Hull City launch bid for Harvey Elliott\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wa1IxVnNaLWtrb0Q1MnZ2MmZzOXBmTFgyLWYxSUdhbWh3YWp6bF95ZERvcWp2MmVxUTR0dVJMY3RncHJUVC1Ec0xVU2NBTHc?oc=5\nHáček: "
+  },
+  {
+   "title": "Manchester United suffer Bruno Fernandes contract talks blow",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2FKc05ZRTNGcjRBcUViZjFjZ2JjdlNOQ2JPUklXRjJUNnZPTXNTWkJQcm0yU1FNbDZ0NXJsSHJjMXFhU25uQi14bmRRcDZtREoyTy1EU0ctR1N3elFtNDBvRGJBenRJLXcyWHFnXzJ4cmRXYUx1bzhfelhIaVp1TFFiR295V1B2OHFRU2JSakpoWmxXV0hqa0VnYw?oc=5",
+   "outlets": "Read Man Utd",
+   "sources": 1,
+   "score": 50,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, Manchester United, Man Utd",
+   "pub": "2027-01-02T12:00:00+00:00",
+   "found": "2027-01-02T12:10:23.317535+00:00",
+   "age_found": 10,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Manchester United suffer Bruno Fernandes contract talks blow\nZdroj: https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2FKc05ZRTNGcjRBcUViZjFjZ2JjdlNOQ2JPUklXRjJUNnZPTXNTWkJQcm0yU1FNbDZ0NXJsSHJjMXFhU25uQi14bmRRcDZtREoyTy1EU0ctR1N3elFtNDBvRGJBenRJLXcyWHFnXzJ4cmRXYUx1bzhfelhIaVp1TFFiR295V1B2OHFRU2JSakpoWmxXV0hqa0VnYw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T12:00:35.299655+00:00",
+ "updated": "2027-01-02T12:10:23.317535+00:00",
  "last_scan": {
-  "items": 300,
-  "stories": 71,
-  "new": 12,
-  "pushed": 0,
+  "items": 305,
+  "stories": 72,
+  "new": 11,
+  "pushed": 1,
   "failed": [],
   "gemini": true
  }
