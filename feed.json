@@ -4801,15 +4801,13 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: CONFIRMED: Milan Djuric signs for Bristol City\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGlHbkhwd0ducFZBOEk5RXU4V2JFUm9XZ3RTSFBPXzN4dTN4SUEwUGljWkhSX21WU1hiSUVIb3NqZmtnaGxzNjYzX0FfZlp3R016dTR1TmpmdGYybzhoSk52N2NxMkdfaEZEMHE3WjBEMW5tLVlBVGNIRWFSbTkwcnNyTlhsbDk4NWFIYzkwdklxN2VSbXdUSXJvcU4?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T03:40:19.894426+00:00",
+ "updated": "2027-01-02T03:50:22.589805+00:00",
  "last_scan": {
-  "items": 248,
-  "stories": 19,
+  "items": 246,
+  "stories": 18,
   "new": 2,
   "pushed": 0,
-  "failed": [
-   "GN: \"David Ornstein\" (HTTPError)"
-  ],
+  "failed": [],
   "gemini": true
  }
 }
