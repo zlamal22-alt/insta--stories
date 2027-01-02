@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "MADE IN ENGLAND: Součka si váží víc v Anglii než v Česku. Kinský může mít na top klub",
-   "url": "https://www.sport.cz/clanek/nazory-komentare-made-in-england-soucka-si-vazi-vic-v-anglii-nez-v-cesku-kinsky-muze-mit-na-top-klub-5604375",
-   "outlets": "Sport.cz",
-   "sources": 1,
-   "score": 47,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "čerstvé, český úhel: Souček",
-   "pub": "2026-12-31T14:10:17+01:00",
-   "found": "2026-12-31T13:10:26.729575+00:00",
-   "age_found": 0,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: MADE IN ENGLAND: Součka si váží víc v Anglii než v Česku. Kinský může mít na top klub\nZdroj: https://www.sport.cz/clanek/nazory-komentare-made-in-england-soucka-si-vazi-vic-v-anglii-nez-v-cesku-kinsky-muze-mit-na-top-klub-5604375\nHáček: "
-  },
-  {
    "title": "Moretto: Milan target Araujo has ‘agreed to join Nottingham Forest’ – only final step missing",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NR3U3WXJlZ3VtUWtfZ0NydzE5dllBckhKaUNfaUdIeGRaYnA2ZDBtMjBCTk1nN0xuV05MN3k2RkxWNHJsRElSdjZMemZjMlQwM0xWUm1UUzhNWllxQzkxYnhMa0tYZlhUTVZSQXhHdEhlcElPbGItR9IBfkFVX3lxTE40YWF4SmszQldlenhTbmg1NUVJZ0tpcXNHc3F1VVhIbmZCLWdwU1hlanlmVTBRalI2Y0l0LTBPb05OdTBsUE1QaEI3N0pXZXFtVTU3YVpzWWdIYTYyWVpscnc5N1FqR1UtNlR6dy1Ka1hZWks2UUhwS05vRVFMZw?oc=5",
    "outlets": "SempreMilan",
@@ -4799,13 +4783,29 @@
    "age_found": 8,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official | Borussia Mönchengladbach goalkeeping prospect switches loan locales\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxQakJjSHo2MXFiWGlrY0RaQ2JJbzRfV2diXzF0eG5CelR2WmNVMHZuM1czTHZEM0hEUjc4eldhV2Z2UkpYNzlHRzBNWmFXTWFadm1zSXQ0STlELUNMTTNuLUVuWjFYZHA2akgtamhqamJZb2E4dmtGRzZKSmxSRU1Bd2dxV0FLa3NfMlJXandEVUxVMDF0TUhhTHBaUFc?oc=5\nHáček: "
+  },
+  {
+   "title": "Slavia byla v boji o africký supertalent. Ten nakonec vyhrála Kodaň",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUllYR3VJNnpMeG9WNzR2UjY1UWRKLTVnZkxFVzRIQUJhYzZmTWJDbFYyc1FjVDd5WFpzS3k2eFRCZFBoZ3ViMXJsZ2hIRVpfQk1oazlHcmoyNFRyWnlnSWl4bFI2cTRXdks2clByek5GWG95andTTFJXeEhkSnc4OEc2YjY2d2V2VnQ1TEdjOVE?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2027-01-02T10:30:00+00:00",
+   "found": "2027-01-02T10:40:44.621170+00:00",
+   "age_found": 11,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Slavia byla v boji o africký supertalent. Ten nakonec vyhrála Kodaň\nZdroj: https://news.google.com/rss/articles/CBMikAFBVV95cUxQUllYR3VJNnpMeG9WNzR2UjY1UWRKLTVnZkxFVzRIQUJhYzZmTWJDbFYyc1FjVDd5WFpzS3k2eFRCZFBoZ3ViMXJsZ2hIRVpfQk1oazlHcmoyNFRyWnlnSWl4bFI2cTRXdks2clByek5GWG95andTTFJXeEhkSnc4OEc2YjY2d2V2VnQ1TEdjOVE?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T10:30:29.755337+00:00",
+ "updated": "2027-01-02T10:40:44.621170+00:00",
  "last_scan": {
-  "items": 288,
-  "stories": 58,
-  "new": 2,
+  "items": 279,
+  "stories": 53,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
