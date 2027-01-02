@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Arsenal's Dowman signs first professional contract",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-   "outlets": "BBC Sport, Sky Sports",
-   "sources": 2,
-   "score": 70,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, oficiálně, Arsenal, Sky Sports",
-   "pub": "2026-12-31T12:01:21+00:00",
-   "found": "2026-12-31T12:10:36.578814+00:00",
-   "age_found": 9,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal's Dowman signs first professional contract\nZdroj: https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss\nHáček: "
-  },
-  {
    "title": "Silvestrovské derby „S“: souboj veteránů pro Spartu, pak zářili internacionálové Slavie!",
    "url": "https://isport.blesk.cz/clanek/fotbal/483765/online-hraje-se-silvestrovske-derby-prazskych-s-stret-veteranu-a-internacionalu.html",
    "outlets": "iSport",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tottenham rekindle interest in blockbuster Liverpool signing; he's one of four huge January targets - report\nZdroj: https://news.google.com/rss/articles/CBMitgFBVV95cUxNRGFJX2Z1bE1Eek5lamVrUXZlWHFBal9PVC01ZHM1Z29CNThGTF9rZXZOSzJLZzl2YmdRWnJHTDJQWV9jNmRNejdxU1pYTVk1amx5RGhzQWcxXzlfNnRTQmxHVTFubjM1RGd5dS00Q3NTd1dOb3ZPMFpfWEJxek4wLXdPTFdnQ2lXM2FaS1U4NkExMkdldWFVaXZEUld0MWpfc3RHY3B5cHVfQmxwUzJGaTlyYVRIdw?oc=5\nHáček: "
+  },
+  {
+   "title": "Fotbalové přestupy ONLINE: Sparta řeší příchod dalšího asistenta, hrával ve Fulhamu",
+   "url": "https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html",
+   "outlets": "iSport",
+   "sources": 1,
+   "score": 37,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "český úhel: Sparta",
+   "pub": "2027-01-02T09:50:00+01:00",
+   "found": "2027-01-02T09:10:21.151233+00:00",
+   "age_found": 20,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Fotbalové přestupy ONLINE: Sparta řeší příchod dalšího asistenta, hrával ve Fulhamu\nZdroj: https://isport.blesk.cz/clanek/fotbal/437247/fotbalove-prestupy-online-plzen-mela-odmitnout-balik-za-kabonga-kdo-projevil-zajem.html\nHáček: "
   }
  ],
- "updated": "2027-01-02T09:00:37.914584+00:00",
+ "updated": "2027-01-02T09:10:21.151233+00:00",
  "last_scan": {
-  "items": 271,
-  "stories": 43,
-  "new": 13,
+  "items": 275,
+  "stories": 45,
+  "new": 11,
   "pushed": 0,
   "failed": [],
   "gemini": true
