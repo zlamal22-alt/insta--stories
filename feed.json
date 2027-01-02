@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Valencia clear squad spot for Artem Dovbyk transfer",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEQ5Qmtlb1FxVVFKMW9BaHdlbHNUVVNYMFFDMDRaYUhNTjB1T3RqLVphUEVpYVl2VlBCZ3E2MWJ0ckR0bmdhTHl3Q0pMVGJFSWFsVFRlSTlPMXA2WHRNcW5MSHNPeGdSOVNoSUdqa1MyaVRpUnZCOEN5a0ZSc1cwNEJVZFpDRG9VNGlqTk5tQ3g1dVJGSnUxb1dtTi10UFZiWl82V0VreGpaSTJfbFZNaEYxMk8wM1lJ?oc=5",
-   "outlets": "KarloBag.eu, RomaPress, Yahoo Sports",
-   "sources": 3,
-   "score": 50,
-   "fmt": "karusel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, 3 zdroje najednou",
-   "pub": "2026-12-31T08:59:00+00:00",
-   "found": "2026-12-31T09:40:32.066673+00:00",
-   "age_found": 12,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Valencia clear squad spot for Artem Dovbyk transfer\nZdroj: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEQ5Qmtlb1FxVVFKMW9BaHdlbHNUVVNYMFFDMDRaYUhNTjB1T3RqLVphUEVpYVl2VlBCZ3E2MWJ0ckR0bmdhTHl3Q0pMVGJFSWFsVFRlSTlPMXA2WHRNcW5MSHNPeGdSOVNoSUdqa1MyaVRpUnZCOEN5a0ZSc1cwNEJVZFpDRG9VNGlqTk5tQ3g1dVJGSnUxb1dtTi10UFZiWl82V0VreGpaSTJfbFZNaEYxMk8wM1lJ?oc=5\nHáček: "
-  },
-  {
    "title": "Mlýnková asistencí a proměněným nájezdem přispěla k výhře v PWHL",
    "url": "https://www.sport.cz/clanek/hokej-mlynkova-asistenci-a-promenenym-najezdem-prispela-k-vyhre-v-pwhl-5604363",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 4,
    "pushed": false,
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Ethan Pulliam signs up for a senior season as Mississippi State punter\nZdroj: https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2VpSWNfd0VNTFE0Rkh2aEhMZ3UyLTJkcWd6RXQyZzE4ZHZHczAzR185RkZsNkJfWmlrdGM4bnQ4eHg0Uk9jdzdPRlM4ZzJXRXJSU3FTMUpOSFBoUmlHWkpaS2lWZHdsZW1pZ2dKRnRhWU82SFlIOTRtNVRqTms4ZlIwZ3lPblRYazExUmwzY1p6NUNtNHZGVW1rY3Yta0VLLVR5R2lLYnhnd3lwVkNUQmVCYw?oc=5\nHáček: "
+  },
+  {
+   "title": "Kenan Yildiz turns down Arsenal, prefers PSG as Luis Enrique holds initial talks",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZWXNNdWFuQ01VUUhNOVFaUTBCZFo5cFIxVjY2WFE2ekZldzBiM0xZTHB2dXplbGNzNUZuc215MFF3SFY1eWdwaTh5aEY0Wm8?oc=5",
+   "outlets": "懂球帝",
+   "sources": 1,
+   "score": 40,
+   "fmt": "karusel",
+   "cz": false,
+   "hook": "",
+   "why": "Arsenal, PSG",
+   "pub": "2027-01-01T23:47:00+00:00",
+   "found": "2027-01-02T00:20:23.818529+00:00",
+   "age_found": 33,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Kenan Yildiz turns down Arsenal, prefers PSG as Luis Enrique holds initial talks\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZWXNNdWFuQ01VUUhNOVFaUTBCZFo5cFIxVjY2WFE2ekZldzBiM0xZTHB2dXplbGNzNUZuc215MFF3SFY1eWdwaTh5aEY0Wm8?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T00:10:35.484382+00:00",
+ "updated": "2027-01-02T00:20:23.818529+00:00",
  "last_scan": {
-  "items": 262,
-  "stories": 39,
-  "new": 5,
+  "items": 261,
+  "stories": 37,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
