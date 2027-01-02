@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Český novinář zavzpomínal na fotbal v 90. letech. Rozhodčí měl dostávat 100 tisíc korun jen za to, aby pískal férově\nZdroj: https://news.google.com/rss/articles/CBMiekFVX3lxTE9laHg3YndYNFpPaWpNX2V2WjRyaGM5LWF5aHRfT2t2bm1EQnNtYWVtMDlFOFNJQS0xd04wWGpNVU81SEVna0dkYUUwM0dhRjlQYTJLVUstdjVGeHZkWlNqZGxkbUJCUzZaeUhFU1dDOWVjNm5XQ0JBMWFB?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T04:20:22.796559+00:00",
+ "updated": "2027-01-02T04:30:29.539909+00:00",
  "last_scan": {
-  "items": 254,
-  "stories": 27,
-  "new": 6,
+  "items": 255,
+  "stories": 28,
+  "new": 3,
   "pushed": 0,
   "failed": [],
   "gemini": true
