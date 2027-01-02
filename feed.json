@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Arsenal Injury Update: Bukayo Saka Misses Fulham Win but Could Return Against Ipswich",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mejNnQS1fcUU0aWxxWlNFdldSZU1YSl9lMVJuRy1vR3p0aXg1c1dUby1NLTM3aEFhZ25IMzk4Uk5LZDFZX3l6MmZJZEpnX21DMHlybnduck50eFRTMDQ2dw?oc=5",
-   "outlets": "Dave.Sport",
-   "sources": 1,
-   "score": 52,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "čerstvé, injury, Arsenal",
-   "pub": "2026-12-31T13:02:00+00:00",
-   "found": "2026-12-31T13:10:26.729575+00:00",
-   "age_found": 8,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Arsenal Injury Update: Bukayo Saka Misses Fulham Win but Could Return Against Ipswich\nZdroj: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mejNnQS1fcUU0aWxxWlNFdldSZU1YSl9lMVJuRy1vR3p0aXg1c1dUby1NLTM3aEFhZ25IMzk4Uk5LZDFZX3l6MmZJZEpnX21DMHlybnduck50eFRTMDQ2dw?oc=5\nHáček: "
-  },
-  {
    "title": "MADE IN ENGLAND: Součka si váží víc v Anglii než v Česku. Kinský může mít na top klub",
    "url": "https://www.sport.cz/clanek/nazory-komentare-made-in-england-soucka-si-vazi-vic-v-anglii-nez-v-cesku-kinsky-muze-mit-na-top-klub-5604375",
    "outlets": "Sport.cz",
@@ -4799,14 +4783,30 @@
    "age_found": 15,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Väisänen debutoval za Olomouc: 195 cm, 8. číslo a prohra 1:2 s Vítkovicemi\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPT3psV0FFaC16ckFnZTNoeVJNaGg0QVp5ZkRXYzNWZWlPaDc4Qi1DNHh4TXNydGlpdFZwWFlLMWpDdFNVdzFDUHh6MmxVLTQ?oc=5\nHáček: "
+  },
+  {
+   "title": "Official | Borussia Mönchengladbach goalkeeping prospect switches loan locales",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakJjSHo2MXFiWGlrY0RaQ2JJbzRfV2diXzF0eG5CelR2WmNVMHZuM1czTHZEM0hEUjc4eldhV2Z2UkpYNzlHRzBNWmFXTWFadm1zSXQ0STlELUNMTTNuLUVuWjFYZHA2akgtamhqamJZb2E4dmtGRzZKSmxSRU1Bd2dxV0FLa3NfMlJXandEVUxVMDF0TUhhTHBaUFc?oc=5",
+   "outlets": "Get German Football News",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2027-01-02T10:22:04+00:00",
+   "found": "2027-01-02T10:30:29.755337+00:00",
+   "age_found": 8,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Official | Borussia Mönchengladbach goalkeeping prospect switches loan locales\nZdroj: https://news.google.com/rss/articles/CBMinAFBVV95cUxQakJjSHo2MXFiWGlrY0RaQ2JJbzRfV2diXzF0eG5CelR2WmNVMHZuM1czTHZEM0hEUjc4eldhV2Z2UkpYNzlHRzBNWmFXTWFadm1zSXQ0STlELUNMTTNuLUVuWjFYZHA2akgtamhqamJZb2E4dmtGRzZKSmxSRU1Bd2dxV0FLa3NfMlJXandEVUxVMDF0TUhhTHBaUFc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T10:20:26.841164+00:00",
+ "updated": "2027-01-02T10:30:29.755337+00:00",
  "last_scan": {
-  "items": 287,
-  "stories": 56,
-  "new": 11,
-  "pushed": 1,
+  "items": 288,
+  "stories": 58,
+  "new": 2,
+  "pushed": 0,
   "failed": [],
   "gemini": true
  }
