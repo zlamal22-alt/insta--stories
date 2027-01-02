@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Romano & Moretto: Endrick injury pessimism complicates Milan's attack plans",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUVdtcU9HLXBLNDBQekdaLXh4ZWRPZkFPLWxudllFMTJYbWsxMURzSkxKVllIZUpUUjJQYW9xenpQbXhEeWJvMkpsV0JBWmZQWnYtUkNIWQ?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 54,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "injury, Milan, Romano",
-   "pub": "2026-12-31T17:34:00+00:00",
-   "found": "2026-12-31T18:30:33.015613+00:00",
-   "age_found": 57,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Romano & Moretto: Endrick injury pessimism complicates Milan's attack plans\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NUVdtcU9HLXBLNDBQekdaLXh4ZWRPZkFPLWxudllFMTJYbWsxMURzSkxKVllIZUpUUjJQYW9xenpQbXhEeWJvMkpsV0JBWmZQWnYtUkNIWQ?oc=5\nHáček: "
-  },
-  {
    "title": "Reporter: JJ Gabriel's Real Madrid move includes sell-on clause, Man Utd tried to keep him",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yOVV3d3JENDBQMnJpV0M1TzNJcmRrQmpwb0NzYWRGbnlQSGU0SHdqS1Q3WGgtbV9RNXlQaFJnNkM3UzBsUFlUUFZvN2Q4alpITXlLQ0FCUQ?oc=5",
    "outlets": "The Guardian, 懂球帝",
@@ -4799,13 +4783,29 @@
    "age_found": 21,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Konkurence pro Beweneho, či příprava na budoucnost? Baník řeší beka Slovanu\nZdroj: https://isport.blesk.cz/clanek/fotbal-chance-liga/483820/konkurence-pro-beweneho-ci-priprava-na-budoucnost-banik-resi-beka-slovanu.html\nHáček: "
+  },
+  {
+   "title": "Serie A official line-ups: Roma vs. Frosinone",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VjA4N0tTcGZQN2pxT0M0Mm90SF9JRjZqSjdSckdHT2Q0RGp6RGEydFFadld5aGJ4a1pZYVR0NmRJbENPTUtiRFdBaDk3c2hSMFZJTGwxVm12Y09KMHBqc0hxeFBkX3haTk1qakpPR0k1eE5icnRZVVBtcTg?oc=5",
+   "outlets": "Football Italia",
+   "sources": 1,
+   "score": 42,
+   "fmt": "reel",
+   "cz": false,
+   "hook": "",
+   "why": "čerstvé, oficiálně",
+   "pub": "2027-01-02T16:08:47+00:00",
+   "found": "2027-01-02T16:10:22.509352+00:00",
+   "age_found": 2,
+   "pushed": false,
+   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Serie A official line-ups: Roma vs. Frosinone\nZdroj: https://news.google.com/rss/articles/CBMifEFVX3lxTE90VjA4N0tTcGZQN2pxT0M0Mm90SF9JRjZqSjdSckdHT2Q0RGp6RGEydFFadld5aGJ4a1pZYVR0NmRJbENPTUtiRFdBaDk3c2hSMFZJTGwxVm12Y09KMHBqc0hxeFBkX3haTk1qakpPR0k1eE5icnRZVVBtcTg?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T16:00:39.348861+00:00",
+ "updated": "2027-01-02T16:10:22.509352+00:00",
  "last_scan": {
-  "items": 288,
-  "stories": 68,
-  "new": 8,
+  "items": 286,
+  "stories": 70,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
