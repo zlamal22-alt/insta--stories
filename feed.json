@@ -4801,13 +4801,16 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Tottenham transfer news: 32-year-old on Man Utd, Villa radar\nZdroj: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTS16MWVyazczSHkzRUlKOXkwTEd5R2dxLW9oTmNsTUNHOG5TZUlLZV95YXA5N3dmR3pjLVFSQTJ1eGRWTHlrUFoxZHkxUDdkM2lhMEU0Rmd6WmF2UHVoQnk3TWpSX0FYQWNxUTFKNTcyTkpJTEFCVllmUmNNUHRESFRPTjhzMmNv?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T19:40:21.821205+00:00",
+ "updated": "2027-01-02T19:41:10.644021+00:00",
  "last_scan": {
-  "items": 278,
-  "stories": 64,
-  "new": 11,
+  "items": 268,
+  "stories": 58,
+  "new": 0,
   "pushed": 0,
-  "failed": [],
+  "failed": [
+   "GN: fotbalová reprezentace (HTTPError)",
+   "GN: Sparta OR Slavia OR Plzeň fotbal (HTTPError)"
+  ],
   "gemini": true
  }
 }
