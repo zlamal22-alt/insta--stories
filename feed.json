@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poprvé v sezoně na stupních vítězů. České cyklokrosařské jedničce se dařilo v Gullegemu\nZdroj: https://www.sport.cz/clanek/cyklistika-poprve-v-sezone-na-stupnich-vitezu-ceske-cyklokrosarske-jednicce-se-darilo-v-gullegemu-5605229\nHáček: "
   }
  ],
- "updated": "2027-01-02T14:39:51.193843+00:00",
+ "updated": "2027-01-02T14:40:24.109482+00:00",
  "last_scan": {
-  "items": 281,
-  "stories": 60,
-  "new": 13,
+  "items": 279,
+  "stories": 59,
+  "new": 0,
   "pushed": 0,
   "failed": [],
   "gemini": true
