@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Matěj Kovář se na Maledivách zasnoubil: v písku napsal 27/12/2026",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ITzVWTVpQbVNvOENGajl2NFlIZ0ZjWFhRdl8zME4xRzRKZnFoempxV21oR1pWR3pJSFdfWUFYRHNqNXhVMTdOLVJwRXY0VkU?oc=5",
-   "outlets": "懂球帝",
-   "sources": 1,
-   "score": 37,
-   "fmt": "karusel",
-   "cz": true,
-   "hook": "",
-   "why": "český úhel: Kovář",
-   "pub": "2026-12-31T09:48:00+00:00",
-   "found": "2026-12-31T10:20:28.298262+00:00",
-   "age_found": 32,
-   "pushed": false,
-   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Matěj Kovář se na Maledivách zasnoubil: v písku napsal 27/12/2026\nZdroj: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ITzVWTVpQbVNvOENGajl2NFlIZ0ZjWFhRdl8zME4xRzRKZnFoempxV21oR1pWR3pJSFdfWUFYRHNqNXhVMTdOLVJwRXY0VkU?oc=5\nHáček: "
-  },
-  {
    "title": "Liverpool to launch formal offer after €70m star agrees to join in January",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNGRzamtjcktvMlBZNnB3TWpINlpIOWZsVFhIUVQ5V3NrVzhUbDhlSXlpbGhFMkVuMTI1SG9FRmVQenNzb0p5bWFrbVVveXowM2syampORW9mWjhRUm9sZVpzZDlmdWRRUGpaOVBsSUM3eFZ5WUtvQmFncnB0eHhKUGRQVW9YaHlqUUp3TGUxVW4tVi1aSVNCMmFn?oc=5",
    "outlets": "Football365",
@@ -4799,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Bayern Munich open talks to sign Liverpool winger with his contract set to expire in 2028\nZdroj: https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFeW1XWWZDa3RCekVRc01OYUY0UVE3anpoRnl6aFU4alpGLVBRcURYOFRVb0NBZmhVa1Rn?oc=5\nHáček: "
+  },
+  {
+   "title": "Moták v Kanadě vypomáhá dvacítce a objíždí zápasy NHL: Snažíme se, aby kluci viděli náš zájem",
+   "url": "https://www.sport.cz/clanek/hokej-u20-ms-motak-v-kanade-vypomaha-dvacitce-a-objizdi-zapasy-nhl-snazime-se-aby-kluci-videli-nas-zajem-5604587",
+   "outlets": "Sport.cz",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: reprezentace",
+   "pub": "2027-01-02T06:46:21+01:00",
+   "found": "2027-01-02T05:50:38.219015+00:00",
+   "age_found": 4,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Moták v Kanadě vypomáhá dvacítce a objíždí zápasy NHL: Snažíme se, aby kluci viděli náš zájem\nZdroj: https://www.sport.cz/clanek/hokej-u20-ms-motak-v-kanade-vypomaha-dvacitce-a-objizdi-zapasy-nhl-snazime-se-aby-kluci-videli-nas-zajem-5604587\nHáček: "
   }
  ],
- "updated": "2027-01-02T05:40:21.148353+00:00",
+ "updated": "2027-01-02T05:50:38.219015+00:00",
  "last_scan": {
-  "items": 253,
+  "items": 256,
   "stories": 25,
-  "new": 5,
+  "new": 4,
   "pushed": 0,
   "failed": [],
   "gemini": true
