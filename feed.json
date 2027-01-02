@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: A giant coup? Why Real Madrid took JJ Gabriel from Manchester United\nZdroj: https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUl2TmJLUldYbmVYaGZKNVRQWVhEeE9SSDZXV29xTEpWRjlIc25Vc2Q1MDdjcEdRT2tMa1o2bEpFMExrWkM5SVdGbmlPcHkzOVdIcHc2cFJMdU1oOEcxSDJQWUotMjRLcUozdDJVd1VfS2ZPUVRDZkVvUU9Xa0RCbkcxbWE4NDVnNi1mcEY3Sk9TQ2Ex0gGaAUFVX3lxTFBnWkxuSjRjV1hXR25YbzlHTWxpd2FBVHZjaWVxa0l4LWd2WWN2UUwydjIxRTJ5d29ZekhGSW1tNUpjNkswRU1JTVVLc1ZIbmgxa2x4X1BFbUliNjlvNFI3X3RxM2RPanFsb1JBN2FYLWs2Zm5nUzRhY1hDS3hnMDNQbkhIekVwRU03ZHFHckhUcTI4cE0taFIyMWc?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T17:40:22.171563+00:00",
+ "updated": "2027-01-02T17:50:21.525164+00:00",
  "last_scan": {
-  "items": 282,
-  "stories": 74,
-  "new": 15,
+  "items": 280,
+  "stories": 75,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
