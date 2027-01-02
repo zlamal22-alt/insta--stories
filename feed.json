@@ -1,22 +1,6 @@
 {
  "items": [
   {
-   "title": "Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312",
-   "url": "https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park",
-   "outlets": "Sky Sports",
-   "sources": 1,
-   "score": 44,
-   "fmt": "reel",
-   "cz": false,
-   "hook": "",
-   "why": "oficiálně, Sky Sports",
-   "pub": "2026-12-31T16:30:00+00:00",
-   "found": "2026-12-31T16:50:25.413580+00:00",
-   "age_found": 20,
-   "pushed": false,
-   "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312\nZdroj: https://www.skysports.com/racing/news/12040/13628954/billy-loughnane-incredible-champion-jockey-signs-off-record-breaking-2026-with-five-timer-at-lingfield-park\nHáček: "
-  },
-  {
    "title": "Sparta pokračuje ve zbrojení na jaro! Další posila má už být na cestě, řeší se také gólman",
    "url": "https://www.sport.cz/clanek/fotbal-ceska-1-liga-sparta-pokracuje-ve-zbrojeni-na-jaro-dalsi-posila-ma-uz-byt-na-ceste-resi-se-take-golman-5604391",
    "outlets": "Sport.cz",
@@ -4799,13 +4783,29 @@
    "age_found": 9,
    "pushed": false,
    "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Poprvé v sezoně na stupních vítězů. České cyklokrosařské jedničce se dařilo v Gullegemu\nZdroj: https://www.sport.cz/clanek/cyklistika-poprve-v-sezone-na-stupnich-vitezu-ceske-cyklokrosarske-jednicce-se-darilo-v-gullegemu-5605229\nHáček: "
+  },
+  {
+   "title": "Do Slavie se vrací miláček tribun Oscar. Vzdává se tím Slavia Fayeho s Baráthem?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckFWY0ZoN3V5cXJWdmpILVpwcl9SZFViclZuRmU2b01kUWNicTFDVUZhb3h4clhfcVVHdWRBdnlnbmR6UWRhMG1VT1Mxd3BGOGFxWEJwcnE5UXBUTUZwbGtLQkkwWTJuWThmeHU1OWFhbThSM0Q0b3l6Rmd4blhaUGhQY2d1anYtMWFVeEp3bGdnVVZ0U3NDT3FYRHFEd29N?oc=5",
+   "outlets": "Ruik",
+   "sources": 1,
+   "score": 47,
+   "fmt": "karusel",
+   "cz": true,
+   "hook": "",
+   "why": "čerstvé, český úhel: Slavia",
+   "pub": "2027-01-02T14:47:00+00:00",
+   "found": "2027-01-02T14:50:21.097537+00:00",
+   "age_found": 3,
+   "pushed": false,
+   "brief": "Udělej ifotbalove karusel + krátký reel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: Do Slavie se vrací miláček tribun Oscar. Vzdává se tím Slavia Fayeho s Baráthem?\nZdroj: https://news.google.com/rss/articles/CBMioAFBVV95cUxOckFWY0ZoN3V5cXJWdmpILVpwcl9SZFViclZuRmU2b01kUWNicTFDVUZhb3h4clhfcVVHdWRBdnlnbmR6UWRhMG1VT1Mxd3BGOGFxWEJwcnE5UXBUTUZwbGtLQkkwWTJuWThmeHU1OWFhbThSM0Q0b3l6Rmd4blhaUGhQY2d1anYtMWFVeEp3bGdnVVZ0U3NDT3FYRHFEd29N?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T14:40:24.109482+00:00",
+ "updated": "2027-01-02T14:50:21.097537+00:00",
  "last_scan": {
-  "items": 279,
-  "stories": 59,
-  "new": 0,
+  "items": 277,
+  "stories": 58,
+  "new": 9,
   "pushed": 0,
   "failed": [],
   "gemini": true
