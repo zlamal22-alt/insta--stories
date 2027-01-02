@@ -4801,11 +4801,11 @@
    "brief": "Udělej ifotbalove reel + karusel k téhle zprávě, ověř fakta, napiš mi scénář na namluvení a ulož do Bufferu jako koncept.\nZpráva: OFFICIAL: Goalkeeper Gu Sang-min leaves Busan IPark after 10 years\nZdroj: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kcF9GdWI3TndsUFNvcWNPMl9PanFtVldMbm93bWJwZ0NPQWRMMjFEaVBGOFVlVzIwYjFlY3FjS1lSSm9KdmxQNFlaSHFGQ3V6d3QtWjY3aw?oc=5\nHáček: "
   }
  ],
- "updated": "2027-01-02T05:10:22.608653+00:00",
+ "updated": "2027-01-02T05:20:22.517166+00:00",
  "last_scan": {
-  "items": 253,
-  "stories": 30,
-  "new": 6,
+  "items": 258,
+  "stories": 35,
+  "new": 8,
   "pushed": 0,
   "failed": [],
   "gemini": true
